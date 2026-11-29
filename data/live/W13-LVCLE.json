@@ -1,10 +1,10 @@
 {
   "key": "W13-LVCLE",
-  "generated_at": "2026-11-29T22:55:58.888533Z",
+  "generated_at": "2026-11-29T22:57:12.583918Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:20pm CT. Worst line -$368, goal -$150.",
+    "headline": "Building toward kickoff 7:20pm CT. Worst line -$360, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "CLE by 15+",
         "resting": "258 @ 24c",
-        "exposure": -368.4,
-        "exposure_text": "-$368",
+        "exposure": -360.12,
+        "exposure_text": "-$360",
         "move": "Holding",
         "when": "no move planned until the even-done check at 6:50pm CT",
         "at": null,
@@ -22,25 +22,25 @@
       },
       {
         "side": "CLE by 1-6",
-        "resting": "330 @ 23-24c",
-        "exposure": 18.26,
-        "exposure_text": "+$18",
+        "resting": "294 @ 23-24c",
+        "exposure": -9.46,
+        "exposure_text": "-$9",
         "move": "Hold price at 23c",
         "when": "no crowd trade data yet",
         "at": null,
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
-        "last_fill": "2026-11-29T22:38:21Z",
+        "last_fill": "2026-11-29T22:55:13Z",
         "lag_note": "No crowd trade data yet."
       },
       {
         "side": "CLE by 7-14",
         "resting": "353 @ 23-24c",
-        "exposure": 40.12,
-        "exposure_text": "+$40",
+        "exposure": 48.4,
+        "exposure_text": "+$48",
         "move": "Step price down 1c (23c to 22c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-11-29T22:55:00Z",
+        "at": "2026-11-29T22:57:00Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "last_fill": "2026-11-29T21:54:14Z",
@@ -49,11 +49,11 @@
       {
         "side": "LV by 7-14",
         "resting": "814 @ 11-12c",
-        "exposure": 187.89,
-        "exposure_text": "+$188",
+        "exposure": 196.17,
+        "exposure_text": "+$196",
         "move": "Step price down 1c (11c to 10c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-11-29T22:55:00Z",
+        "at": "2026-11-29T22:57:00Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "last_fill": "2026-11-27T10:16:30Z",
@@ -62,8 +62,8 @@
       {
         "side": "LV by 1-6",
         "resting": "802 @ 15-17c",
-        "exposure": 245.46,
-        "exposure_text": "+$245",
+        "exposure": 253.74,
+        "exposure_text": "+$254",
         "move": "Hold price at 15c",
         "when": "crowd pays 15c; steps down 1c only if it trades lower",
         "at": null,
@@ -75,11 +75,11 @@
       {
         "side": "LV by 15+",
         "resting": "650 @ 7-8c",
-        "exposure": 273.46,
-        "exposure_text": "+$273",
+        "exposure": 281.74,
+        "exposure_text": "+$282",
         "move": "Step price down 1c (7c to 6c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-11-29T22:55:00Z",
+        "at": "2026-11-29T22:57:00Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "lag_note": "Steps to 6c at the next check."
@@ -89,7 +89,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,244, 3,207 resting. Worst line -$368 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 1,280, 3,171 resting. Worst line -$360 (goal -$150)."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$368).",
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$360).",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -145,8 +145,8 @@
     "sides": [
       {
         "label": "CLE by 1-6",
-        "held": 255.2,
-        "resting": 330.0,
+        "held": 291.2,
+        "resting": 294.0,
         "target": null,
         "status": "lagging",
         "price": 0.23
@@ -193,7 +193,7 @@
       }
     ],
     "book": "W13-LVCLE",
-    "ts": "2026-11-29T22:55:00Z"
+    "ts": "2026-11-29T22:57:00Z"
   },
   "posts": [
     {
@@ -4126,6 +4126,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W13-LVCLE): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=661. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1795992991313-7a8ede",
+      "ts": "2026-11-29T22:56:31Z",
+      "book": "W13-LVCLE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+36 on CLE 1-6 @ 0.23 (maker)\nworst outcome now -137\nheld 291/233/642/28/86/0\nIf the game ends... you make\nCLE 1-6: -9 (-0.1% of bankroll)\nCLE 7-14: +48 (+0.3% of bankroll)\nCLE 15+: -360 (-2.5% of bankroll)\nLV 1-6: +254 (+1.8% of bankroll)\nLV 7-14: +196 (+1.4% of bankroll)\nLV 15+: +282 (+2.0% of bankroll)",
       "severity": "warn"
     }
   ]
