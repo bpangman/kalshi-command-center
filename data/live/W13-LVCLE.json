@@ -1,6 +1,6 @@
 {
   "key": "W13-LVCLE",
-  "generated_at": "2026-11-29T23:29:48.810527Z",
+  "generated_at": "2026-11-29T23:31:00.670686Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -49,13 +49,13 @@
         "resting": "814 @ 10-12c",
         "exposure": 437.21,
         "exposure_text": "+$437",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-11-30T01:00:00Z",
+        "move": "Step price down 1c (10c to 9c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-11-29T23:30:11Z",
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing starts 7:00pm CT",
         "last_fill": "2026-11-27T10:16:30Z",
-        "lag_note": "Price 10c matches the crowd."
+        "lag_note": "Steps to 9c at the next check."
       },
       {
         "side": "LV by 1-6",
@@ -191,29 +191,9 @@
       }
     ],
     "book": "W13-LVCLE",
-    "ts": "2026-11-29T23:29:10Z"
+    "ts": "2026-11-29T23:30:11Z"
   },
   "posts": [
-    {
-      "id": "1795804580605-40caf0",
-      "ts": "2026-11-27T18:36:20Z",
-      "book": "W13-LVCLE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,044 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795805485386-c41312",
-      "ts": "2026-11-27T18:51:25Z",
-      "book": "W13-LVCLE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,044 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1795806019406-b2c57d",
       "ts": "2026-11-27T19:00:19Z",
@@ -3327,6 +3307,45 @@
       "text": "Building toward kickoff 7:20pm CT. Worst line -$377, goal -$150. Next: Even-done check, 6:50pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1795995011222-3ab315",
+      "ts": "2026-11-29T23:28:11Z",
+      "book": "W13-LVCLE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 274: CLE by 7-14 x176 at 24c, CLE by 1-6 x98 at 23c. Worst line -$377.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 274.0,
+        "fills": [
+          {
+            "side": "CLE by 7-14",
+            "price": 0.24,
+            "qty": 176.0
+          },
+          {
+            "side": "CLE by 1-6",
+            "price": 0.23,
+            "qty": 98.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1795995011222-59e476",
+      "ts": "2026-11-29T23:28:11Z",
+      "book": "W13-LVCLE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 355 (SPORTSBOOK rate row (listed 0.): CLE by 1-6 x355 at 23c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 355.0,
+        "rows": 1
+      }
     }
   ],
   "audits": [
