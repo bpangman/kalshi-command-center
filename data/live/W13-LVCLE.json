@@ -1,10 +1,10 @@
 {
   "key": "W13-LVCLE",
-  "generated_at": "2026-11-29T22:19:50.614887Z",
+  "generated_at": "2026-11-29T22:21:03.708953Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:20pm CT. Worst line -$383, goal -$150.",
+    "headline": "Building toward kickoff 7:21pm CT. Worst line -$383, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
@@ -15,7 +15,7 @@
         "exposure": -382.63,
         "exposure_text": "-$383",
         "move": "Holding",
-        "when": "no move planned until the even-done check at 6:50pm CT",
+        "when": "no move planned until the even-done check at 6:51pm CT",
         "at": null,
         "stuck": false,
         "last_fill": "2026-11-29T22:01:24Z"
@@ -25,67 +25,80 @@
         "resting": "353 @ 23-24c",
         "exposure": 25.89,
         "exposure_text": "+$26",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-11-30T01:00:00Z",
+        "move": "Step price down 1c (23c to 22c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-11-29T22:20:49Z",
         "stuck": false,
-        "last_fill": "2026-11-29T21:54:14Z"
+        "also": "Also: paid balancing starts 7:01pm CT",
+        "last_fill": "2026-11-29T21:54:14Z",
+        "lag_note": "Steps to 22c at the next check."
       },
       {
         "side": "CLE by 1-6",
         "resting": "392 @ 23-24c",
         "exposure": 65.91,
         "exposure_text": "+$66",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-11-30T01:00:00Z",
+        "move": "Hold price at 23c",
+        "when": "no crowd trade data yet",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-11-29T21:43:24Z"
+        "also": "Also: paid balancing starts 7:01pm CT",
+        "last_fill": "2026-11-29T21:43:24Z",
+        "lag_note": "No crowd trade data yet."
       },
       {
         "side": "LV by 7-14",
         "resting": "814 @ 11-12c",
         "exposure": 173.66,
         "exposure_text": "+$174",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-11-30T01:00:00Z",
+        "move": "Step price down 1c (11c to 10c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-11-29T22:20:49Z",
         "stuck": false,
-        "last_fill": "2026-11-27T10:16:30Z"
+        "also": "Also: paid balancing starts 7:01pm CT",
+        "last_fill": "2026-11-27T10:16:30Z",
+        "lag_note": "Steps to 10c at the next check."
       },
       {
         "side": "LV by 1-6",
-        "resting": "509 @ 16-17c",
+        "resting": "802 @ 15-17c",
         "exposure": 231.23,
         "exposure_text": "+$231",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-11-30T01:00:00Z",
+        "move": "Hold price at 15c",
+        "when": "crowd pays 15c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-11-28T17:14:22Z"
+        "also": "Also: paid balancing starts 7:01pm CT",
+        "last_fill": "2026-11-28T17:14:22Z",
+        "lag_note": "Price 15c matches the crowd."
       },
       {
         "side": "LV by 15+",
         "resting": "650 @ 7-8c",
         "exposure": 259.23,
         "exposure_text": "+$259",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-11-30T01:00:00Z",
-        "stuck": false
+        "move": "Step price down 1c (7c to 6c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-11-29T22:20:49Z",
+        "stuck": false,
+        "also": "Also: paid balancing starts 7:01pm CT",
+        "lag_note": "Steps to 6c at the next check."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,182, 2,976 resting. Worst line -$383 (goal -$150)."
+          "Pregame build, kickoff 7:21pm CT. Sold 1,182, 2,976 resting. Worst line -$383 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): CLE by 1-6, CLE by 7-14, LV by 1-6, LV by 7-14, LV by 15+.",
+          "LV by 15+: 642 behind. Steps to 6c at the next check.",
+          "LV by 1-6: 614 behind. Price 15c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -100,9 +113,9 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing starts 7:00pm CT: worst line to -$150 by 7:15pm CT, up to $100.",
-          "At 6:50pm CT, if worst line is -$150 or better, paid balancing stops.",
-          "Kickoff 7:20pm CT: the in-game engine takes over."
+          "Paid balancing starts 7:01pm CT: worst line to -$150 by 7:16pm CT, up to $100.",
+          "At 6:51pm CT, if worst line is -$150 or better, paid balancing stops.",
+          "Kickoff 7:21pm CT: the in-game engine takes over."
         ]
       },
       {
@@ -114,17 +127,17 @@
     ],
     "next_steps": [
       {
-        "at": "2026-11-30T00:50:00Z",
+        "at": "2026-11-30T00:51:00Z",
         "label": "Even-done check",
         "detail": "Paid balancing stops if worst line is -$150 or better."
       },
       {
-        "at": "2026-11-30T01:00:00Z",
+        "at": "2026-11-30T01:01:00Z",
         "label": "Paid balancing starts",
-        "detail": "Worst line to -$150 by 7:15pm CT."
+        "detail": "Worst line to -$150 by 7:16pm CT."
       },
       {
-        "at": "2026-11-30T01:20:00Z",
+        "at": "2026-11-30T01:21:00Z",
         "label": "Kickoff",
         "detail": "In-game engine takes over."
       }
@@ -135,7 +148,7 @@
         "held": 193.3,
         "resting": 391.8,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.23
       },
       {
@@ -143,7 +156,7 @@
         "held": 233.3,
         "resting": 352.7,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.23
       },
       {
@@ -159,7 +172,7 @@
         "held": 28.0,
         "resting": 509.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.16
       },
       {
@@ -167,7 +180,7 @@
         "held": 85.6,
         "resting": 814.4,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.11
       },
       {
@@ -175,43 +188,14 @@
         "held": 0.0,
         "resting": 650.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.07
       }
     ],
     "book": "W13-LVCLE",
-    "ts": "2026-11-29T22:19:48Z"
+    "ts": "2026-11-29T22:20:49Z"
   },
   "posts": [
-    {
-      "id": "1795784209394-405131",
-      "ts": "2026-11-27T12:56:49Z",
-      "book": "W13-LVCLE",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nCLE 1-6: -13 (-0.1% of bankroll)\nCLE 7-14: +16 (+0.1% of bankroll)\nCLE 15+: +16 (+0.1% of bankroll)\nLV 1-6: +16 (+0.1% of bankroll)\nLV 7-14: -69 (-0.5% of bankroll)\nLV 15+: +16 (+0.1% of bankroll)\nCollected $16 premium ($0 fees) | Paper margin over fair $1 (not realized until settlement)\nheld / resting\nCLE 1-6: 29 / 557\nCLE 7-14: 0 / 586\nCLE 15+: 0 / 900\nLV 1-6: 0 / 537\nLV 7-14: 86 / 814\nLV 15+: 0 / 650\nPosted book 1.05 | Sold avg 1.042 | Worst now -181 | Cash free $2500\nAnchor age 0s | Last fill 9618s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1795784593759-0d908d",
-      "ts": "2026-11-27T13:03:13Z",
-      "book": "W13-LVCLE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,044 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795785499413-d0a080",
-      "ts": "2026-11-27T13:18:19Z",
-      "book": "W13-LVCLE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,044 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1795786406000-34728c",
       "ts": "2026-11-27T13:33:25Z",
@@ -3247,6 +3231,35 @@
       "text": "Quiet for 15 min. 2,976 resting. Next: Even-done check, 6:50pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1795990848060-a5f6d6",
+      "ts": "2026-11-29T22:20:48Z",
+      "book": "W13-LVCLE",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nCLE 1-6: +66 (+0.5% of bankroll)\nCLE 7-14: +26 (+0.2% of bankroll)\nCLE 15+: -383 (-2.7% of bankroll)\nLV 1-6: +231 (+1.6% of bankroll)\nLV 7-14: +174 (+1.2% of bankroll)\nLV 15+: +259 (+1.8% of bankroll)\nCollected $259 premium ($0 fees) | Paper margin over fair $5 (not realized until settlement)\nEvent: CLE 7-14: CLE 0-0, Q0 0:00; LV 7-14: LV 0-0, Q0 0:00\nheld / resting\nCLE 1-6: 193 / 392\nCLE 7-14: 233 / 353\nCLE 15+: 642 / 258\nLV 1-6: 28 / 509\nLV 7-14: 86 / 814\nLV 15+: 0 / 650\nPosted book 1.06 | Sold avg 1.030 | Worst now -181 | Cash free $2500\nAnchor age 0s | Last fill 1129s ago",
+      "severity": "info"
+    },
+    {
+      "id": "1795990849009-476dd5",
+      "ts": "2026-11-29T22:20:48Z",
+      "book": "W13-LVCLE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Checkpoint: worst line -$383. Lagging: CLE by 1-6, CLE by 7-14, LV by 1-6 +more.",
+      "severity": "info",
+      "title": "Checkpoint"
+    },
+    {
+      "id": "1795990849016-8103b8",
+      "ts": "2026-11-29T22:20:49Z",
+      "book": "W13-LVCLE",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:21pm CT. Worst line -$383, goal -$150. Next: Even-done check, 6:51pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
