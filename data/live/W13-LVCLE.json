@@ -1,10 +1,10 @@
 {
   "key": "W13-LVCLE",
-  "generated_at": "2026-11-30T03:40:35.704086Z",
+  "generated_at": "2026-11-30T03:41:50.669937Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$9.",
+    "headline": "In game (Ingame). Worst line -$4.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 6,754, 23 resting. Worst line -$9. Game 76% done. Floor mode ON: only raising the worst line."
+          "In game (Ingame). Sold 6,775, 2 resting. Worst line -$4. Game 76% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -53,8 +53,8 @@
       },
       {
         "label": "CLE by 7-14",
-        "held": 1115.0,
-        "resting": 21.0,
+        "held": 1136.0,
+        "resting": 0.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W13-LVCLE",
-    "ts": "2026-11-30T03:40:26Z"
+    "ts": "2026-11-30T03:41:27Z"
   },
   "posts": [
-    {
-      "id": "1795867126164-2be047",
-      "ts": "2026-11-28T11:58:46Z",
-      "book": "W13-LVCLE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,957 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1795867612278-e6f91b",
       "ts": "2026-11-28T12:06:52Z",
@@ -3773,18 +3763,34 @@
           }
         ]
       }
+    },
+    {
+      "id": "1796010087047-661b6f",
+      "ts": "2026-11-30T03:40:55Z",
+      "book": "W13-LVCLE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 21: CLE by 7-14 x21 at 25c, LV by 7-14 x0 at 12c. Worst line -$4.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 21.0,
+        "fills": [
+          {
+            "side": "CLE by 7-14",
+            "price": 0.25,
+            "qty": 21.0
+          },
+          {
+            "side": "LV by 7-14",
+            "price": 0.12,
+            "qty": 0.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1795953286053-97988a",
-      "ts": "2026-11-29T11:54:46Z",
-      "book": "W13-LVCLE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W13-LVCLE): worst -429.56 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1795953286054-f30388",
       "ts": "2026-11-29T11:54:46Z",
@@ -4674,6 +4680,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: Floor clamp on (hard clamp (end of Q3))\nIf the game ends... you make\nCLE 1-6: -21 (-0.1% of bankroll)\nCLE 7-14: -7 (-0.0% of bankroll)\nCLE 15+: -12 (-0.1% of bankroll)\nLV 1-6: -28 (-0.2% of bankroll)\nLV 7-14: +135 (+1.0% of bankroll)\nLV 15+: -4 (-0.0% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796010076978-0e9f0c",
+      "ts": "2026-11-30T03:41:16Z",
+      "book": "W13-LVCLE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: anchor stale > 30 min",
       "severity": "warn"
     }
   ]
