@@ -1,6 +1,6 @@
 {
   "key": "W13-LVCLE",
-  "generated_at": "2026-11-30T02:00:56.362218Z",
+  "generated_at": "2026-11-30T02:02:09.996351Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,886, 472 resting. Worst line -$61. Game 25% done."
+          "In game (Ingame). Sold 5,886, 464 resting. Worst line -$61. Game 27% done."
         ]
       },
       {
@@ -54,7 +54,7 @@
       {
         "label": "CLE by 7-14",
         "held": 1067.0,
-        "resting": 51.0,
+        "resting": 40.0,
         "target": null,
         "status": "even",
         "price": null
@@ -62,7 +62,7 @@
       {
         "label": "CLE by 15+",
         "held": 1054.8,
-        "resting": 67.0,
+        "resting": 74.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "LV by 15+",
         "held": 632.0,
-        "resting": 234.0,
+        "resting": 229.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,23 +101,9 @@
       }
     ],
     "book": "W13-LVCLE",
-    "ts": "2026-11-30T01:59:57Z"
+    "ts": "2026-11-30T02:01:58Z"
   },
   "posts": [
-    {
-      "id": "1795849684675-09a4c0",
-      "ts": "2026-11-28T07:05:49Z",
-      "book": "W13-LVCLE",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Posted 54 (TRIM-KEEP row (public bought 8): CLE by 1-6 x54 at 22c.",
-      "severity": "info",
-      "title": "Orders posted",
-      "data": {
-        "contracts": 54.0,
-        "rows": 1
-      }
-    },
     {
       "id": "1795849906190-783690",
       "ts": "2026-11-28T07:11:41Z",
@@ -3577,18 +3563,34 @@
       "text": "Bot note: floor-only trim KXNFLWINMARGIN-26NOV29LVCLE-CLE15PLUS: held floor -90, resting 87 -> cap 75, trimmed 12 highes",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1796004098469-44bdf9",
+      "ts": "2026-11-30T01:59:50Z",
+      "book": "W13-LVCLE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 32: CLE by 7-14 x19 at 25c, CLE by 1-6 x13 at 24c. Worst line -$61.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 32.0,
+        "fills": [
+          {
+            "side": "CLE by 7-14",
+            "price": 0.25,
+            "qty": 19.0
+          },
+          {
+            "side": "CLE by 1-6",
+            "price": 0.24,
+            "qty": 13.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1795938680872-4b7504",
-      "ts": "2026-11-29T07:51:20Z",
-      "book": "W13-LVCLE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W13-LVCLE): worst -429.56 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1795938680872-306f74",
       "ts": "2026-11-29T07:51:20Z",
@@ -4478,6 +4480,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+38 on CLE 7-14 @ 0.28 (maker)\n+22 on CLE 15+ @ 0.30 (maker)\nworst outcome now -5\nheld 1054/1048/1055/987/898/632\nIf the game ends... you make\nCLE 1-6: -68 (-0.5% of bankroll)\nCLE 7-14: -62 (-0.4% of bankroll)\nCLE 15+: -69 (-0.5% of bankroll)\nLV 1-6: -1 (-0.0% of bankroll)\nLV 7-14: +88 (+0.6% of bankroll)\nLV 15+: +354 (+2.5% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796004073884-0e3e9f",
+      "ts": "2026-11-30T02:01:13Z",
+      "book": "W13-LVCLE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+76 on LV 7-14 @ 0.15 (maker)\n+20 on CLE 1-6 @ 0.24 (maker)\n+19 on CLE 7-14 @ 0.25 (maker)\nworst outcome now -34\nheld 1074/1067/1055/1084/974/632\nIf the game ends... you make\nCLE 1-6: -51 (-0.4% of bankroll)\nCLE 7-14: -44 (-0.3% of bankroll)\nCLE 15+: -32 (-0.2% of bankroll)\nLV 1-6: -61 (-0.4% of bankroll)\nLV 7-14: +49 (+0.4% of bankroll)\nLV 15+: +391 (+2.8% of bankroll)",
       "severity": "warn"
     }
   ]
