@@ -1,159 +1,71 @@
 {
   "key": "W13-CARTB",
-  "generated_at": "2026-12-01T01:11:55.907262Z",
+  "generated_at": "2026-12-01T01:13:12.609321Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$99.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$99.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "TB by 1-6",
-        "resting": "1 @ 26c",
-        "exposure": -98.83,
-        "exposure_text": "-$99",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-11-30T22:10:55Z"
-      },
-      {
-        "side": "TB by 7-14",
-        "resting": "26 @ 23-24c",
-        "exposure": -88.83,
-        "exposure_text": "-$89",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-01T00:55:15Z"
-      },
-      {
-        "side": "CAR by 1-6",
-        "resting": "131 @ 18-21c",
-        "exposure": 32.23,
-        "exposure_text": "+$32",
-        "move": "Hold price at 18c",
-        "when": "crowd pays 18c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-01T00:55:15Z",
-        "lag_note": "Price 18c matches the crowd."
-      },
-      {
-        "side": "CAR by 7-14",
-        "resting": "183 @ 13-16c",
-        "exposure": 84.17,
-        "exposure_text": "+$84",
-        "move": "Hold price at 13c",
-        "when": "crowd pays 13c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-01T00:51:22Z",
-        "lag_note": "Price 13c matches the crowd."
-      },
-      {
-        "side": "TB by 15+",
-        "resting": "260 @ 18-20c",
-        "exposure": 161.29,
-        "exposure_text": "+$161",
-        "move": "Hold price at 18c",
-        "when": "crowd pays 18c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-11-30T18:40:46Z",
-        "lag_note": "Price 18c matches the crowd."
-      },
-      {
-        "side": "CAR by 15+",
-        "resting": "318 @ 8-10c",
-        "exposure": 219.17,
-        "exposure_text": "+$219",
-        "move": "Hold price at 8c",
-        "when": "crowd pays 8c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-01T00:14:04Z",
-        "lag_note": "Price 8c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 3,928, 919 resting. Worst line -$99 (goal -$150)."
+          "In game (Ingame). Sold 3,928, 919 resting. Worst line -$99. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): CAR by 1-6, CAR by 7-14, CAR by 15+, TB by 15+.",
-          "CAR by 15+: 318 behind. Price 8c matches the crowd.",
-          "TB by 15+: 260 behind. Price 18c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$150.",
-          "Batches used: 15 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$99; spent $1 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-01T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "CAR by 1-6",
         "held": 673.9,
         "resting": 131.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.18
+        "status": "even",
+        "price": null
       },
       {
         "label": "CAR by 7-14",
         "held": 622.0,
         "resting": 183.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.13
+        "status": "even",
+        "price": null
       },
       {
         "label": "CAR by 15+",
         "held": 487.0,
         "resting": 318.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.08
+        "status": "even",
+        "price": null
       },
       {
         "label": "TB by 1-6",
@@ -161,7 +73,7 @@
         "resting": 1.0,
         "target": null,
         "status": "even",
-        "price": 0.26
+        "price": null
       },
       {
         "label": "TB by 7-14",
@@ -169,61 +81,29 @@
         "resting": 26.0,
         "target": null,
         "status": "even",
-        "price": 0.23
+        "price": null
       },
       {
         "label": "TB by 15+",
         "held": 544.9,
         "resting": 260.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.18
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W13-CARTB",
-    "ts": "2026-12-01T01:11:24Z"
+    "ts": "2026-12-01T01:12:25Z"
   },
   "posts": [
-    {
-      "id": "1795965824454-6e3b94",
-      "ts": "2026-11-29T15:23:44Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795966730362-142ce1",
-      "ts": "2026-11-29T15:38:50Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795967636364-688196",
-      "ts": "2026-11-29T15:53:56Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795968541939-d11dd0",
-      "ts": "2026-11-29T16:09:01Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1795968700866-fdeb1a",
       "ts": "2026-11-29T16:11:40Z",
@@ -3952,6 +3832,45 @@
       "text": "Quiet for 15 min. 919 resting. Next: Kickoff, 7:15pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1796087524966-a3404b",
+      "ts": "2026-12-01T01:12:02Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -98.83, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796087545133-bea923",
+      "ts": "2026-12-01T01:12:25Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796087545134-c660f7",
+      "ts": "2026-12-01T01:12:25Z",
+      "book": "W13-CARTB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$99.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
+    },
+    {
+      "id": "1796087565377-197b79",
+      "ts": "2026-12-01T01:12:45Z",
+      "book": "W13-CARTB",
+      "kind": "text",
+      "source": "bot",
+      "text": "Comeback mode: CAR now 43%",
+      "severity": "info"
     }
   ],
   "audits": [
@@ -4439,6 +4358,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W13-CARTB): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=8278. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796087522353-0a5b13",
+      "ts": "2026-12-01T01:12:02Z",
+      "book": "W13-CARTB",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nTB 1-6: -99 (-0.7% of bankroll)\nTB 7-14: -89 (-0.6% of bankroll)\nTB 15+: +161 (+1.1% of bankroll)\nCAR 1-6: +32 (+0.2% of bankroll)\nCAR 7-14: +84 (+0.6% of bankroll)\nCAR 15+: +219 (+1.5% of bankroll)",
       "severity": "warn"
     }
   ]
