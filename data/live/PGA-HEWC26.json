@@ -1,19 +1,19 @@
 {
   "key": "PGA-HEWC26",
-  "generated_at": "2026-12-01T01:17:02.363805Z",
+  "generated_at": "2026-12-01T01:18:18.271465Z",
   "plan": {
     "engine": "race",
     "phase": "Pre-race growth",
-    "headline": "Pre-race growth for the green flag Thu 9:51am CT. Worst line -$586, final target $0.",
+    "headline": "Pre-race growth for the green flag Thu 9:51am CT. Worst line -$584, final target $0.",
     "confidence": "medium",
     "confidence_note": "The bot is up, but something needs a look.",
-    "checks_every_s": 72,
+    "checks_every_s": 63,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pre-race growth, green flag Thu 9:51am CT. Sold 790, 35,316 resting. Worst line -$586. Bot is slow (checks every 1m, set for 30s)."
+          "Pre-race growth, green flag Thu 9:51am CT. Sold 999, 35,107 resting. Worst line -$584. Bot is slow (checks every 1m, set for 30s)."
         ]
       },
       {
@@ -64,7 +64,7 @@
     ],
     "sides": [],
     "book": "PGA-HEWC26",
-    "ts": "2026-12-01T01:16:26Z"
+    "ts": "2026-12-01T01:17:26Z"
   },
   "posts": [
     {
@@ -157,6 +157,36 @@
       "source": "trajectory_monitor",
       "text": "PGA-HEWC26 is behind its coverage path: coverage 0.07 vs glide 0.568 with 5 percent of the crowd in (worst line about -586). OK for Claude to review it? Reply in Claude; nothing changes until you do.",
       "severity": "warn"
+    },
+    {
+      "id": "1796087826583-00b5f8",
+      "ts": "2026-12-01T01:14:52Z",
+      "book": "PGA-HEWC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 628: driver JSPA x628 at 5c. Worst line -$586.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 628.0,
+        "fills": [
+          {
+            "side": "driver JSPA",
+            "price": 0.05,
+            "qty": 628.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796087866912-4b811e",
+      "ts": "2026-12-01T01:17:32Z",
+      "book": "PGA-HEWC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot restarted. It adopts the orders already resting.",
+      "severity": "warn",
+      "title": "Bot restarted"
     }
   ],
   "audits": [
@@ -203,6 +233,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: RISK-BREACH - worst-all-resting -1715.08 past allowed limit -612.00",
+      "severity": "warn"
+    },
+    {
+      "id": "1796087852512-44324b",
+      "ts": "2026-12-01T01:17:32Z",
+      "book": "PGA-HEWC26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1796087867401-c9542e",
+      "ts": "2026-12-01T01:17:47Z",
+      "book": "PGA-HEWC26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: RISK-BREACH - worst-all-resting -1715.65 past allowed limit -612.00",
       "severity": "warn"
     }
   ]
