@@ -1,72 +1,73 @@
 {
   "key": "W14-KCLAR",
-  "generated_at": "2026-12-01T06:29:36.996646Z",
+  "generated_at": "2026-12-01T06:30:53.250213Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Thu 7:15pm CT. Worst line $0, goal -$150.",
+    "headline": "Building toward kickoff Thu 7:15pm CT. Worst line -$1, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
     "moves": [
       {
-        "side": "KC by 1-6",
-        "resting": "594 @ 24-25c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
+        "side": "KC by 7-14",
+        "resting": "563 @ 20-21c",
+        "exposure": -0.8,
+        "exposure_text": "-$1",
         "move": "Holding",
         "when": "no move planned until the even-done check at Thu 6:45pm CT",
         "at": null,
+        "stuck": false,
+        "last_fill": "2026-12-01T06:28:58Z"
+      },
+      {
+        "side": "KC by 1-6",
+        "resting": "594 @ 24-25c",
+        "exposure": 0.2,
+        "exposure_text": "$0",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-04T00:55:00Z",
         "stuck": false
       },
       {
         "side": "KC by 15+",
         "resting": "1,000 @ 14-18c",
-        "exposure": 0.0,
+        "exposure": 0.2,
         "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
-        "stuck": false
-      },
-      {
-        "side": "KC by 7-14",
-        "resting": "564 @ 20-21c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-04T00:55:00Z",
         "stuck": false
       },
       {
         "side": "LAR by 1-6",
         "resting": "571 @ 21-22c",
-        "exposure": 0.0,
+        "exposure": 0.2,
         "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-04T00:55:00Z",
         "stuck": false
       },
       {
         "side": "LAR by 15+",
         "resting": "650 @ 11-12c",
-        "exposure": 0.0,
+        "exposure": 0.2,
         "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-04T00:55:00Z",
         "stuck": false
       },
       {
         "side": "LAR by 7-14",
         "resting": "900 @ 17-18c",
-        "exposure": 0.0,
+        "exposure": 0.2,
         "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-04T00:55:00Z",
         "stuck": false
       }
     ],
@@ -74,7 +75,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Thu 7:15pm CT. Sold 0, 4,279 resting. Worst line $0 (goal -$150)."
+          "Pregame build, kickoff Thu 7:15pm CT. Sold 1, 4,278 resting. Worst line -$1 (goal -$150)."
         ]
       },
       {
@@ -87,7 +88,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line $0 is better than -$200.",
+          "Gate open: worst line -$1 is better than -$200.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -135,8 +136,8 @@
       },
       {
         "label": "KC by 7-14",
-        "held": 0.0,
-        "resting": 564.0,
+        "held": 1.0,
+        "resting": 563.0,
         "target": null,
         "status": "even",
         "price": 0.2
@@ -175,7 +176,7 @@
       }
     ],
     "book": "W14-KCLAR",
-    "ts": "2026-12-01T06:29:28Z"
+    "ts": "2026-12-01T06:30:28Z"
   },
   "posts": [
     {
@@ -473,6 +474,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1796106639777-c2b169",
+      "ts": "2026-12-01T06:30:39Z",
+      "book": "W14-KCLAR",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+1 on KC 7-14 @ 0.20 (maker)\nworst outcome now -238\nheld 0/0/0/0/1/0\nIf the game ends... you make\nLAR 1-6: +0 (+0.0% of bankroll)\nLAR 7-14: +0 (+0.0% of bankroll)\nLAR 15+: +0 (+0.0% of bankroll)\nKC 1-6: +0 (+0.0% of bankroll)\nKC 7-14: -1 (-0.0% of bankroll)\nKC 15+: +0 (+0.0% of bankroll)",
       "severity": "warn"
     }
   ]
