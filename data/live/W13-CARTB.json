@@ -1,10 +1,10 @@
 {
   "key": "W13-CARTB",
-  "generated_at": "2026-12-01T00:55:10.713158Z",
+  "generated_at": "2026-12-01T00:56:23.149577Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:15pm CT. Worst line -$113, goal -$150.",
+    "phase": "Final tightening",
+    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$99.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,10 +12,10 @@
       {
         "side": "TB by 1-6",
         "resting": "1 @ 26c",
-        "exposure": -112.57,
-        "exposure_text": "-$113",
+        "exposure": -98.83,
+        "exposure_text": "-$99",
         "move": "Holding",
-        "when": "no move planned until paid balancing starts at 6:55pm CT",
+        "when": "no move planned until kickoff at 7:15pm CT",
         "at": null,
         "stuck": true,
         "last_fill": "2026-11-30T22:10:55Z"
@@ -23,59 +23,63 @@
       {
         "side": "TB by 7-14",
         "resting": "26 @ 23-24c",
-        "exposure": -86.57,
-        "exposure_text": "-$87",
+        "exposure": -88.83,
+        "exposure_text": "-$89",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-01T00:55:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-11-30T21:46:20Z"
+        "last_fill": "2026-12-01T00:55:15Z"
+      },
+      {
+        "side": "CAR by 1-6",
+        "resting": "131 @ 18-21c",
+        "exposure": 32.23,
+        "exposure_text": "+$32",
+        "move": "Hold price at 18c",
+        "when": "crowd pays 18c; steps down 1c only if it trades lower",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-01T00:55:15Z",
+        "lag_note": "Price 18c matches the crowd."
       },
       {
         "side": "CAR by 7-14",
         "resting": "183 @ 13-16c",
-        "exposure": 70.43,
-        "exposure_text": "+$70",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-01T00:55:00Z",
-        "stuck": false,
-        "last_fill": "2026-12-01T00:51:22Z"
-      },
-      {
-        "side": "CAR by 1-6",
-        "resting": "197 @ 18-21c",
-        "exposure": 84.49,
+        "exposure": 84.17,
         "exposure_text": "+$84",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-01T00:55:00Z",
+        "move": "Hold price at 13c",
+        "when": "crowd pays 13c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-01T00:00:55Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-01T00:51:22Z",
+        "lag_note": "Price 13c matches the crowd."
       },
       {
         "side": "TB by 15+",
         "resting": "260 @ 18-20c",
-        "exposure": 147.55,
-        "exposure_text": "+$148",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-01T00:55:00Z",
+        "exposure": 161.29,
+        "exposure_text": "+$161",
+        "move": "Hold price at 18c",
+        "when": "crowd pays 18c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-11-30T18:40:46Z",
         "lag_note": "Price 18c matches the crowd."
       },
       {
         "side": "CAR by 15+",
         "resting": "318 @ 8-10c",
-        "exposure": 205.43,
-        "exposure_text": "+$205",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-01T00:55:00Z",
+        "exposure": 219.17,
+        "exposure_text": "+$219",
+        "move": "Hold price at 8c",
+        "when": "crowd pays 8c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-01T00:14:04Z",
         "lag_note": "Price 8c matches the crowd."
       }
@@ -84,13 +88,13 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 3,846, 985 resting. Worst line -$113 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 3,928, 919 resting. Worst line -$99 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): CAR by 15+, TB by 15+.",
+          "Lagging (150+ behind the leader): CAR by 1-6, CAR by 7-14, CAR by 15+, TB by 15+.",
           "CAR by 15+: 318 behind. Price 8c matches the crowd.",
           "TB by 15+: 260 behind. Price 18c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
@@ -100,7 +104,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$113 is better than -$200.",
+          "Gate open: worst line -$99 is better than -$150.",
           "Batches used: 15 (max 3 per side)."
         ]
       },
@@ -108,7 +112,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing starts 6:55pm CT: worst line to -$150 by 7:10pm CT, up to $100.",
+          "Paid balancing is running: plan -$150, worst line -$99; spent $1 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -121,11 +125,6 @@
     ],
     "next_steps": [
       {
-        "at": "2026-12-01T00:55:00Z",
-        "label": "Paid balancing starts",
-        "detail": "Worst line to -$150 by 7:10pm CT."
-      },
-      {
         "at": "2026-12-01T01:15:00Z",
         "label": "Kickoff",
         "detail": "In-game engine takes over."
@@ -134,10 +133,10 @@
     "sides": [
       {
         "label": "CAR by 1-6",
-        "held": 607.9,
-        "resting": 197.0,
+        "held": 673.9,
+        "resting": 131.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.18
       },
       {
@@ -145,7 +144,7 @@
         "held": 622.0,
         "resting": 183.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.13
       },
       {
@@ -166,7 +165,7 @@
       },
       {
         "label": "TB by 7-14",
-        "held": 779.0,
+        "held": 795.0,
         "resting": 26.0,
         "target": null,
         "status": "even",
@@ -182,88 +181,9 @@
       }
     ],
     "book": "W13-CARTB",
-    "ts": "2026-12-01T00:54:20Z"
+    "ts": "2026-12-01T00:56:20Z"
   },
   "posts": [
-    {
-      "id": "1795958576679-ec3846",
-      "ts": "2026-11-29T13:22:56Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795959482563-eb8875",
-      "ts": "2026-11-29T13:38:02Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795960388554-7a115e",
-      "ts": "2026-11-29T13:53:08Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795961294721-5c676f",
-      "ts": "2026-11-29T14:08:14Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795961473654-115c81",
-      "ts": "2026-11-29T14:11:13Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nTB 1-6: +3 (+0.0% of bankroll)\nTB 7-14: +3 (+0.0% of bankroll)\nTB 15+: +3 (+0.0% of bankroll)\nCAR 1-6: -12 (-0.1% of bankroll)\nCAR 7-14: +3 (+0.0% of bankroll)\nCAR 15+: +3 (+0.0% of bankroll)\nCollected $3 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nTB 1-6: 0 / 594\nTB 7-14: 0 / 571\nTB 15+: 0 / 900\nCAR 1-6: 15 / 542\nCAR 7-14: 0 / 900\nCAR 15+: 0 / 650\nPosted book 1.06 | Sold avg 1.055 | Worst now -182 | Cash free $2500\nAnchor age 0s | Last fill 38280s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1795962200595-ed8909",
-      "ts": "2026-11-29T14:23:20Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795963106801-5333cb",
-      "ts": "2026-11-29T14:38:26Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795964012930-6666f2",
-      "ts": "2026-11-29T14:53:32Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1795964918477-55216c",
       "ts": "2026-11-29T15:08:38Z",
@@ -3938,6 +3858,84 @@
         "contracts": 131.0,
         "rows": 1
       }
+    },
+    {
+      "id": "1796086514703-2ad1a0",
+      "ts": "2026-12-01T00:55:14Z",
+      "book": "W13-CARTB",
+      "kind": "text",
+      "source": "bot",
+      "text": "Entering the game -113 on any TB win; CAR buckets +70; no buyback by rule",
+      "severity": "info"
+    },
+    {
+      "id": "1796086514712-75a3e2",
+      "ts": "2026-12-01T00:55:14Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "trickle",
+      "text": "W13-CARTB: selling 66 CAR 1-6 at 17c + 16 TB 7-14 at 21c into the crowd's bid (about $1) to cut the worst case from -$113 to -$99, a paid sale under fair value. Reply in Claude if you want it stopped.",
+      "severity": "critical"
+    },
+    {
+      "id": "1796086520878-aff82a",
+      "ts": "2026-12-01T00:55:14Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Paid balancing started. Worst line -$113; goal -$150 by 7:10pm CT.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1796086520879-2508cc",
+      "ts": "2026-12-01T00:55:15Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balancing: sold 66 CAR by 1-6 at the bid 17c. Worst line -$113. Cost $0.69.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1796086520879-74729c",
+      "ts": "2026-12-01T00:55:15Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balancing: sold 16 TB by 7-14 at the bid 21c. Worst line -$113. Cost $0.19.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1796086520888-9f6dcd",
+      "ts": "2026-12-01T00:55:20Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Pregame build to Final tightening.",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796086520889-05c274",
+      "ts": "2026-12-01T00:55:20Z",
+      "book": "W13-CARTB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:15pm CT. Worst line -$113. Next: Paid balancing starts, 6:55pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1796086581004-c8e552",
+      "ts": "2026-12-01T00:56:20Z",
+      "book": "W13-CARTB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:15pm CT. Worst line -$99. Next: Kickoff, 7:15pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
@@ -4407,6 +4405,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+150 on CAR 7-14 @ 0.13 (maker)\nworst outcome now +30\nheld 805/779/545/608/622/487\nIf the game ends... you make\nTB 1-6: -113 (-0.8% of bankroll)\nTB 7-14: -87 (-0.6% of bankroll)\nTB 15+: +148 (+1.0% of bankroll)\nCAR 1-6: +84 (+0.6% of bankroll)\nCAR 7-14: +70 (+0.5% of bankroll)\nCAR 15+: +205 (+1.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796086536998-278e13",
+      "ts": "2026-12-01T00:55:36Z",
+      "book": "W13-CARTB",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Lopsided: TB 1-6 worst outcome -22\nIf the game ends... you make\nTB 1-6: -99 (-0.7% of bankroll)\nTB 7-14: -89 (-0.6% of bankroll)\nTB 15+: +161 (+1.1% of bankroll)\nCAR 1-6: +32 (+0.2% of bankroll)\nCAR 7-14: +84 (+0.6% of bankroll)\nCAR 15+: +219 (+1.5% of bankroll)",
       "severity": "warn"
     }
   ]
