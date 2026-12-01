@@ -1,6 +1,6 @@
 {
   "key": "W13-CARTB",
-  "generated_at": "2026-12-01T00:45:10.231294Z",
+  "generated_at": "2026-12-01T00:46:22.315363Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -15,7 +15,7 @@
         "exposure": -132.07,
         "exposure_text": "-$132",
         "move": "Holding",
-        "when": "no move planned until the even-done check at 6:45pm CT",
+        "when": "no move planned until paid balancing starts at 6:55pm CT",
         "at": null,
         "stuck": true,
         "last_fill": "2026-11-30T22:10:55Z"
@@ -111,7 +111,6 @@
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
           "Paid balancing starts 6:55pm CT: worst line to -$150 by 7:10pm CT, up to $100.",
-          "At 6:45pm CT, if worst line is -$150 or better, paid balancing stops.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -123,11 +122,6 @@
       }
     ],
     "next_steps": [
-      {
-        "at": "2026-12-01T00:45:00Z",
-        "label": "Even-done check",
-        "detail": "Paid balancing stops if worst line is -$150 or better."
-      },
       {
         "at": "2026-12-01T00:55:00Z",
         "label": "Paid balancing starts",
@@ -190,28 +184,9 @@
       }
     ],
     "book": "W13-CARTB",
-    "ts": "2026-12-01T00:44:17Z"
+    "ts": "2026-12-01T00:46:18Z"
   },
   "posts": [
-    {
-      "id": "1795954046838-90b914",
-      "ts": "2026-11-29T12:07:26Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1795954206362-36f119",
-      "ts": "2026-11-29T12:10:06Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nTB 1-6: +3 (+0.0% of bankroll)\nTB 7-14: +3 (+0.0% of bankroll)\nTB 15+: +3 (+0.0% of bankroll)\nCAR 1-6: -12 (-0.1% of bankroll)\nCAR 7-14: +3 (+0.0% of bankroll)\nCAR 15+: +3 (+0.0% of bankroll)\nCollected $3 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nTB 1-6: 0 / 594\nTB 7-14: 0 / 571\nTB 15+: 0 / 900\nCAR 1-6: 15 / 542\nCAR 7-14: 0 / 900\nCAR 15+: 0 / 650\nPosted book 1.06 | Sold avg 1.055 | Worst now -182 | Cash free $2500\nAnchor age 0s | Last fill 31013s ago",
-      "severity": "info"
-    },
     {
       "id": "1795954952069-6ad5b7",
       "ts": "2026-11-29T12:22:32Z",
@@ -3929,6 +3904,26 @@
       "kind": "plan",
       "source": "narrator",
       "text": "Building toward kickoff 7:15pm CT. Worst line -$132, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1796085937695-4c61b6",
+      "ts": "2026-12-01T00:45:22Z",
+      "book": "W13-CARTB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balanced enough: worst line -$132 beats the -$150 goal. Paid balancing is off.",
+      "severity": "info",
+      "title": "Even"
+    },
+    {
+      "id": "1796085978024-172e02",
+      "ts": "2026-12-01T00:46:18Z",
+      "book": "W13-CARTB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$132, goal -$150. Next: Paid balancing starts, 6:55pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
     }
