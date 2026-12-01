@@ -1,6 +1,6 @@
 {
   "key": "W13-CARTB",
-  "generated_at": "2026-12-01T03:38:16.374418Z",
+  "generated_at": "2026-12-01T03:39:37.712943Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 7,063, 448 resting. Worst line +$99. Game 75% done."
+          "In game (Ingame). Sold 7,063, 187 resting. Worst line +$99. Game 75% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -54,7 +54,7 @@
       {
         "label": "CAR by 7-14",
         "held": 1218.5,
-        "resting": 58.0,
+        "resting": 0.0,
         "target": null,
         "status": "even",
         "price": null
@@ -78,7 +78,7 @@
       {
         "label": "TB by 7-14",
         "held": 1099.0,
-        "resting": 60.0,
+        "resting": 187.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "TB by 15+",
         "held": 916.4,
-        "resting": 329.5,
+        "resting": 0.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,34 +101,9 @@
       }
     ],
     "book": "W13-CARTB",
-    "ts": "2026-12-01T03:38:08Z"
+    "ts": "2026-12-01T03:39:08Z"
   },
   "posts": [
-    {
-      "id": "1796002089373-d16fe8",
-      "ts": "2026-11-30T01:26:01Z",
-      "book": "W13-CARTB",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 21: CAR by 7-14 x13 at 13c, TB by 1-6 x8 at 24c. Worst line -$137.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 21.0,
-        "fills": [
-          {
-            "side": "CAR by 7-14",
-            "price": 0.13,
-            "qty": 13.0
-          },
-          {
-            "side": "TB by 1-6",
-            "price": 0.24,
-            "qty": 8.0
-          }
-        ]
-      }
-    },
     {
       "id": "1796002149744-769b89",
       "ts": "2026-11-30T01:27:04Z",
@@ -4481,6 +4456,15 @@
           }
         ]
       }
+    },
+    {
+      "id": "1796096297392-e9595d",
+      "ts": "2026-12-01T03:38:17Z",
+      "book": "W13-CARTB",
+      "kind": "text",
+      "source": "bot",
+      "text": "Floor mode: guaranteed minimum is +99; from here only trades that raise it",
+      "severity": "info"
     }
   ],
   "audits": [
@@ -5094,6 +5078,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+8 on CAR 1-6 @ 0.19 (maker)\n+89 on CAR 7-14 @ 0.38 (maker)\n+10 on CAR 1-6 @ 0.16 (maker)\nworst outcome now +133\nheld 1277/1099/916/1273/1218/1276\nIf the game ends... you make\nTB 1-6: +98 (+0.7% of bankroll)\nTB 7-14: +276 (+1.9% of bankroll)\nTB 15+: +459 (+3.1% of bankroll)\nCAR 1-6: +102 (+0.7% of bankroll)\nCAR 7-14: +156 (+1.1% of bankroll)\nCAR 15+: +99 (+0.7% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796096297484-eaa2cd",
+      "ts": "2026-12-01T03:38:17Z",
+      "book": "W13-CARTB",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: Floor clamp on (hard clamp (end of Q3))\nIf the game ends... you make\nTB 1-6: +99 (+0.7% of bankroll)\nTB 7-14: +277 (+1.9% of bankroll)\nTB 15+: +459 (+3.2% of bankroll)\nCAR 1-6: +99 (+0.7% of bankroll)\nCAR 7-14: +157 (+1.1% of bankroll)\nCAR 15+: +100 (+0.7% of bankroll)",
       "severity": "warn"
     }
   ]
