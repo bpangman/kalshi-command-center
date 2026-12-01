@@ -1,6 +1,6 @@
 {
   "key": "W13-CARTB",
-  "generated_at": "2026-12-01T00:40:20.844451Z",
+  "generated_at": "2026-12-01T00:41:33.125808Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -51,7 +51,9 @@
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-01T00:55:00Z",
         "stuck": false,
-        "last_fill": "2026-11-30T18:40:46Z"
+        "also": "Also: price step",
+        "last_fill": "2026-11-30T18:40:46Z",
+        "lag_note": "Price 18c matches the crowd."
       },
       {
         "side": "CAR by 15+",
@@ -62,7 +64,9 @@
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-01T00:55:00Z",
         "stuck": false,
-        "last_fill": "2026-12-01T00:14:04Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-01T00:14:04Z",
+        "lag_note": "Price 8c matches the crowd."
       },
       {
         "side": "CAR by 7-14",
@@ -73,7 +77,9 @@
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-01T00:55:00Z",
         "stuck": false,
-        "last_fill": "2026-11-30T16:07:49Z"
+        "also": "Also: price step",
+        "last_fill": "2026-11-30T16:07:49Z",
+        "lag_note": "Price 13c matches the crowd."
       }
     ],
     "sections": [
@@ -86,7 +92,10 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): CAR by 7-14, CAR by 15+, TB by 15+.",
+          "CAR by 7-14: 333 behind. Price 13c matches the crowd.",
+          "CAR by 15+: 318 behind. Price 8c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -144,7 +153,7 @@
         "held": 472.0,
         "resting": 333.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.13
       },
       {
@@ -152,7 +161,7 @@
         "held": 487.0,
         "resting": 318.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.08
       },
       {
@@ -176,24 +185,14 @@
         "held": 544.9,
         "resting": 260.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.18
       }
     ],
     "book": "W13-CARTB",
-    "ts": "2026-12-01T00:40:16Z"
+    "ts": "2026-12-01T00:41:16Z"
   },
   "posts": [
-    {
-      "id": "1795953140756-71b02e",
-      "ts": "2026-11-29T11:52:20Z",
-      "book": "W13-CARTB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,157 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1795954046838-90b914",
       "ts": "2026-11-29T12:07:26Z",
@@ -3922,6 +3921,16 @@
       "text": "Bot note: COVERAGE-CAP clipped CAR1TO6 256 -> 222@0.18 (REPLENISH batch #4): held 608, cap 1027 [tighten 1.39x]",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1796085676385-7399ac",
+      "ts": "2026-12-01T00:41:16Z",
+      "book": "W13-CARTB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$132, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
