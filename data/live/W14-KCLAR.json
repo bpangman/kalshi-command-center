@@ -1,6 +1,6 @@
 {
   "key": "W14-KCLAR",
-  "generated_at": "2026-12-02T22:12:39.753868Z",
+  "generated_at": "2026-12-02T22:15:21.615689Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -168,7 +168,7 @@
         "resting": 900.0,
         "target": null,
         "status": "even",
-        "price": 0.17
+        "price": 0.16
       },
       {
         "label": "LAR by 15+",
@@ -180,7 +180,7 @@
       }
     ],
     "book": "W14-KCLAR",
-    "ts": "2026-12-02T22:12:30Z"
+    "ts": "2026-12-02T22:14:30Z"
   },
   "posts": [
     {
@@ -2794,6 +2794,49 @@
         "contracts": 498.0,
         "rows": 1
       }
+    },
+    {
+      "id": "1796249670749-1b5ed4",
+      "ts": "2026-12-02T22:12:27Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 108: LAR by 15+ x108 at 9c. Worst line -$296.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 108.0,
+        "fills": [
+          {
+            "side": "LAR by 15+",
+            "price": 0.09,
+            "qty": 108.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796249670750-e7fc93",
+      "ts": "2026-12-02T22:12:27Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 632 (TRIM-KEEP row (public bought 1): LAR by 7-14 x632 at 16c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 632.0,
+        "rows": 1
+      }
+    },
+    {
+      "id": "1796249715755-ced2bb",
+      "ts": "2026-12-02T22:15:15Z",
+      "book": "W14-KCLAR",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nLAR 1-6: -273 (-2.6% of bankroll)\nLAR 7-14: +359 (+3.4% of bankroll)\nLAR 15+: -75 (-0.7% of bankroll)\nKC 1-6: -249 (-2.4% of bankroll)\nKC 7-14: +182 (+1.7% of bankroll)\nKC 15+: +347 (+3.3% of bankroll)\nCollected $359 premium ($0 fees) | Paper margin over fair $20 (not realized until settlement)\nheld / resting\nLAR 1-6: 632 / 0\nLAR 7-14: 0 / 900\nLAR 15+: 434 / 216\nKC 1-6: 608 / 14\nKC 7-14: 177 / 398\nKC 15+: 12 / 988\nPosted book 1.13 | Sold avg 1.052 | Worst now -244 | Cash free $2500\nAnchor age 0s | Last fill 48s ago",
+      "severity": "info"
     }
   ],
   "audits": [
@@ -2922,6 +2965,15 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (W14-KCLAR): 1 order(s) with an unsafe price. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1796249629955-cb6ffd",
+      "ts": "2026-12-02T22:13:49Z",
+      "book": "W14-KCLAR",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+108 on LAR 15+ @ 0.09 (maker)\nworst outcome now -244\nheld 632/0/185/608/177/12\nIf the game ends... you make\nLAR 1-6: -296 (-2.8% of bankroll)\nLAR 7-14: +336 (+3.2% of bankroll)\nLAR 15+: +152 (+1.4% of bankroll)\nKC 1-6: -272 (-2.6% of bankroll)\nKC 7-14: +160 (+1.5% of bankroll)\nKC 15+: +324 (+3.1% of bankroll)",
+      "severity": "warn"
     }
   ]
 }
