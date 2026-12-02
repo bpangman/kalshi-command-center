@@ -1,6 +1,6 @@
 {
   "key": "W14-KCLAR",
-  "generated_at": "2026-12-02T15:33:20.630533Z",
+  "generated_at": "2026-12-02T15:35:21.323971Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -22,7 +22,7 @@
       },
       {
         "side": "KC by 1-6",
-        "resting": "none",
+        "resting": "14 @ 27c",
         "exposure": -281.35,
         "exposure_text": "-$281",
         "move": "Paid balancing (trickle)",
@@ -79,7 +79,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Thu 7:15pm CT. Sold 1,506, 2,859 resting. Worst line -$305 (goal -$150)."
+          "Pregame build, kickoff Thu 7:15pm CT. Sold 1,506, 2,873 resting. Worst line -$305 (goal -$150)."
         ]
       },
       {
@@ -93,7 +93,7 @@
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
           "Gate closed: batches wait for the worst line to reach -$200 (now -$305).",
-          "Batches used: none (max 3 per side)."
+          "Batches used: 1 (max 3 per side)."
         ]
       },
       {
@@ -133,10 +133,10 @@
       {
         "label": "KC by 1-6",
         "held": 608.0,
-        "resting": 0.0,
+        "resting": 14.0,
         "target": null,
         "status": "even",
-        "price": null
+        "price": 0.27
       },
       {
         "label": "KC by 7-14",
@@ -180,7 +180,7 @@
       }
     ],
     "book": "W14-KCLAR",
-    "ts": "2026-12-02T15:32:36Z"
+    "ts": "2026-12-02T15:34:37Z"
   },
   "posts": [
     {
@@ -2405,6 +2405,40 @@
       "text": "Row sold out: KC by 1-6 at 25c (178 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1796225645141-5c5b33",
+      "ts": "2026-12-02T15:34:05Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "resistance_monitor",
+      "text": "W14-KCLAR book loss is growing: worst case -305 dollars, past its limit and -184 in 30 min. Check the bot.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796225657225-d497e9",
+      "ts": "2026-12-02T15:32:16Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 594: KC by 1-6 x416 at 24c, KC by 1-6 x178 at 25c. Worst line -$305.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 594.0,
+        "fills": [
+          {
+            "side": "KC by 1-6",
+            "price": 0.24,
+            "qty": 416.0
+          },
+          {
+            "side": "KC by 1-6",
+            "price": 0.25,
+            "qty": 178.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
