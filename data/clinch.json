@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:23:41Z",
+  "generated_at": "2026-12-02T01:25:42Z",
   "mode": "live",
   "terms": "Live terms (v2 props): NBA threes / rebounds / assists and NFL receptions / yards / touchdowns and quarterback passing touchdowns / interceptions / completions only, rebounds / threes / assists buy once NBA overs buy on the NBA's own table alone at one past the line (two other sources agreeing also counts), points after the next stoppage + 3 s of clock, NFL 3 s after the next real snap (not a timeout, flag or the same play posting late), NBA rebounds, threes and assists (assists unless an assists bet has lost, which turns assists off) up to $5,000 per market, NFL touchdowns up to $1,500 per market, NFL receiving / rushing yards $1,500 once 15+ past the line, $1,000 at 10+, $500 before, and $500 whenever the game has a minute or less left, everything else $500; every line, rebounds and threes included, walks the book from the cheapest ask up to 0.99 in its first order; after any buy it keeps re-buying at 99c while sellers reload (stops after 10s with no fill, 15 rounds, the market cap, or the moment the stat moves against us or a correction hold starts; an NBA in-game buy is followed on the same rule it fired on); no price floor (an ask of any price up to 0.99 is bought; the dollar caps limit a bad read), a touchdown line needs the second vendor (never ESPN alone), no crowd-bid requirement (the 98c seller is the crowd signal); unders only after the final, box unchanged 75 s on both ESPN views and matched by the second source (Sleeper) whenever it is reporting the game; a cash shortage never stops the night, clinch waits and fires when money returns; no per-game cap, cash floor $500, night pauses after 2 settled losses (every loss texts), no resting bids. NHL goals / assists / points are live one over (a 1+ line fires at 2, only after the game clock has run 3 s past the goal and both ESPN and the NHL API show it, over side in game only, $500 per market); goalie saves stay watch-only. Also watching, never buying (recorded to watchonly_<date>.jsonl; no cash, caps or loss stop touched), watch-only: KXNFLBOTH, KXNFLDSTTD, KXNFLFG, KXNFLLONGREC, KXNFLLONGRSH, KXNFLPASSATT, KXNFLRRYDS, KXNFLRSHATT, KXNFLSFTY, KXNFLTEAMSACK, KXNHLSAVE.",
   "days": [
@@ -27654,7 +27654,7 @@
           "certain_side": "yes",
           "safe_class": "thin",
           "est_lock_time": "in-game",
-          "status": "watching",
+          "status": "skipped",
           "outcome_key": "KXNBAAST-26DEC01MEMPHI-PHIJEMBIID21-2",
           "cash_plan": 1500.0,
           "contracts": null,
@@ -27918,27 +27918,27 @@
           "certain_side": "yes",
           "safe_class": "thin",
           "est_lock_time": "in-game",
-          "status": "watching",
+          "status": "filled",
           "outcome_key": "KXNBAAST-26DEC01MEMPHI-MEMTJEROME2-2",
           "cash_plan": 1500.0,
-          "contracts": null,
-          "avg_price": null,
-          "cost": null,
+          "contracts": 60.0,
+          "avg_price": 0.99,
+          "cost": 59.4,
           "payout": null,
-          "fee": null,
+          "fee": 0.0416,
           "profit": null,
-          "lock_ts": null,
-          "fire_ts": null,
-          "latency_ms": null,
+          "lock_ts": "2026-12-02T01:24:05Z",
+          "fire_ts": "2026-12-02T01:24:05Z",
+          "latency_ms": 30.6,
           "player": "Ty Jerome",
           "stat": "ast",
-          "stat_word": null,
+          "stat_word": "assists",
           "line": 2,
-          "side_word": null,
-          "stat_at_buy": null,
-          "stat_now": null,
-          "to_win": null,
-          "secured_ts": null
+          "side_word": "over",
+          "stat_at_buy": 3.0,
+          "stat_now": 3.0,
+          "to_win": 0.56,
+          "secured_ts": "2026-12-02T01:24:05Z"
         },
         {
           "ticker": "KXNBAAST-26DEC01MEMPHI-MEMTJEROME2-4",
@@ -104439,15 +104439,15 @@
   ],
   "results": {
     "totals": {
-      "contracts": 315592.19,
-      "cost": 312101.3,
+      "contracts": 315652.19,
+      "cost": 312160.7,
       "payout": 315204.19,
-      "fees": 240.45,
+      "fees": 240.49,
       "profit": 2937.72,
       "wins": 501,
       "losses": 2,
       "avg_price": 0.9889,
-      "fill_rate": 0.5958
+      "fill_rate": 0.5959
     },
     "by_day": [
       {
@@ -104767,12 +104767,12 @@
       },
       {
         "date": "2026-12-01",
-        "contracts": 76.0,
-        "cost": 75.24,
+        "contracts": 136.0,
+        "cost": 134.64,
         "profit": 0.0,
         "avg_price": 0.99,
-        "fills": 1,
-        "targets_fired": 1
+        "fills": 2,
+        "targets_fired": 2
       }
     ],
     "cumulative": [
@@ -106791,16 +106791,6 @@
     ],
     "recent_fills": [
       {
-        "ts": "2026-11-29T21:08:14Z",
-        "ticker": "KXNFLRECYDS-26NOV29TENJAC-JACCRODRIGUEZ24-20",
-        "title": "Chris Rodriguez Jr.: 20+ receiving yards",
-        "side": "no",
-        "contracts": 30.0,
-        "price": 0.99,
-        "cost": 29.7,
-        "kind": "sweep"
-      },
-      {
         "ts": "2026-11-29T21:08:15Z",
         "ticker": "KXNFLRECYDS-26NOV29TENJAC-JACCRODRIGUEZ24-50",
         "title": "Chris Rodriguez Jr.: 50+ receiving yards",
@@ -107289,6 +107279,16 @@
         "price": 0.99,
         "cost": 75.24,
         "kind": "sweep"
+      },
+      {
+        "ts": "2026-12-02T01:24:05Z",
+        "ticker": "KXNBAAST-26DEC01MEMPHI-MEMTJEROME2-2",
+        "title": "Ty Jerome: 2+ assists",
+        "side": "yes",
+        "contracts": 60.0,
+        "price": 0.99,
+        "cost": 59.4,
+        "kind": "sweep"
       }
     ],
     "rest": {
@@ -107300,7 +107300,7 @@
       "cost": 1335.5,
       "fees": 0.0,
       "profit": -286.51,
-      "sweep_contracts": 316540.2,
+      "sweep_contracts": 316600.2,
       "sweep_profit": 3227.1
     }
   },
@@ -107316,8 +107316,8 @@
       {
         "name": "espn",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:37Z",
-        "lag_s": 1.16,
+        "last_update": "2026-12-02T01:25:39Z",
+        "lag_s": 2.14,
         "ok": true
       },
       {
@@ -107358,15 +107358,15 @@
       {
         "name": "espn",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:36Z",
-        "lag_s": 1.0,
+        "last_update": "2026-12-02T01:25:40Z",
+        "lag_s": 0.43,
         "ok": true
       },
       {
         "name": "espn_sum",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:36Z",
-        "lag_s": 0.6,
+        "last_update": "2026-12-02T01:25:39Z",
+        "lag_s": 0.76,
         "ok": true
       },
       {
@@ -107379,15 +107379,15 @@
       {
         "name": "nbacdn",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:37Z",
+        "last_update": "2026-12-02T01:25:40Z",
         "lag_s": 0.01,
         "ok": true
       },
       {
         "name": "sleeper",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:36Z",
-        "lag_s": 1.18,
+        "last_update": "2026-12-02T01:25:38Z",
+        "lag_s": 2.39,
         "ok": true
       },
       {
@@ -107400,15 +107400,15 @@
       {
         "name": "espn",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:36Z",
-        "lag_s": 0.5,
+        "last_update": "2026-12-02T01:25:38Z",
+        "lag_s": 2.3,
         "ok": true
       },
       {
         "name": "espn_sum",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:35Z",
-        "lag_s": 1.21,
+        "last_update": "2026-12-02T01:25:38Z",
+        "lag_s": 1.45,
         "ok": true
       },
       {
@@ -107421,39 +107421,39 @@
       {
         "name": "nbacdn",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:36Z",
-        "lag_s": 0.42,
+        "last_update": "2026-12-02T01:25:40Z",
+        "lag_s": 0.35,
         "ok": true
       },
       {
         "name": "sleeper",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:36Z",
+        "last_update": "2026-12-02T01:25:39Z",
+        "lag_s": 0.61,
+        "ok": true
+      },
+      {
+        "name": "nba_cdn",
+        "sport": "NBA",
+        "last_update": null,
+        "lag_s": null,
+        "ok": false
+      },
+      {
+        "name": "espn",
+        "sport": "NBA",
+        "last_update": "2026-12-02T01:25:35Z",
+        "lag_s": 2.47,
+        "ok": true
+      },
+      {
+        "name": "espn_sum",
+        "sport": "NBA",
+        "last_update": "2026-12-02T01:25:37Z",
         "lag_s": 0.92,
         "ok": true
       },
       {
-        "name": "nba_cdn",
-        "sport": "NBA",
-        "last_update": null,
-        "lag_s": null,
-        "ok": false
-      },
-      {
-        "name": "espn",
-        "sport": "NBA",
-        "last_update": "2026-12-02T01:23:39Z",
-        "lag_s": 1.4,
-        "ok": true
-      },
-      {
-        "name": "espn_sum",
-        "sport": "NBA",
-        "last_update": "2026-12-02T01:23:40Z",
-        "lag_s": 0.24,
-        "ok": true
-      },
-      {
         "name": "nba3",
         "sport": "NBA",
         "last_update": null,
@@ -107463,15 +107463,15 @@
       {
         "name": "nbacdn",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:41Z",
+        "last_update": "2026-12-02T01:25:38Z",
         "lag_s": 0.01,
         "ok": true
       },
       {
         "name": "sleeper",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:40Z",
-        "lag_s": 0.85,
+        "last_update": "2026-12-02T01:25:36Z",
+        "lag_s": 1.29,
         "ok": true
       },
       {
@@ -107484,8 +107484,8 @@
       {
         "name": "espn",
         "sport": "NBA",
-        "last_update": "2026-12-02T01:23:39Z",
-        "lag_s": 0.64,
+        "last_update": "2026-12-02T01:25:38Z",
+        "lag_s": 0.93,
         "ok": true
       },
       {
@@ -107519,70 +107519,70 @@
       {
         "name": "nhl_api",
         "sport": "NHL",
-        "last_update": "2026-12-02T01:23:37Z",
+        "last_update": "2026-12-02T01:25:41Z",
+        "lag_s": 0.21,
+        "ok": true
+      },
+      {
+        "name": "espn",
+        "sport": "NHL",
+        "last_update": "2026-12-02T01:25:42Z",
+        "lag_s": 0.03,
+        "ok": true
+      },
+      {
+        "name": "espn_fc",
+        "sport": "NHL",
+        "last_update": "2026-12-02T01:25:41Z",
         "lag_s": 0.58,
         "ok": true
       },
       {
+        "name": "nhl_api",
+        "sport": "NHL",
+        "last_update": "2026-12-02T01:25:41Z",
+        "lag_s": 1.1,
+        "ok": true
+      },
+      {
         "name": "espn",
         "sport": "NHL",
-        "last_update": "2026-12-02T01:23:37Z",
-        "lag_s": 0.95,
+        "last_update": "2026-12-02T01:25:42Z",
+        "lag_s": 0.35,
         "ok": true
       },
       {
         "name": "espn_fc",
         "sport": "NHL",
-        "last_update": "2026-12-02T01:23:38Z",
-        "lag_s": 0.17,
+        "last_update": "2026-12-02T01:25:42Z",
+        "lag_s": 0.1,
         "ok": true
       },
       {
         "name": "nhl_api",
         "sport": "NHL",
-        "last_update": "2026-12-02T01:23:37Z",
-        "lag_s": 0.73,
+        "last_update": "2026-12-02T01:25:37Z",
+        "lag_s": 0.27,
         "ok": true
       },
       {
         "name": "espn",
         "sport": "NHL",
-        "last_update": "2026-12-02T01:23:37Z",
-        "lag_s": 1.12,
+        "last_update": "2026-12-02T01:25:37Z",
+        "lag_s": 0.52,
         "ok": true
       },
       {
         "name": "espn_fc",
         "sport": "NHL",
-        "last_update": "2026-12-02T01:23:37Z",
-        "lag_s": 0.36,
-        "ok": true
-      },
-      {
-        "name": "nhl_api",
-        "sport": "NHL",
-        "last_update": "2026-12-02T01:23:38Z",
-        "lag_s": 0.41,
-        "ok": true
-      },
-      {
-        "name": "espn",
-        "sport": "NHL",
-        "last_update": "2026-12-02T01:23:38Z",
-        "lag_s": 1.02,
-        "ok": true
-      },
-      {
-        "name": "espn_fc",
-        "sport": "NHL",
-        "last_update": "2026-12-02T01:23:38Z",
-        "lag_s": 0.48,
+        "last_update": "2026-12-02T01:25:37Z",
+        "lag_s": 0.1,
         "ok": true
       }
     ],
-    "ws_age_s": 0.230025053024292,
+    "ws_age_s": 0.09696817398071289,
     "cash_free": 1454.34,
-    "cash_tied": 75.29,
+    "cash_tied": 134.73,
     "kill": false,
     "armed": true,
     "outbox": {
