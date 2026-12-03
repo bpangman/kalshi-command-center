@@ -1,19 +1,19 @@
 {
   "key": "DPWT-NEGC26",
-  "generated_at": "2026-12-03T12:25:52.854090Z",
+  "generated_at": "2026-12-03T12:27:52.724634Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
     "headline": "In race (Ingame). Worst line -$50.",
     "confidence": "medium",
-    "confidence_note": "In-race steps follow the live race.",
+    "confidence_note": "The bot is up, but something needs a look.",
     "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 58,579, 7,880 resting. Worst line -$50. Floor protocol off."
+          "In race (Ingame). Sold 58,579, 7,880 resting. Worst line -$50. Floor protocol off. Bot is slow (checks every 1m, set for 30s)."
         ]
       },
       {
@@ -44,49 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "DPWT-NEGC26",
-    "ts": "2026-12-03T12:25:22Z"
+    "ts": "2026-12-03T12:27:23Z"
   },
   "posts": [
-    {
-      "id": "1796140031723-92c6dc",
-      "ts": "2026-12-01T15:44:56Z",
-      "book": "DPWT-NEGC26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 37: driver JROS x37 at 2.5c. Worst line -$236.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 37.0,
-        "fills": [
-          {
-            "side": "driver JROS",
-            "price": 0.025,
-            "qty": 37.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1796140353948-15950c",
-      "ts": "2026-12-01T15:50:21Z",
-      "book": "DPWT-NEGC26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 7: driver AHID x7 at 0.7c. Worst line -$236.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 7.0,
-        "fills": [
-          {
-            "side": "driver AHID",
-            "price": 0.007,
-            "qty": 7.0
-          }
-        ]
-      }
-    },
     {
       "id": "1796140515179-2d711d",
       "ts": "2026-12-01T15:52:57Z",
@@ -3520,18 +3480,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "1796300823426-4f6ca4",
+      "ts": "2026-12-03T12:24:45Z",
+      "book": "DPWT-NEGC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 26 (race floor first): driver JSMI x26 at 7.9c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 26.0,
+        "rows": 1
+      }
+    },
+    {
+      "id": "1796300843567-620dd9",
+      "ts": "2026-12-03T12:27:23Z",
+      "book": "DPWT-NEGC26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line -$50.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796241753283-c37b6f",
-      "ts": "2026-12-02T20:02:33Z",
-      "book": "DPWT-NEGC26",
-      "kind": "audit",
-      "source": "sentinel",
-      "text": "Empty side watch: 2 unexplained\n- DPWT-NEGC26 - Jayden Schaper has had no resting orders for at least 1415 min (reason unknown: no reason logged).\n- DPWT-NEGC26 - Matt Wallace has had no resting orders for at least 194 min (reason unknown: no reason logged).",
-      "severity": "warn"
-    },
     {
       "id": "1796242855959-074069",
       "ts": "2026-12-02T20:20:55Z",
@@ -4421,6 +4396,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+25 on Bryson DeChambeau @ 0.04 (maker)\nworst outcome now -50\nIf the race ends... you make\nMarcus Armitage: -50\nAngel Ayora: -50\nDan Bradbury: -50\nDavis Bryant: -50\nJorge Campillo: -50\nMartin Couvra: -50\nJoe Dean: -50\nAlejandro Del Rey: -50\nall others (58) >= -50",
+      "severity": "warn"
+    },
+    {
+      "id": "1796300838220-8fb8b8",
+      "ts": "2026-12-03T12:27:18Z",
+      "book": "DPWT-NEGC26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Qualifying moved 5 driver(s): Jacob Skov Olesen (+80%), Bryson DeChambeau (+45%), Joost Luiten (+33%), Ewen Ferguson (+29%), Alejandro Del Rey (+23%)",
       "severity": "warn"
     }
   ]
