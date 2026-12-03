@@ -1,19 +1,19 @@
 {
   "key": "DPWT-CAAO26",
-  "generated_at": "2026-12-03T18:12:06.474345Z",
+  "generated_at": "2026-12-03T18:14:45.419609Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
     "headline": "In race (Ingame). Worst line -$152.",
     "confidence": "medium",
-    "confidence_note": "In-race steps follow the live race.",
+    "confidence_note": "The bot is up, but something needs a look.",
     "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 58,024, 119,453 resting. Worst line -$152. Floor protocol off."
+          "In race (Ingame). Sold 58,024, 119,453 resting. Worst line -$152. Floor protocol off. Bot is slow (checks every 2m, set for 30s)."
         ]
       },
       {
@@ -44,29 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "DPWT-CAAO26",
-    "ts": "2026-12-03T18:11:59Z"
+    "ts": "2026-12-03T18:14:00Z"
   },
   "posts": [
-    {
-      "id": "1796250012996-90714c",
-      "ts": "2026-12-02T22:18:08Z",
-      "book": "DPWT-CAAO26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 683: driver DVAN x683 at 0.8c. Worst line -$278.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 683.0,
-        "fills": [
-          {
-            "side": "driver DVAN",
-            "price": 0.008,
-            "qty": 683.0
-          }
-        ]
-      }
-    },
     {
       "id": "1796250274556-4f45b6",
       "ts": "2026-12-02T22:22:27Z",
@@ -3889,18 +3869,19 @@
       "text": "In race (Ingame). Worst line -$152.",
       "severity": "info",
       "title": "Plan updated: In race (Ingame)"
+    },
+    {
+      "id": "1796321640204-4f153e",
+      "ts": "2026-12-03T18:14:00Z",
+      "book": "DPWT-CAAO26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line -$152.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796272044632-52b2d5",
-      "ts": "2026-12-03T04:27:24Z",
-      "book": "DPWT-CAAO26",
-      "kind": "audit",
-      "source": "bot",
-      "text": "+54 on Declan O'Donovan @ 0.01 (maker)\nworst outcome now -201\nIf the race ends... you make\nByeong Hun An: -201\nSam Bairstow: -201\nHaydn Barron: -201\nAustin Bautista: -201\nCorey Conners: -201\nRyan Fox: -201\nJoel Girrbach: -201\nRyo Hisatsune: -201\nall others (148) >= -201",
-      "severity": "warn"
-    },
     {
       "id": "1796272770688-35a21d",
       "ts": "2026-12-03T04:39:30Z",
@@ -4790,6 +4771,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+52 on Kiradech Aphibarnrat @ 0.02 (maker)\nworst outcome now -152\nIf the race ends... you make\nByeong Hun An: -152\nSam Bairstow: -152\nHaydn Barron: -152\nAustin Bautista: -152\nCorey Conners: -152\nRyan Fox: -152\nJoel Girrbach: -152\nRyo Hisatsune: -152\nall others (148) >= -152",
+      "severity": "warn"
+    },
+    {
+      "id": "1796321629967-e0fa1d",
+      "ts": "2026-12-03T18:13:49Z",
+      "book": "DPWT-CAAO26",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Empty side watch: 2 unexplained\n- DPWT-CAAO26 - Anthony Quayle has had no resting orders for at least 497 min (reason unknown: no reason logged).\n- DPWT-CAAO26 - Kiradech Aphibarnrat has had no resting orders for at least 10 min (reason unknown: no reason logged).",
       "severity": "warn"
     }
   ]
