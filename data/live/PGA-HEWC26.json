@@ -1,19 +1,19 @@
 {
   "key": "PGA-HEWC26",
-  "generated_at": "2026-12-03T16:07:39.801197Z",
+  "generated_at": "2026-12-03T16:09:55.241026Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
     "headline": "In race (Ingame). Worst line -$2.",
     "confidence": "medium",
-    "confidence_note": "The bot is up, but something needs a look.",
+    "confidence_note": "In-race steps follow the live race.",
     "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 21,963, 0 resting. Worst line -$2. Floor protocol off. Bot is slow (checks every 1m, set for 30s)."
+          "In race (Ingame). Sold 21,963, 0 resting. Worst line -$2. Floor protocol off."
         ]
       },
       {
@@ -44,38 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "PGA-HEWC26",
-    "ts": "2026-12-03T16:06:56Z"
+    "ts": "2026-12-03T16:08:57Z"
   },
   "posts": [
-    {
-      "id": "1796137231590-9b5fc3",
-      "ts": "2026-12-01T14:58:22Z",
-      "book": "PGA-HEWC26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 201: driver HMAT x201 at 3.6c. Worst line -$307.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 201.0,
-        "fills": [
-          {
-            "side": "driver HMAT",
-            "price": 0.036,
-            "qty": 201.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1796137593773-057e65",
-      "ts": "2026-12-01T15:06:33Z",
-      "book": "PGA-HEWC26",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the race ends now, vs bankroll\nAkshay Bhatia: -307\nJacob Bridgeman: -307\nSam Burns: -307\nMatt Fitzpatrick: -307\nRickie Fowler: -307\nChris Gotterup: -307\nSi Woo Kim: -307\nTom Kim: -307\nall others (14) >= -307\nCollected $705 premium ($13 fees) | Paper margin over fair $42 (not realized until settlement)\nEvent: Akshay Bhatia: running: T1 E; Cameron Young: running: T1 E\nCore posted book 0.50 | Worst now -307 | Cash free $14612\nAnchor age 277s (source: bovada_golf)",
-      "severity": "info"
-    },
     {
       "id": "1796138017382-8b2846",
       "ts": "2026-12-01T15:13:37Z",
@@ -3202,27 +3173,29 @@
       "text": "In race (Ingame). Worst line -$2.",
       "severity": "info",
       "title": "Plan updated: In race (Ingame)"
+    },
+    {
+      "id": "1796314077203-7baa11",
+      "ts": "2026-12-03T16:07:52Z",
+      "book": "PGA-HEWC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sharp price move on 19 drivers: driver ABHA, driver KBRA, driver SSTR.",
+      "severity": "info",
+      "title": "Price shock"
+    },
+    {
+      "id": "1796314077207-e3fffa",
+      "ts": "2026-12-03T16:07:57Z",
+      "book": "PGA-HEWC26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line -$2.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796143375079-2200f9",
-      "ts": "2026-12-01T16:42:55Z",
-      "book": "PGA-HEWC26",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (PGA-HEWC26): 2 ladder(s) stale 10+ min: KXPGATOUR-HEWC26-HMAT low 37c, KXPGATOUR-HEWC26-SSCH low 100c. Check the command center.",
-      "severity": "warn"
-    },
-    {
-      "id": "1796145301779-7acf5a",
-      "ts": "2026-12-01T17:15:01Z",
-      "book": "PGA-HEWC26",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (PGA-HEWC26): 1 ladder(s) stale 10+ min: KXPGATOUR-HEWC26-SSCH low 100c. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1796147117386-4b86aa",
       "ts": "2026-12-01T17:45:17Z",
@@ -4103,6 +4076,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "House21 race T-3 table\nIf the race ends... you make\nAkshay Bhatia: -2\nJacob Bridgeman: -2\nSam Burns: -2\nMatt Fitzpatrick: -2\nRickie Fowler: -2\nRyan Gerard: -2\nChris Gotterup: -2\nSi Woo Kim: -2\nall others (14) >= -2",
+      "severity": "warn"
+    },
+    {
+      "id": "1796314072446-841c72",
+      "ts": "2026-12-03T16:07:52Z",
+      "book": "PGA-HEWC26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: anchor fell back to kalshi - Bovada unavailable; pricing off the crowd's own book (ex our asks) with the fee-net TB check as the only guard",
+      "severity": "warn"
+    },
+    {
+      "id": "1796314072447-74d947",
+      "ts": "2026-12-03T16:07:52Z",
+      "book": "PGA-HEWC26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Qualifying moved 19 driver(s): Akshay Bhatia (+75%), Keegan Bradley (+72%), Sepp Straka (+70%), Tom Kim (+70%), Rickie Fowler (+68%), Michael Brennan (+68%), Robert MacIntyre (+68%), Ryan Gerard (+67%), J.J. Spaun (+67%), Si Woo Kim (+66%) and 9 more",
       "severity": "warn"
     }
   ]
