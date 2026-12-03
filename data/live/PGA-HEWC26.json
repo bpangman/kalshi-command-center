@@ -1,126 +1,52 @@
 {
   "key": "PGA-HEWC26",
-  "generated_at": "2026-12-03T16:03:10.944401Z",
+  "generated_at": "2026-12-03T16:05:17.540855Z",
   "plan": {
     "engine": "race",
-    "phase": "Green flag handoff",
-    "headline": "Green flag handoff for the green flag 9:51am CT. Worst line -$2, final target $0.",
+    "phase": "In race (Ingame)",
+    "headline": "In race (Ingame). Worst line -$2.",
     "confidence": "medium",
     "confidence_note": "The bot is up, but something needs a look.",
-    "checks_every_s": 72,
+    "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Green flag handoff, green flag 9:51am CT. Sold 21,963, 0 resting. Worst line -$2. Bot is slow (checks every 1m, set for 30s)."
+          "In race (Ingame). Sold 21,963, 0 resting. Worst line -$2. Floor protocol off. Bot is slow (checks every 1m, set for 30s)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No contender is lagging."
+          "No lag rule in the race; the engine follows the running order."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A driver gets a new wave when 90% of what he offered has sold.",
-          "Waves stop 8:51am CT."
+          "New contracts post through the in-race ladder inside the floor rules."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It stops a driver whose line falls under -$1,000.",
-          "Glide is running: limit unknown, worst line -$2, final $0 at 9:51am CT.",
-          "Under the limit it trims rows, buys back cheaply, and sells to close gaps from 8:21am CT.",
-          "Even-up from 8:51am CT, last-resort take from 9:31am CT, green flag 9:51am CT."
+          "The floor rule tightens the book as the race goes on."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: waves, price steps and the glide run by rule. The worst line may not fully close."
+          "Yes, it follows the race and raises its floor as it goes."
         ]
       }
     ],
     "next_steps": [],
     "sides": [],
     "book": "PGA-HEWC26",
-    "ts": "2026-12-03T16:02:54Z"
+    "ts": "2026-12-03T16:04:55Z"
   },
   "posts": [
-    {
-      "id": "1796134692444-59b425",
-      "ts": "2026-12-01T14:18:12Z",
-      "book": "PGA-HEWC26",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 5,636 resting. Next: Risk glide starts, Thu 5:51am CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796135599252-37d419",
-      "ts": "2026-12-01T14:33:19Z",
-      "book": "PGA-HEWC26",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 5,636 resting. Next: Risk glide starts, Thu 5:51am CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796135981988-eb1db3",
-      "ts": "2026-12-01T14:37:38Z",
-      "book": "PGA-HEWC26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 2: driver HMAT x2 at 3.6c. Worst line -$319.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 2.0,
-        "fills": [
-          {
-            "side": "driver HMAT",
-            "price": 0.036,
-            "qty": 2.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1796136344761-ba6b64",
-      "ts": "2026-12-01T14:43:27Z",
-      "book": "PGA-HEWC26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 128: driver HMAT x128 at 3.6c. Worst line -$314.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 128.0,
-        "fills": [
-          {
-            "side": "driver HMAT",
-            "price": 0.036,
-            "qty": 128.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1796137110734-2ba4dd",
-      "ts": "2026-12-01T14:58:30Z",
-      "book": "PGA-HEWC26",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 5,305 resting. Next: Risk glide starts, Thu 5:51am CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796137231590-9b5fc3",
       "ts": "2026-12-01T14:58:22Z",
@@ -3226,18 +3152,59 @@
       "text": "Green flag handoff for the green flag 9:51am CT. Worst line -$2, final target $0.",
       "severity": "info",
       "title": "Plan updated: Green flag handoff"
+    },
+    {
+      "id": "1796313875130-d07dee",
+      "ts": "2026-12-03T16:04:22Z",
+      "book": "PGA-HEWC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: green flag - 3 min. cutover_keep_resting on: keeping every resting order for the in-race engine, one flatten p",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796313875130-34bbbd",
+      "ts": "2026-12-03T16:04:22Z",
+      "book": "PGA-HEWC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: flatten: sell-light-only plan reached the target (pre-race buyback skipped: salvage_pregame_buybacks=never (Bl",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1796313875131-bd2890",
+      "ts": "2026-12-03T16:04:22Z",
+      "book": "PGA-HEWC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: tier3 last-resort: pre-race buyback skipped: salvage_pregame_buybacks=never (Blake 2026-10-02: make it up in-r",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1796313895409-4a12b2",
+      "ts": "2026-12-03T16:04:55Z",
+      "book": "PGA-HEWC26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Green flag handoff to In race (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796313895412-c27d8a",
+      "ts": "2026-12-03T16:04:55Z",
+      "book": "PGA-HEWC26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line -$2.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796143210322-c88737",
-      "ts": "2026-12-01T16:40:10Z",
-      "book": "PGA-HEWC26",
-      "kind": "audit",
-      "source": "bot",
-      "text": "+459 on Hideki Matsuyama @ 0.04 (maker)\nworst outcome now -273\nIf the race ends... you make\nAkshay Bhatia: -273\nJacob Bridgeman: -273\nSam Burns: -273\nMatt Fitzpatrick: -273\nRickie Fowler: -273\nChris Gotterup: -273\nSi Woo Kim: -273\nTom Kim: -273\nall others (14) >= -273",
-      "severity": "warn"
-    },
     {
       "id": "1796143375079-2200f9",
       "ts": "2026-12-01T16:42:55Z",
@@ -4128,6 +4095,15 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (PGA-HEWC26): 0 resting orders across every market, in-game and open. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1796313862154-a8447d",
+      "ts": "2026-12-03T16:04:22Z",
+      "book": "PGA-HEWC26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House21 race T-3 table\nIf the race ends... you make\nAkshay Bhatia: -2\nJacob Bridgeman: -2\nSam Burns: -2\nMatt Fitzpatrick: -2\nRickie Fowler: -2\nRyan Gerard: -2\nChris Gotterup: -2\nSi Woo Kim: -2\nall others (14) >= -2",
+      "severity": "warn"
     }
   ]
 }
