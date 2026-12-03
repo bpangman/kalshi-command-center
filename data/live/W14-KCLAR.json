@@ -1,13 +1,13 @@
 {
   "key": "W14-KCLAR",
-  "generated_at": "2026-12-03T22:14:43.366265Z",
+  "generated_at": "2026-12-03T22:17:06.600964Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
     "headline": "Building toward kickoff 7:15pm CT. Worst line -$310, goal -$150.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
-    "checks_every_s": 60,
+    "confidence": "medium",
+    "confidence_note": "The bot is up, but something needs a look.",
+    "checks_every_s": 62,
     "moves": [
       {
         "side": "KC by 1-6",
@@ -69,24 +69,28 @@
         "resting": "1,106 @ 12-18c",
         "exposure": 656.82,
         "exposure_text": "+$657",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-04T00:55:00Z",
+        "move": "Hold price at 12c",
+        "when": "crowd pays 12c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-01T13:22:13Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-01T13:22:13Z",
+        "lag_note": "Price 12c matches the crowd."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 3,616, 2,065 resting. Worst line -$310 (goal -$150)."
+          "Pregame build, kickoff 7:15pm CT. Sold 3,616, 2,065 resting. Worst line -$310 (goal -$150). Bot is slow (checks every 1m, set for 20s)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): KC by 15+.",
+          "KC by 15+: 967 behind. Price 12c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -152,7 +156,7 @@
         "held": 12.0,
         "resting": 1106.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.12
       },
       {
@@ -181,62 +185,9 @@
       }
     ],
     "book": "W14-KCLAR",
-    "ts": "2026-12-03T22:14:18Z"
+    "ts": "2026-12-03T22:16:19Z"
   },
   "posts": [
-    {
-      "id": "1796166284420-ed10eb",
-      "ts": "2026-12-01T23:04:44Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nLAR 1-6: -23 (-0.2% of bankroll)\nLAR 7-14: +11 (+0.1% of bankroll)\nLAR 15+: +11 (+0.1% of bankroll)\nKC 1-6: +11 (+0.1% of bankroll)\nKC 7-14: -1 (-0.0% of bankroll)\nKC 15+: -1 (-0.0% of bankroll)\nCollected $11 premium ($0 fees) | Paper margin over fair $1 (not realized until settlement)\nheld / resting\nLAR 1-6: 34 / 537\nLAR 7-14: 0 / 900\nLAR 15+: 0 / 650\nKC 1-6: 0 / 594\nKC 7-14: 12 / 563\nKC 15+: 12 / 988\nPosted book 1.10 | Sold avg 1.061 | Worst now -236 | Cash free $2500\nAnchor age 0s | Last fill 16337s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1796166882898-e258e1",
-      "ts": "2026-12-01T23:12:28Z",
-      "book": "W14-KCLAR",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Posted 14 (SPORTSBOOK rate row (listed 0.): KC by 1-6 x14 at 23c.",
-      "severity": "info",
-      "title": "Orders posted",
-      "data": {
-        "contracts": 14.0,
-        "rows": 1
-      }
-    },
-    {
-      "id": "1796167668110-31bb33",
-      "ts": "2026-12-01T23:27:48Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,246 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796168493618-bdfc8c",
-      "ts": "2026-12-01T23:39:31Z",
-      "book": "W14-KCLAR",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 77: LAR by 15+ x77 at 11c. Worst line -$57.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 77.0,
-        "fills": [
-          {
-            "side": "LAR by 15+",
-            "price": 0.11,
-            "qty": 77.0
-          }
-        ]
-      }
-    },
     {
       "id": "1796169279023-f4038c",
       "ts": "2026-12-01T23:54:39Z",
@@ -3528,6 +3479,60 @@
       "text": "Row sold out: LAR by 7-14 at 17c (47 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1796336132697-78fbd3",
+      "ts": "2026-12-03T22:15:32Z",
+      "book": "W14-KCLAR",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nLAR 1-6: -226 (-2.1% of bankroll)\nLAR 7-14: -278 (-2.6% of bankroll)\nLAR 15+: +63 (+0.6% of bankroll)\nKC 1-6: -310 (-2.9% of bankroll)\nKC 7-14: +492 (+4.7% of bankroll)\nKC 15+: +657 (+6.2% of bankroll)\nCollected $669 premium ($0 fees) | Paper margin over fair $32 (not realized until settlement)\nEvent: LAR 7-14: LAR 0-0, Q0 0:00; KC 7-14: KC 0-0, Q0 0:00\nheld / resting\nLAR 1-6: 895 / 60\nLAR 7-14: 947 / 12\nLAR 15+: 606 / 372\nKC 1-6: 979 / 117\nKC 7-14: 177 / 398\nKC 15+: 12 / 1106\nPosted book 1.10 | Sold avg 1.044 | Worst now -149 | Cash free $2500\nAnchor age 0s | Last fill 157s ago",
+      "severity": "info"
+    },
+    {
+      "id": "1796336139724-aa7b59",
+      "ts": "2026-12-03T22:15:33Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Checkpoint: worst line -$310. Lagging: KC by 15+.",
+      "severity": "info",
+      "title": "Checkpoint"
+    },
+    {
+      "id": "1796336139724-3c5865",
+      "ts": "2026-12-03T22:13:27Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 272: LAR by 7-14 x218 at 18c, LAR by 7-14 x54 at 17c. Worst line -$310.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 272.0,
+        "fills": [
+          {
+            "side": "LAR by 7-14",
+            "price": 0.18,
+            "qty": 218.0
+          },
+          {
+            "side": "LAR by 7-14",
+            "price": 0.17,
+            "qty": 54.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796336179921-787a29",
+      "ts": "2026-12-03T22:16:19Z",
+      "book": "W14-KCLAR",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$310, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
