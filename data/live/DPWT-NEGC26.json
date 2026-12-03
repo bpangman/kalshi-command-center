@@ -1,6 +1,6 @@
 {
   "key": "DPWT-NEGC26",
-  "generated_at": "2026-12-03T04:35:52.914620Z",
+  "generated_at": "2026-12-03T04:38:10.279424Z",
   "plan": {
     "engine": "race",
     "phase": "Risk glide",
@@ -64,49 +64,9 @@
     ],
     "sides": [],
     "book": "DPWT-NEGC26",
-    "ts": "2026-12-03T04:35:45Z"
+    "ts": "2026-12-03T04:37:46Z"
   },
   "posts": [
-    {
-      "id": "1796100449408-472f95",
-      "ts": "2026-12-01T04:45:15Z",
-      "book": "DPWT-NEGC26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 1: driver CBEZ x1 at 3.5c. Worst line -$470.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 1.0,
-        "fills": [
-          {
-            "side": "driver CBEZ",
-            "price": 0.035,
-            "qty": 1.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1796100750998-1f592f",
-      "ts": "2026-12-01T04:50:27Z",
-      "book": "DPWT-NEGC26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 55: driver BWIE x55 at 1.6c. Worst line -$469.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 55.0,
-        "fills": [
-          {
-            "side": "driver BWIE",
-            "price": 0.016,
-            "qty": 55.0
-          }
-        ]
-      }
-    },
     {
       "id": "1796101133437-989362",
       "ts": "2026-12-01T04:58:30Z",
@@ -3757,18 +3717,27 @@
       "source": "bot",
       "text": "Inactivity on DPWT-NEGC26: 0 orders posted in 10 min while the market traded 31189 contracts. Cause: the ESPN feed was stale, so the ladder was only posting defensive spike prices. Remedy: priced off Kalshi's own book with the join rung for 15 min.",
       "severity": "info"
+    },
+    {
+      "id": "1796272632198-d24a3c",
+      "ts": "2026-12-03T04:37:12Z",
+      "book": "DPWT-NEGC26",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the race ends now, vs bankroll\nMarcus Armitage: -84\nAngel Ayora: -84\nDan Bradbury: -84\nDavis Bryant: -84\nMartin Couvra: -84\nJoe Dean: -84\nWenyi Ding: -84\nHennie Du Plessis: -84\nall others (58) >= -84\nCollected $916 premium ($0 fees) | Paper margin over fair $72 (not realized until settlement)\nEvent: Adrian Otaegui: running: T1 E; Adrien Saddier: running: T1 E\nCore posted book 0.12 | Worst now -84 | Cash free $14336\nAnchor age 150468s (source: bovada_golf)",
+      "severity": "info"
+    },
+    {
+      "id": "1796272632211-143888",
+      "ts": "2026-12-03T04:37:12Z",
+      "book": "DPWT-NEGC26",
+      "kind": "text",
+      "source": "bot",
+      "text": "Inactivity on DPWT-NEGC26: 0 orders posted in 10 min while the market traded 28525 contracts. Cause: no specific cause could be identified.",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1796175796349-8222fd",
-      "ts": "2026-12-02T01:43:16Z",
-      "book": "DPWT-NEGC26",
-      "kind": "audit",
-      "source": "sentinel",
-      "text": "Empty side watch: 1 unexplained\n- DPWT-NEGC26 - Jayden Schaper has had no resting orders for at least 315 min (reason unknown: no reason logged).",
-      "severity": "warn"
-    },
     {
       "id": "1796176471548-e5e779",
       "ts": "2026-12-02T01:54:31Z",
@@ -4658,6 +4627,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (DPWT-NEGC26): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=31610. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796272610073-fdd01a",
+      "ts": "2026-12-03T04:36:50Z",
+      "book": "DPWT-NEGC26",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (DPWT-NEGC26): inactive, cause=feed_stale, remedy=kalshi_only_join, posts_last_10m=0, market_volume_last_30m=33619. Check the command center.",
       "severity": "warn"
     }
   ]
