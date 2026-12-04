@@ -1,10 +1,10 @@
 {
   "key": "W14-KCLAR",
-  "generated_at": "2026-12-04T00:49:46.719141Z",
+  "generated_at": "2026-12-04T00:52:03.102932Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:15pm CT. Worst line -$180, goal -$150.",
+    "headline": "Building toward kickoff 7:15pm CT. Worst line -$65, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "KC by 1-6",
         "resting": "4 @ 24-27c",
-        "exposure": -180.23,
-        "exposure_text": "-$180",
+        "exposure": -64.67,
+        "exposure_text": "-$65",
         "move": "Holding",
         "when": "no move planned until paid balancing starts at 6:55pm CT",
         "at": null,
@@ -21,10 +21,21 @@
         "last_fill": "2026-12-04T00:31:10Z"
       },
       {
+        "side": "KC by 15+",
+        "resting": "4 @ 13-18c",
+        "exposure": -59.67,
+        "exposure_text": "-$60",
+        "move": "Paid balancing (trickle)",
+        "when": "starts 6:55pm CT, up to $100 in all",
+        "at": "2026-12-04T00:55:00Z",
+        "stuck": false,
+        "last_fill": "2026-12-04T00:50:58Z"
+      },
+      {
         "side": "LAR by 7-14",
         "resting": "32 @ 19c",
-        "exposure": -147.23,
-        "exposure_text": "-$147",
+        "exposure": -31.67,
+        "exposure_text": "-$32",
         "move": "Paid balancing (trickle)",
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-04T00:55:00Z",
@@ -34,8 +45,8 @@
       {
         "side": "KC by 7-14",
         "resting": "52 @ 18-21c",
-        "exposure": -127.03,
-        "exposure_text": "-$127",
+        "exposure": -11.47,
+        "exposure_text": "-$11",
         "move": "Paid balancing (trickle)",
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-04T00:55:00Z",
@@ -44,9 +55,9 @@
       },
       {
         "side": "LAR by 1-6",
-        "resting": "74 @ 23-24c",
-        "exposure": -95.23,
-        "exposure_text": "-$95",
+        "resting": "71 @ 24c",
+        "exposure": 20.33,
+        "exposure_text": "+$20",
         "move": "Paid balancing (trickle)",
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-04T00:55:00Z",
@@ -56,42 +67,28 @@
       {
         "side": "LAR by 15+",
         "resting": "372 @ 12-14c",
-        "exposure": 193.65,
-        "exposure_text": "+$194",
+        "exposure": 309.21,
+        "exposure_text": "+$309",
         "move": "Step price down 1c (12c to 11c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-04T00:49:29Z",
+        "at": "2026-12-04T00:51:29Z",
         "stuck": false,
         "also": "Also: paid balancing starts 6:55pm CT",
         "last_fill": "2026-12-03T17:27:54Z",
         "lag_note": "Steps to 11c at the next check."
-      },
-      {
-        "side": "KC by 15+",
-        "resting": "967 @ 12-18c",
-        "exposure": 787.77,
-        "exposure_text": "+$788",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-04T00:55:00Z",
-        "stuck": false,
-        "also": "Also: price step",
-        "last_fill": "2026-12-01T13:22:13Z",
-        "lag_note": "Price 12c matches the crowd."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 4,367, 1,501 resting. Worst line -$180 (goal -$150)."
+          "Pregame build, kickoff 7:15pm CT. Sold 5,330, 535 resting. Worst line -$65 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): KC by 15+, LAR by 15+.",
-          "KC by 15+: 968 behind. Price 12c matches the crowd.",
+          "Lagging (150+ behind the leader): LAR by 15+.",
           "LAR by 15+: 374 behind. Steps to 11c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
@@ -100,7 +97,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$180 is better than -$200.",
+          "Gate open: worst line -$65 is better than -$200.",
           "Batches used: 14 (max 3 per side)."
         ]
       },
@@ -150,19 +147,19 @@
       },
       {
         "label": "KC by 15+",
-        "held": 12.0,
-        "resting": 967.0,
+        "held": 975.0,
+        "resting": 4.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.12
+        "status": "even",
+        "price": 0.13
       },
       {
         "label": "LAR by 1-6",
         "held": 895.0,
-        "resting": 74.0,
+        "resting": 71.0,
         "target": null,
         "status": "even",
-        "price": 0.23
+        "price": 0.24
       },
       {
         "label": "LAR by 7-14",
@@ -182,38 +179,9 @@
       }
     ],
     "book": "W14-KCLAR",
-    "ts": "2026-12-04T00:49:29Z"
+    "ts": "2026-12-04T00:51:29Z"
   },
   "posts": [
-    {
-      "id": "1796191628907-ae305c",
-      "ts": "2026-12-02T06:07:08Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nLAR 1-6: +10 (+0.1% of bankroll)\nLAR 7-14: +44 (+0.4% of bankroll)\nLAR 15+: -33 (-0.3% of bankroll)\nKC 1-6: +30 (+0.3% of bankroll)\nKC 7-14: -74 (-0.7% of bankroll)\nKC 15+: +32 (+0.3% of bankroll)\nCollected $44 premium ($0 fees) | Paper margin over fair $4 (not realized until settlement)\nheld / resting\nLAR 1-6: 34 / 537\nLAR 7-14: 0 / 900\nLAR 15+: 77 / 573\nKC 1-6: 14 / 594\nKC 7-14: 117 / 458\nKC 15+: 12 / 988\nPosted book 1.10 | Sold avg 1.061 | Worst now -233 | Cash free $2500\nAnchor age 0s | Last fill 10009s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1796192512139-611881",
-      "ts": "2026-12-02T06:21:52Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,050 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796193417850-65da50",
-      "ts": "2026-12-02T06:36:57Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,050 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796194323701-201bd2",
       "ts": "2026-12-02T06:52:03Z",
@@ -3574,6 +3542,36 @@
       "source": "bot",
       "text": "If the game ends... you make\nLAR 1-6: -95 (-0.9% of bankroll)\nLAR 7-14: -147 (-1.4% of bankroll)\nLAR 15+: +194 (+1.8% of bankroll)\nKC 1-6: -180 (-1.7% of bankroll)\nKC 7-14: -127 (-1.2% of bankroll)\nKC 15+: +788 (+7.5% of bankroll)\nCollected $800 premium ($0 fees) | Paper margin over fair $35 (not realized until settlement)\nEvent: LAR 7-14: LAR 0-0, Q0 0:00; KC 7-14: KC 0-0, Q0 0:00\nheld / resting\nLAR 1-6: 895 / 74\nLAR 7-14: 947 / 32\nLAR 15+: 606 / 372\nKC 1-6: 980 / 4\nKC 7-14: 927 / 52\nKC 15+: 12 / 967\nPosted book 1.11 | Sold avg 1.024 | Worst now +12 | Cash free $2500\nAnchor age 0s | Last fill 921s ago",
       "severity": "info"
+    },
+    {
+      "id": "1796345469870-57dfef",
+      "ts": "2026-12-04T00:51:08Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balanced enough: worst line -$65 beats the -$150 goal. Paid balancing is off.",
+      "severity": "info",
+      "title": "Even"
+    },
+    {
+      "id": "1796345469871-c1b308",
+      "ts": "2026-12-04T00:51:08Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: KC by 15+ at 12c (963 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1796345489936-9eb7cb",
+      "ts": "2026-12-04T00:51:29Z",
+      "book": "W14-KCLAR",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$65, goal -$150. Next: Paid balancing starts, 6:55pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
