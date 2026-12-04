@@ -1,19 +1,19 @@
 {
   "key": "DPWT-CAAO26",
-  "generated_at": "2026-12-04T23:17:26.156670Z",
+  "generated_at": "2026-12-04T23:20:24.111601Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
     "headline": "In race (Ingame). Worst line -$119.",
     "confidence": "medium",
-    "confidence_note": "In-race steps follow the live race.",
+    "confidence_note": "The bot is up, but something needs a look.",
     "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 63,034, 119,453 resting. Worst line -$119. Floor protocol off."
+          "In race (Ingame). Sold 63,034, 119,453 resting. Worst line -$119. Floor protocol off. Bot is slow (checks every 48s, set for 30s)."
         ]
       },
       {
@@ -44,29 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "DPWT-CAAO26",
-    "ts": "2026-12-04T23:16:54Z"
+    "ts": "2026-12-04T23:19:56Z"
   },
   "posts": [
-    {
-      "id": "1796336825452-6b221b",
-      "ts": "2026-12-03T22:27:05Z",
-      "book": "DPWT-CAAO26",
-      "kind": "plan",
-      "source": "narrator",
-      "text": "In race (Ingame). Worst line -$149.",
-      "severity": "info",
-      "title": "Plan updated: In race (Ingame)"
-    },
-    {
-      "id": "1796336845581-a73b08",
-      "ts": "2026-12-03T22:27:22Z",
-      "book": "DPWT-CAAO26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sharp price move on 1 driver: driver ZYAN.",
-      "severity": "info",
-      "title": "Price shock"
-    },
     {
       "id": "1796336885857-95d2a4",
       "ts": "2026-12-03T22:28:05Z",
@@ -3266,18 +3246,39 @@
       "text": "In race (Ingame). Worst line -$119.",
       "severity": "info",
       "title": "Plan updated: In race (Ingame)"
+    },
+    {
+      "id": "1796426295374-73f58b",
+      "ts": "2026-12-04T23:16:02Z",
+      "book": "DPWT-CAAO26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 24: driver RSTE x24 at 7.6c. Worst line -$119.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 24.0,
+        "fills": [
+          {
+            "side": "driver RSTE",
+            "price": 0.076,
+            "qty": 24.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796426335615-2098fa",
+      "ts": "2026-12-04T23:18:55Z",
+      "book": "DPWT-CAAO26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line -$119.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796358133758-44dccb",
-      "ts": "2026-12-04T04:22:13Z",
-      "book": "DPWT-CAAO26",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (DPWT-CAAO26): 17 ladder(s) stale 10+ min: KXDPWORLDTOUR-CAAO26-EBAK low 25c, KXDPWORLDTOUR-CAAO26-JBUC low 782c, KXDPWORLDTOUR-CAAO26-FCEL low 81c, KXDPWORLDTOUR-CAAO26-UCOU low 408c, KXDPWORLDTOUR-CAAO26-JDEB low 105c, KXDPWORLDTOUR-CAAO26-TGIR low 782c, KXDPWORLDTOUR-CAAO26-OGUI low 79c, KXDPWORLDTOUR-CAAO26-JLEE low 100c, KXDPWORLDTOUR-CAAO26-TMOR high 76c, KXDPWORLDTOUR-CAAO26-MSAN low 781c, KXDPWORLDTOUR-CAAO26-JSCR low 782c, KXDPWORLDTOUR-CAAO26-JSEN low 783c, KXDPWORLDTOUR-CAAO26-SSOD low 107c, KXDPWORLDTOUR-CAAO26-BSTO low 780c, KXDPWORLDTOUR-CAAO26-CSYM low 101c, KXDPWORLDTOUR-CAAO26-ATRU low 783c, KXDPWORLDTOUR-CAAO26-AWIL low 783c. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1796358201981-e0939a",
       "ts": "2026-12-04T04:23:21Z",
@@ -4167,6 +4168,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 3 unexplained\n- DPWT-CAAO26 - Kevin Yu has had no resting orders for at least 193 min (reason unknown: no reason logged).\n- DPWT-CAAO26 - Lucas Herbert has had no resting orders for at least 193 min (reason unknown: no reason logged).\n- DPWT-CAAO26 - Sebastian Friedrichsen has had no resting orders for at least 193 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1796426295728-a40e69",
+      "ts": "2026-12-04T23:18:15Z",
+      "book": "DPWT-CAAO26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Qualifying moved 1 driver(s): Alex Noren (+32%)",
       "severity": "warn"
     }
   ]
