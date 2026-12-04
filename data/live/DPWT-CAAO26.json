@@ -1,6 +1,6 @@
 {
   "key": "DPWT-CAAO26",
-  "generated_at": "2026-12-04T00:37:27.271391Z",
+  "generated_at": "2026-12-04T00:39:27.028805Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 59,892, 119,453 resting. Worst line -$139. Floor protocol off. Bot is slow (checks every 53s, set for 30s)."
+          "In race (Ingame). Sold 59,892, 119,453 resting. Worst line -$139. Floor protocol off. Bot is slow (checks every 1m, set for 30s)."
         ]
       },
       {
@@ -44,19 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "DPWT-CAAO26",
-    "ts": "2026-12-04T00:37:05Z"
+    "ts": "2026-12-04T00:39:05Z"
   },
   "posts": [
-    {
-      "id": "1796266614238-8cb05c",
-      "ts": "2026-12-03T02:56:54Z",
-      "book": "DPWT-CAAO26",
-      "kind": "plan",
-      "source": "narrator",
-      "text": "In race (Ingame). Worst line -$217.",
-      "severity": "info",
-      "title": "Plan updated: In race (Ingame)"
-    },
     {
       "id": "1796266654370-604112",
       "ts": "2026-12-03T02:55:27Z",
@@ -3594,18 +3584,34 @@
       "text": "In race (Ingame). Worst line -$139.",
       "severity": "info",
       "title": "Plan updated: In race (Ingame)"
+    },
+    {
+      "id": "1796344745875-d991de",
+      "ts": "2026-12-04T00:37:03Z",
+      "book": "DPWT-CAAO26",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 354: driver UCOU x254 at 0.5c, driver UCOU x100 at 0.3c. Worst line -$139.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 354.0,
+        "fills": [
+          {
+            "side": "driver UCOU",
+            "price": 0.005,
+            "qty": 254.0
+          },
+          {
+            "side": "driver UCOU",
+            "price": 0.003,
+            "qty": 100.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1796307182756-d94076",
-      "ts": "2026-12-03T14:13:02Z",
-      "book": "DPWT-CAAO26",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (DPWT-CAAO26): 16 ladder(s) stale 10+ min: KXDPWORLDTOUR-CAAO26-KAPH high 52c, KXDPWORLDTOUR-CAAO26-EBAK high 25c, KXDPWORLDTOUR-CAAO26-SFRI low 783c, KXDPWORLDTOUR-CAAO26-JGIB low 784c, KXDPWORLDTOUR-CAAO26-RLAN low 103c, KXDPWORLDTOUR-CAAO26-JLEE low 100c, KXDPWORLDTOUR-CAAO26-CLUC low 41c, KXDPWORLDTOUR-CAAO26-RMAN high 30c, KXDPWORLDTOUR-CAAO26-TNAG low 100c, KXDPWORLDTOUR-CAAO26-MSAN low 100c, KXDPWORLDTOUR-CAAO26-JSCR low 782c, KXDPWORLDTOUR-CAAO26-JSEN low 783c, KXDPWORLDTOUR-CAAO26-HTAK low 682c, KXDPWORLDTOUR-CAAO26-ATRU low 100c, KXDPWORLDTOUR-CAAO26-HVAR low 57c, KXDPWORLDTOUR-CAAO26-AWIL low 100c. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1796307915078-30aa60",
       "ts": "2026-12-03T14:25:15Z",
@@ -4495,6 +4501,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Qualifying moved 1 driver(s): Joaquin Niemann (+21%)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796344746769-d05a81",
+      "ts": "2026-12-04T00:39:06Z",
+      "book": "DPWT-CAAO26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Golf DPWT-CAAO26: trimmed resting sells in place (Ugo Coussaud by 272) so one sweep cannot push a golfer under the floor. Nothing cancelled, queue place kept.",
       "severity": "warn"
     }
   ]
