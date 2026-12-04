@@ -1,124 +1,47 @@
 {
   "key": "W14-KCLAR",
-  "generated_at": "2026-12-04T01:10:22.277641Z",
+  "generated_at": "2026-12-04T01:13:18.814564Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$28.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$28.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "KC by 1-6",
-        "resting": "4 @ 24-27c",
-        "exposure": -27.95,
-        "exposure_text": "-$28",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-04T00:31:10Z"
-      },
-      {
-        "side": "KC by 15+",
-        "resting": "4 @ 13-18c",
-        "exposure": -22.95,
-        "exposure_text": "-$23",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-04T00:50:58Z"
-      },
-      {
-        "side": "LAR by 7-14",
-        "resting": "32 @ 19c",
-        "exposure": 5.05,
-        "exposure_text": "+$5",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-03T22:12:54Z"
-      },
-      {
-        "side": "KC by 7-14",
-        "resting": "52 @ 18-21c",
-        "exposure": 25.25,
-        "exposure_text": "+$25",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-04T00:13:19Z"
-      },
-      {
-        "side": "LAR by 15+",
-        "resting": "66 @ 13-14c",
-        "exposure": 39.93,
-        "exposure_text": "+$40",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-04T00:59:33Z"
-      },
-      {
-        "side": "LAR by 1-6",
-        "resting": "71 @ 24c",
-        "exposure": 57.05,
-        "exposure_text": "+$57",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-03T19:19:42Z"
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 5,636, 229 resting. Worst line -$28 (goal -$150)."
+          "In game (Ingame). Sold 5,636, 229 resting. Worst line -$28. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$28 is better than -$150.",
-          "Batches used: 14 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$28; spent $0 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-04T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "KC by 1-6",
@@ -126,7 +49,7 @@
         "resting": 4.0,
         "target": null,
         "status": "even",
-        "price": 0.24
+        "price": null
       },
       {
         "label": "KC by 7-14",
@@ -134,7 +57,7 @@
         "resting": 52.0,
         "target": null,
         "status": "even",
-        "price": 0.18
+        "price": null
       },
       {
         "label": "KC by 15+",
@@ -142,7 +65,7 @@
         "resting": 4.0,
         "target": null,
         "status": "even",
-        "price": 0.13
+        "price": null
       },
       {
         "label": "LAR by 1-6",
@@ -150,7 +73,7 @@
         "resting": 71.0,
         "target": null,
         "status": "even",
-        "price": 0.24
+        "price": null
       },
       {
         "label": "LAR by 7-14",
@@ -158,7 +81,7 @@
         "resting": 32.0,
         "target": null,
         "status": "even",
-        "price": 0.19
+        "price": null
       },
       {
         "label": "LAR by 15+",
@@ -166,62 +89,21 @@
         "resting": 66.0,
         "target": null,
         "status": "even",
-        "price": 0.13
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W14-KCLAR",
-    "ts": "2026-12-04T01:09:37Z"
+    "ts": "2026-12-04T01:12:39Z"
   },
   "posts": [
-    {
-      "id": "1796206208779-967d26",
-      "ts": "2026-12-02T10:10:08Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nLAR 1-6: +13 (+0.1% of bankroll)\nLAR 7-14: +46 (+0.4% of bankroll)\nLAR 15+: -30 (-0.3% of bankroll)\nKC 1-6: +32 (+0.3% of bankroll)\nKC 7-14: -85 (-0.8% of bankroll)\nKC 15+: +34 (+0.3% of bankroll)\nCollected $46 premium ($0 fees) | Paper margin over fair $4 (not realized until settlement)\nheld / resting\nLAR 1-6: 34 / 537\nLAR 7-14: 0 / 900\nLAR 15+: 77 / 573\nKC 1-6: 14 / 594\nKC 7-14: 131 / 444\nKC 15+: 12 / 988\nPosted book 1.10 | Sold avg 1.061 | Worst now -233 | Cash free $2500\nAnchor age 0s | Last fill 7220s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1796206248800-5aa88f",
-      "ts": "2026-12-02T10:10:48Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,036 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796207154541-829985",
-      "ts": "2026-12-02T10:25:54Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,036 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796208060729-3399e1",
-      "ts": "2026-12-02T10:41:00Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,036 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796208966643-6ed67f",
-      "ts": "2026-12-02T10:56:06Z",
-      "book": "W14-KCLAR",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,036 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796209861842-de54ad",
       "ts": "2026-12-02T11:11:01Z",
@@ -3585,6 +3467,55 @@
       "text": "Bot note: COVERAGE-CAP clipped KC1TO6 89 -> 59@0.23 (REPLENISH batch #7): held 980, cap 1043 [tighten 1.07x]",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1796346637872-22bee9",
+      "ts": "2026-12-04T01:10:37Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP clipped KC1TO6 89 -> 36@0.23 (REPLENISH batch #7): held 980, cap 1021 [tighten 1.05x]",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1796346738830-8c1762",
+      "ts": "2026-12-04T01:12:01Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -27.95, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796346759019-d57e49",
+      "ts": "2026-12-04T01:12:39Z",
+      "book": "W14-KCLAR",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796346759019-772ca3",
+      "ts": "2026-12-04T01:12:39Z",
+      "book": "W14-KCLAR",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$28.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
+    },
+    {
+      "id": "1796346763969-f2f862",
+      "ts": "2026-12-04T01:12:43Z",
+      "book": "W14-KCLAR",
+      "kind": "text",
+      "source": "bot",
+      "text": "Comeback mode: KC now 48%",
+      "severity": "info"
     }
   ],
   "audits": [
@@ -4081,6 +4012,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W14-KCLAR): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=13064. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796346721382-d4f6fd",
+      "ts": "2026-12-04T01:12:01Z",
+      "book": "W14-KCLAR",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nLAR 1-6: +57 (+0.5% of bankroll)\nLAR 7-14: +5 (+0.0% of bankroll)\nLAR 15+: +40 (+0.4% of bankroll)\nKC 1-6: -28 (-0.3% of bankroll)\nKC 7-14: +25 (+0.2% of bankroll)\nKC 15+: -23 (-0.2% of bankroll)",
       "severity": "warn"
     }
   ]
