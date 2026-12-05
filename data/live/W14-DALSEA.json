@@ -1,6 +1,6 @@
 {
   "key": "W14-DALSEA",
-  "generated_at": "2026-12-05T02:07:45.335653Z",
+  "generated_at": "2026-12-05T02:09:44.723760Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -74,7 +74,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Mon 7:15pm CT. Sold 0, 2,486 resting. Worst line $0 (goal -$150)."
+          "Pregame build, kickoff Mon 7:15pm CT. Sold 0, 3,386 resting. Worst line $0 (goal -$150)."
         ]
       },
       {
@@ -136,10 +136,10 @@
       {
         "label": "DAL by 7-14",
         "held": 0.0,
-        "resting": 0.0,
+        "resting": 900.0,
         "target": null,
         "status": "even",
-        "price": null
+        "price": 0.09
       },
       {
         "label": "DAL by 15+",
@@ -175,7 +175,7 @@
       }
     ],
     "book": "W14-DALSEA",
-    "ts": "2026-12-05T02:07:26Z"
+    "ts": "2026-12-05T02:09:26Z"
   },
   "posts": [
     {
@@ -252,6 +252,20 @@
         "contracts": 1000.0,
         "rows": 3
       }
+    },
+    {
+      "id": "1796436466117-ca1f1f",
+      "ts": "2026-12-05T02:06:40Z",
+      "book": "W14-DALSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 1,486 (launch ladder): DAL by 7-14 x630 at 9c, SEA by 1-6 x410 at 23c, +2 more.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 1486.0,
+        "rows": 4
+      }
     }
   ],
   "audits": [
@@ -263,6 +277,15 @@
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
       "severity": "warn"
+    },
+    {
+      "id": "1796436513704-373f40",
+      "ts": "2026-12-05T02:08:33Z",
+      "book": "W14-DALSEA",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W14-DALSEA): 2 order(s) with an unsafe price. Check the command center.",
+      "severity": "critical"
     }
   ]
 }
