@@ -1,10 +1,10 @@
 {
   "key": "W14-DALSEA",
-  "generated_at": "2026-12-06T01:50:12.939078Z",
+  "generated_at": "2026-12-06T01:51:43.342134Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Mon 7:15pm CT. Worst line -$25, goal -$150.",
+    "headline": "Building toward kickoff Mon 7:15pm CT. Worst line -$23, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
@@ -12,8 +12,8 @@
       {
         "side": "SEA by 1-6",
         "resting": "554 @ 23-24c",
-        "exposure": -24.64,
-        "exposure_text": "-$25",
+        "exposure": -22.74,
+        "exposure_text": "-$23",
         "move": "Holding",
         "when": "no move planned until the even-done check at Mon 6:45pm CT",
         "at": null,
@@ -21,10 +21,21 @@
         "last_fill": "2026-12-05T10:51:05Z"
       },
       {
+        "side": "SEA by 15+",
+        "resting": "893 @ 28-29c",
+        "exposure": 2.46,
+        "exposure_text": "+$2",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Mon 6:55pm CT, up to $100 in all",
+        "at": "2026-12-08T00:55:00Z",
+        "stuck": false,
+        "last_fill": "2026-12-06T01:50:20Z"
+      },
+      {
         "side": "DAL by 1-6",
         "resting": "530 @ 15-16c",
-        "exposure": 7.36,
-        "exposure_text": "+$7",
+        "exposure": 9.26,
+        "exposure_text": "+$9",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -33,8 +44,8 @@
       {
         "side": "DAL by 15+",
         "resting": "1,000 @ 5-7c",
-        "exposure": 7.36,
-        "exposure_text": "+$7",
+        "exposure": 9.26,
+        "exposure_text": "+$9",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -43,18 +54,8 @@
       {
         "side": "DAL by 7-14",
         "resting": "900 @ 9-10c",
-        "exposure": 7.36,
-        "exposure_text": "+$7",
-        "move": "Paid balancing (trickle)",
-        "when": "starts Mon 6:55pm CT, up to $100 in all",
-        "at": "2026-12-08T00:55:00Z",
-        "stuck": false
-      },
-      {
-        "side": "SEA by 15+",
-        "resting": "900 @ 28-29c",
-        "exposure": 7.36,
-        "exposure_text": "+$7",
+        "exposure": 9.26,
+        "exposure_text": "+$9",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -63,8 +64,8 @@
       {
         "side": "SEA by 7-14",
         "resting": "601 @ 25-26c",
-        "exposure": 7.36,
-        "exposure_text": "+$7",
+        "exposure": 9.26,
+        "exposure_text": "+$9",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -75,7 +76,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Mon 7:15pm CT. Sold 32, 4,485 resting. Worst line -$25 (goal -$150)."
+          "Pregame build, kickoff Mon 7:15pm CT. Sold 39, 4,478 resting. Worst line -$23 (goal -$150)."
         ]
       },
       {
@@ -88,7 +89,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$25 is better than -$200.",
+          "Gate open: worst line -$23 is better than -$200.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -168,15 +169,15 @@
       },
       {
         "label": "SEA by 15+",
-        "held": 0.0,
-        "resting": 900.0,
+        "held": 6.8,
+        "resting": 893.2,
         "target": null,
         "status": "even",
         "price": 0.28
       }
     ],
     "book": "W14-DALSEA",
-    "ts": "2026-12-06T01:49:22Z"
+    "ts": "2026-12-06T01:51:23Z"
   },
   "posts": [
     {
@@ -1881,6 +1882,15 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (W14-DALSEA): 2 order(s) with an unsafe price. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1796521887321-380fe1",
+      "ts": "2026-12-06T01:51:27Z",
+      "book": "W14-DALSEA",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+7 on SEA 15+ @ 0.28 (maker)\nworst outcome now -236\nheld 32/0/7/0/0/0\nIf the game ends... you make\nSEA 1-6: -23 (-0.1% of bankroll)\nSEA 7-14: +9 (+0.1% of bankroll)\nSEA 15+: +2 (+0.0% of bankroll)\nDAL 1-6: +9 (+0.1% of bankroll)\nDAL 7-14: +9 (+0.1% of bankroll)\nDAL 15+: +9 (+0.1% of bankroll)",
+      "severity": "warn"
     }
   ]
 }
