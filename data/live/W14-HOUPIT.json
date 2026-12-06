@@ -1,13 +1,13 @@
 {
   "key": "W14-HOUPIT",
-  "generated_at": "2026-12-06T22:20:45.277977Z",
+  "generated_at": "2026-12-06T22:21:59.860335Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
     "headline": "Building toward kickoff 7:20pm CT. Worst line -$237, goal -$150.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
-    "checks_every_s": 60,
+    "confidence": "medium",
+    "confidence_note": "The bot is up, but something needs a look.",
+    "checks_every_s": 63,
     "moves": [
       {
         "side": "HOU by 1-6",
@@ -47,44 +47,53 @@
         "resting": "869 @ 16-17c",
         "exposure": 318.74,
         "exposure_text": "+$319",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-07T01:00:00Z",
+        "move": "Step price down 1c (16c to 15c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-06T22:21:33Z",
         "stuck": false,
-        "last_fill": "2026-12-05T00:58:55Z"
+        "also": "Also: paid balancing starts 7:00pm CT",
+        "last_fill": "2026-12-05T00:58:55Z",
+        "lag_note": "Steps to 15c at the next check."
       },
       {
         "side": "HOU by 15+",
         "resting": "1,000 @ 15-18c",
         "exposure": 349.25,
         "exposure_text": "+$349",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-07T01:00:00Z",
-        "stuck": false
+        "move": "Hold price at 15c",
+        "when": "no crowd trade data yet",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing starts 7:00pm CT",
+        "lag_note": "No crowd trade data yet."
       },
       {
         "side": "PIT by 15+",
         "resting": "1,000 @ 11-13c",
         "exposure": 349.25,
         "exposure_text": "+$349",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-07T01:00:00Z",
-        "stuck": false
+        "move": "Hold price at 11c",
+        "when": "needs 50+ crowd trades under 11c (now 2)",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing starts 7:00pm CT",
+        "lag_note": "Crowd is quiet here (2 traded)."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,590, 3,051 resting. Worst line -$237 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 1,590, 3,051 resting. Worst line -$237 (goal -$150). Bot is slow (checks every 1m, set for 20s)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): HOU by 15+, PIT by 7-14, PIT by 15+.",
+          "HOU by 15+: 586 behind. No crowd trade data yet.",
+          "PIT by 15+: 586 behind. Crowd is quiet here (2 traded).",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -150,7 +159,7 @@
         "held": 0.0,
         "resting": 1000.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.15
       },
       {
@@ -166,7 +175,7 @@
         "held": 30.5,
         "resting": 869.5,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.16
       },
       {
@@ -174,33 +183,14 @@
         "held": 0.0,
         "resting": 1000.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.11
       }
     ],
     "book": "W14-HOUPIT",
-    "ts": "2026-12-06T22:20:33Z"
+    "ts": "2026-12-06T22:21:33Z"
   },
   "posts": [
-    {
-      "id": "1796389010310-c17a69",
-      "ts": "2026-12-04T12:56:50Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796389214260-8e6414",
-      "ts": "2026-12-04T13:00:14Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nPIT 1-6: +0 (+0.0% of bankroll)\nPIT 7-14: +0 (+0.0% of bankroll)\nPIT 15+: +0 (+0.0% of bankroll)\nHOU 1-6: +0 (+0.0% of bankroll)\nHOU 7-14: +0 (+0.0% of bankroll)\nHOU 15+: +0 (+0.0% of bankroll)\nCollected $0 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nPIT 1-6: 0 / 578\nPIT 7-14: 0 / 900\nPIT 15+: 0 / 1000\nHOU 1-6: 0 / 586\nHOU 7-14: 0 / 564\nHOU 15+: 0 / 1000\nPosted book 1.10 | Sold avg 1.097 | Worst now -198 | Cash free $2500\nAnchor age 0s | Last fill none yet",
-      "severity": "info"
-    },
     {
       "id": "1796389919214-680770",
       "ts": "2026-12-04T13:11:59Z",
@@ -3194,6 +3184,26 @@
       "source": "bot",
       "text": "If the game ends... you make\nPIT 1-6: -229 (-2.8% of bankroll)\nPIT 7-14: +319 (+3.9% of bankroll)\nPIT 15+: +349 (+4.3% of bankroll)\nHOU 1-6: -237 (-2.9% of bankroll)\nHOU 7-14: -46 (-0.6% of bankroll)\nHOU 15+: +349 (+4.3% of bankroll)\nCollected $349 premium ($0 fees) | Paper margin over fair $21 (not realized until settlement)\nEvent: PIT 7-14: PIT 0-0, Q0 0:00; HOU 7-14: HOU 0-0, Q0 0:00\nheld / resting\nPIT 1-6: 578 / 0\nPIT 7-14: 31 / 869\nPIT 15+: 0 / 1000\nHOU 1-6: 586 / 0\nHOU 7-14: 395 / 182\nHOU 15+: 0 / 1000\nPosted book 1.05 | Sold avg 1.091 | Worst now -200 | Cash free $2500\nAnchor age 0s | Last fill 21693s ago",
       "severity": "info"
+    },
+    {
+      "id": "1796595653439-ec8275",
+      "ts": "2026-12-06T22:20:38Z",
+      "book": "W14-HOUPIT",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Checkpoint: worst line -$237. Lagging: PIT by 7-14, PIT by 15+, HOU by 15+.",
+      "severity": "info",
+      "title": "Checkpoint"
+    },
+    {
+      "id": "1796595693639-d5f748",
+      "ts": "2026-12-06T22:21:33Z",
+      "book": "W14-HOUPIT",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$237, goal -$150. Next: Even-done check, 6:50pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
