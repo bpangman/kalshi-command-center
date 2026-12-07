@@ -1,6 +1,6 @@
 {
   "key": "W14-HOUPIT",
-  "generated_at": "2026-12-07T01:07:39.512091Z",
+  "generated_at": "2026-12-07T01:08:53.306322Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -37,7 +37,7 @@
         "exposure": -99.19,
         "exposure_text": "-$99",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$159); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$158); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-07T01:05:27Z"
@@ -69,22 +69,22 @@
       },
       {
         "side": "PIT by 15+",
-        "resting": "800 @ 10-13c",
+        "resting": "650 @ 9-13c",
         "exposure": 428.81,
         "exposure_text": "+$429",
-        "move": "Step price down 1c (10c to 9c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-07T01:07:22Z",
+        "move": "Hold price at 9c",
+        "when": "crowd pays 9c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
         "also": "Also: paid balancing",
-        "lag_note": "Steps to 9c at the next check."
+        "lag_note": "Price 9c matches the crowd."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:20pm CT. Sold 2,109, 1,946 resting. Worst line -$157 (goal -$150)."
+          "Final tightening, kickoff 7:20pm CT. Sold 2,109, 1,796 resting. Worst line -$157 (goal -$150)."
         ]
       },
       {
@@ -92,7 +92,7 @@
         "lines": [
           "Lagging (150+ behind the leader): HOU by 15+, PIT by 7-14, PIT by 15+.",
           "HOU by 15+: 586 behind. Price 14c matches the crowd.",
-          "PIT by 15+: 586 behind. Steps to 9c at the next check.",
+          "PIT by 15+: 586 behind. Price 9c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -100,7 +100,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$157 is better than -$159.",
+          "Gate open: worst line -$157 is better than -$158.",
           "Batches used: 1 (max 3 per side)."
         ]
       },
@@ -108,7 +108,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$159, worst line -$157; spent $1 of $100.",
+          "Paid balancing is running: plan -$158, worst line -$157; spent $1 of $100.",
           "Kickoff 7:20pm CT: the in-game engine takes over."
         ]
       },
@@ -170,36 +170,16 @@
       {
         "label": "PIT by 15+",
         "held": 0.0,
-        "resting": 800.0,
+        "resting": 650.0,
         "target": null,
         "status": "lagging",
-        "price": 0.1
+        "price": 0.09
       }
     ],
     "book": "W14-HOUPIT",
-    "ts": "2026-12-07T01:07:22Z"
+    "ts": "2026-12-07T01:08:22Z"
   },
   "posts": [
-    {
-      "id": "1796420788651-9aa94f",
-      "ts": "2026-12-04T21:46:28Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796421695088-23f608",
-      "ts": "2026-12-04T22:01:35Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796421959079-db8010",
       "ts": "2026-12-04T22:05:59Z",
@@ -3253,6 +3233,41 @@
       "text": "Final tightening before kickoff 7:20pm CT. Worst line -$157. Next: Kickoff, 7:20pm CT.",
       "severity": "info",
       "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1796605682823-1aeec1",
+      "ts": "2026-12-07T01:05:48Z",
+      "book": "W14-HOUPIT",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 9: PIT by 1-6 x8 at 19c, HOU by 7-14 x1 at 16c. Worst line -$157.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 9.0,
+        "fills": [
+          {
+            "side": "PIT by 1-6",
+            "price": 0.19,
+            "qty": 8.0
+          },
+          {
+            "side": "HOU by 7-14",
+            "price": 0.16,
+            "qty": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796605722905-c3aa0c",
+      "ts": "2026-12-07T01:08:37Z",
+      "book": "W14-HOUPIT",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP decrease PIT7TO14: resting 236 -> 185 (held 409 + resting was over the cap 594 = 1.13x; tighten p",
+      "severity": "info",
+      "title": "Bot note"
     }
   ],
   "audits": [
