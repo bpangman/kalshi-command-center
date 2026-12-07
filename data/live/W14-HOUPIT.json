@@ -1,6 +1,6 @@
 {
   "key": "W14-HOUPIT",
-  "generated_at": "2026-12-07T00:16:38.910313Z",
+  "generated_at": "2026-12-07T00:17:53.252477Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -62,7 +62,7 @@
         "exposure_text": "+$361",
         "move": "Step price down 1c (15c to 14c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-07T00:16:07Z",
+        "at": "2026-12-07T00:17:08Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "lag_note": "Steps to 14c at the next check."
@@ -188,19 +188,9 @@
       }
     ],
     "book": "W14-HOUPIT",
-    "ts": "2026-12-07T00:16:07Z"
+    "ts": "2026-12-07T00:17:08Z"
   },
   "posts": [
-    {
-      "id": "1796400815785-1a2134",
-      "ts": "2026-12-04T16:13:35Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796401724490-a3f3be",
       "ts": "2026-12-04T16:28:44Z",
@@ -3210,6 +3200,26 @@
       "source": "bot",
       "text": "Inactivity on W14-HOUPIT: 0 orders posted in 10 min while the market traded 599 contracts. Cause: no specific cause could be identified.",
       "severity": "info"
+    },
+    {
+      "id": "1796602648304-d352e0",
+      "ts": "2026-12-07T00:15:47Z",
+      "book": "W14-HOUPIT",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 67: HOU by 7-14 x67 at 17c. Worst line -$225.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 67.0,
+        "fills": [
+          {
+            "side": "HOU by 7-14",
+            "price": 0.17,
+            "qty": 67.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
@@ -3625,6 +3635,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W14-HOUPIT): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=877. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796602605753-582ae0",
+      "ts": "2026-12-07T00:16:45Z",
+      "book": "W14-HOUPIT",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+67 on HOU 7-14 @ 0.17 (maker)\nworst outcome now -146\nheld 578/31/0/586/462/0\nIf the game ends... you make\nPIT 1-6: -217 (-2.7% of bankroll)\nPIT 7-14: +330 (+4.1% of bankroll)\nPIT 15+: +361 (+4.4% of bankroll)\nHOU 1-6: -225 (-2.8% of bankroll)\nHOU 7-14: -101 (-1.2% of bankroll)\nHOU 15+: +361 (+4.4% of bankroll)",
       "severity": "warn"
     }
   ]
