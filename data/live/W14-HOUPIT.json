@@ -1,6 +1,6 @@
 {
   "key": "W14-HOUPIT",
-  "generated_at": "2026-12-07T00:19:08.217711Z",
+  "generated_at": "2026-12-07T00:20:23.000582Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -12,7 +12,7 @@
       {
         "side": "HOU by 1-6",
         "resting": "none",
-        "exposure": -225.41,
+        "exposure": -224.51,
         "exposure_text": "-$225",
         "move": "Holding",
         "when": "no move planned until the even-done check at 6:50pm CT",
@@ -23,7 +23,7 @@
       {
         "side": "PIT by 1-6",
         "resting": "none",
-        "exposure": -217.41,
+        "exposure": -216.51,
         "exposure_text": "-$217",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
@@ -33,20 +33,20 @@
       },
       {
         "side": "HOU by 7-14",
-        "resting": "115 @ 17-21c",
-        "exposure": -101.11,
-        "exposure_text": "-$101",
+        "resting": "110 @ 18-21c",
+        "exposure": -105.51,
+        "exposure_text": "-$106",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-07T01:00:00Z",
         "stuck": false,
-        "last_fill": "2026-12-07T00:15:41Z"
+        "last_fill": "2026-12-07T00:19:33Z"
       },
       {
         "side": "PIT by 7-14",
         "resting": "869 @ 15-17c",
-        "exposure": 330.08,
-        "exposure_text": "+$330",
+        "exposure": 330.98,
+        "exposure_text": "+$331",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-07T01:00:00Z",
@@ -58,11 +58,11 @@
       {
         "side": "HOU by 15+",
         "resting": "880 @ 15-18c",
-        "exposure": 360.59,
+        "exposure": 361.49,
         "exposure_text": "+$361",
         "move": "Step price down 1c (15c to 14c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-07T00:18:08Z",
+        "at": "2026-12-07T00:20:09Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "lag_note": "Steps to 14c at the next check."
@@ -70,11 +70,11 @@
       {
         "side": "PIT by 15+",
         "resting": "880 @ 11-13c",
-        "exposure": 360.59,
+        "exposure": 361.49,
         "exposure_text": "+$361",
         "move": "Step price down 1c (11c to 10c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-07T00:18:08Z",
+        "at": "2026-12-07T00:20:09Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "lag_note": "Steps to 10c at the next check."
@@ -84,7 +84,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,656, 2,744 resting. Worst line -$225 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 1,662, 2,739 resting. Worst line -$225 (goal -$150)."
         ]
       },
       {
@@ -148,11 +148,11 @@
       },
       {
         "label": "HOU by 7-14",
-        "held": 461.7,
-        "resting": 115.3,
+        "held": 467.0,
+        "resting": 110.0,
         "target": null,
         "status": "even",
-        "price": 0.17
+        "price": 0.18
       },
       {
         "label": "HOU by 15+",
@@ -188,19 +188,9 @@
       }
     ],
     "book": "W14-HOUPIT",
-    "ts": "2026-12-07T00:18:08Z"
+    "ts": "2026-12-07T00:20:09Z"
   },
   "posts": [
-    {
-      "id": "1796401724490-a3f3be",
-      "ts": "2026-12-04T16:28:44Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796402632669-1c840e",
       "ts": "2026-12-04T16:43:52Z",
@@ -3220,6 +3210,16 @@
           }
         ]
       }
+    },
+    {
+      "id": "1796602789129-26aff6",
+      "ts": "2026-12-07T00:19:35Z",
+      "book": "W14-HOUPIT",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: HOU by 7-14 at 17c (72 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
     }
   ],
   "audits": [
@@ -3644,6 +3644,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+67 on HOU 7-14 @ 0.17 (maker)\nworst outcome now -146\nheld 578/31/0/586/462/0\nIf the game ends... you make\nPIT 1-6: -217 (-2.7% of bankroll)\nPIT 7-14: +330 (+4.1% of bankroll)\nPIT 15+: +361 (+4.4% of bankroll)\nHOU 1-6: -225 (-2.8% of bankroll)\nHOU 7-14: -101 (-1.2% of bankroll)\nHOU 15+: +361 (+4.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796602817353-21f25e",
+      "ts": "2026-12-07T00:20:17Z",
+      "book": "W14-HOUPIT",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 T-60 table\nIf the game ends... you make\nPIT 1-6: -217 (-2.7% of bankroll)\nPIT 7-14: +331 (+4.1% of bankroll)\nPIT 15+: +361 (+4.4% of bankroll)\nHOU 1-6: -225 (-2.8% of bankroll)\nHOU 7-14: -106 (-1.3% of bankroll)\nHOU 15+: +361 (+4.4% of bankroll)",
       "severity": "warn"
     }
   ]
