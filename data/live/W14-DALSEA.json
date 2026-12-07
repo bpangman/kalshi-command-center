@@ -1,6 +1,6 @@
 {
   "key": "W14-DALSEA",
-  "generated_at": "2026-12-07T15:02:22.210922Z",
+  "generated_at": "2026-12-07T15:03:35.204820Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -181,19 +181,9 @@
       }
     ],
     "book": "W14-DALSEA",
-    "ts": "2026-12-07T15:01:50Z"
+    "ts": "2026-12-07T15:02:51Z"
   },
   "posts": [
-    {
-      "id": "1796470676341-8f8228",
-      "ts": "2026-12-05T11:37:56Z",
-      "book": "W14-DALSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,485 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796471584469-d1242c",
       "ts": "2026-12-05T11:53:04Z",
@@ -3493,18 +3483,29 @@
       "text": "Row sold out: SEA by 7-14 at 24c (300 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1796655750966-1e81e3",
+      "ts": "2026-12-07T15:00:25Z",
+      "book": "W14-DALSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 65: SEA by 7-14 x65 at 24c. Worst line -$545.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 65.0,
+        "fills": [
+          {
+            "side": "SEA by 7-14",
+            "price": 0.24,
+            "qty": 65.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1796591467284-b4101b",
-      "ts": "2026-12-06T21:11:07Z",
-      "book": "W14-DALSEA",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W14-DALSEA): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796592193919-c96e77",
       "ts": "2026-12-06T21:23:13Z",
@@ -4394,6 +4395,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+65 on SEA 7-14 @ 0.24 (maker)\nworst outcome now -140\nheld 392/300/23/479/900/752\nIf the game ends... you make\nSEA 1-6: -37 (-0.2% of bankroll)\nSEA 7-14: +55 (+0.4% of bankroll)\nSEA 15+: +332 (+2.2% of bankroll)\nDAL 1-6: -125 (-0.8% of bankroll)\nDAL 7-14: -545 (-3.6% of bankroll)\nDAL 15+: -397 (-2.6% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796655752185-510dbb",
+      "ts": "2026-12-07T15:02:32Z",
+      "book": "W14-DALSEA",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W14-DALSEA): held worst -545.11 (backstop -300) or lagging gap 877 (batch-ahead cap None) for 60+ min. Check the command center.",
       "severity": "warn"
     }
   ]
