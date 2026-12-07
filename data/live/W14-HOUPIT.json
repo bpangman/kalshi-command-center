@@ -1,6 +1,6 @@
 {
   "key": "W14-HOUPIT",
-  "generated_at": "2026-12-07T01:01:21.895209Z",
+  "generated_at": "2026-12-07T01:02:40.510258Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -26,7 +26,7 @@
         "exposure": -150.77,
         "exposure_text": "-$151",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$166); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$165); up to $100 in all",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-06T16:19:03Z"
@@ -76,7 +76,7 @@
         "exposure_text": "+$427",
         "move": "Step price down 1c (10c to 9c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-07T01:01:21Z",
+        "at": "2026-12-07T01:02:21Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "lag_note": "Steps to 9c at the next check."
@@ -102,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$159 is better than -$166.",
+          "Gate open: worst line -$159 is better than -$165.",
           "Batches used: 1 (max 3 per side)."
         ]
       },
@@ -110,7 +110,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$166, worst line -$159; spent $1 of $100.",
+          "Paid balancing is running: plan -$165, worst line -$159; spent $1 of $100.",
           "Kickoff 7:20pm CT: the in-game engine takes over."
         ]
       },
@@ -179,7 +179,7 @@
       }
     ],
     "book": "W14-HOUPIT",
-    "ts": "2026-12-07T01:01:21Z"
+    "ts": "2026-12-07T01:02:21Z"
   },
   "posts": [
     {
@@ -3722,6 +3722,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Lopsided: HOU 1-6 worst outcome -115\nIf the game ends... you make\nPIT 1-6: -160 (-2.0% of bankroll)\nPIT 7-14: +10 (+0.1% of bankroll)\nPIT 15+: +418 (+5.1% of bankroll)\nHOU 1-6: -168 (-2.1% of bankroll)\nHOU 7-14: -49 (-0.6% of bankroll)\nHOU 15+: +418 (+5.1% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796605296903-af58d3",
+      "ts": "2026-12-07T01:01:36Z",
+      "book": "W14-HOUPIT",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+60 on HOU 7-14 @ 0.16 (taker)\nworst outcome now -114\nheld 578/409/0/586/527/0\nIf the game ends... you make\nPIT 1-6: -151 (-1.9% of bankroll)\nPIT 7-14: +19 (+0.2% of bankroll)\nPIT 15+: +427 (+5.2% of bankroll)\nHOU 1-6: -159 (-2.0% of bankroll)\nHOU 7-14: -100 (-1.2% of bankroll)\nHOU 15+: +427 (+5.2% of bankroll)",
       "severity": "warn"
     }
   ]
