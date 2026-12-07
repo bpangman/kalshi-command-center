@@ -1,30 +1,30 @@
 {
   "key": "W14-DALSEA",
-  "generated_at": "2026-12-07T00:51:25.258504Z",
+  "generated_at": "2026-12-07T00:52:40.474467Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Mon 7:15pm CT. Worst line -$382, goal -$150.",
+    "headline": "Building toward kickoff Mon 7:15pm CT. Worst line -$469, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
     "moves": [
       {
         "side": "DAL by 7-14",
-        "resting": "427 @ 9-10c",
-        "exposure": -381.73,
-        "exposure_text": "-$382",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Mon 6:45pm CT",
+        "resting": "331 @ 9-10c",
+        "exposure": -469.09,
+        "exposure_text": "-$469",
+        "move": "Stops adding (backstop)",
+        "when": "holding until worst loss is back above -$300 (now -$469)",
         "at": null,
         "stuck": false,
-        "last_fill": "2026-12-07T00:11:49Z"
+        "last_fill": "2026-12-07T00:51:32Z"
       },
       {
         "side": "DAL by 15+",
         "resting": "581 @ 5-7c",
-        "exposure": -327.25,
-        "exposure_text": "-$327",
+        "exposure": -318.61,
+        "exposure_text": "-$319",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -34,8 +34,8 @@
       {
         "side": "SEA by 1-6",
         "resting": "513 @ 23-24c",
-        "exposure": 18.25,
-        "exposure_text": "+$18",
+        "exposure": 26.89,
+        "exposure_text": "+$27",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -45,8 +45,8 @@
       {
         "side": "DAL by 1-6",
         "resting": "469 @ 15-16c",
-        "exposure": 30.04,
-        "exposure_text": "+$30",
+        "exposure": 38.68,
+        "exposure_text": "+$39",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -56,8 +56,8 @@
       {
         "side": "SEA by 15+",
         "resting": "893 @ 28-29c",
-        "exposure": 84.7,
-        "exposure_text": "+$85",
+        "exposure": 93.34,
+        "exposure_text": "+$93",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -67,8 +67,8 @@
       {
         "side": "SEA by 7-14",
         "resting": "601 @ 25-26c",
-        "exposure": 91.5,
-        "exposure_text": "+$91",
+        "exposure": 100.14,
+        "exposure_text": "+$100",
         "move": "Paid balancing (trickle)",
         "when": "starts Mon 6:55pm CT, up to $100 in all",
         "at": "2026-12-08T00:55:00Z",
@@ -79,7 +79,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Mon 7:15pm CT. Sold 1,033, 3,484 resting. Worst line -$382 (goal -$150)."
+          "Pregame build, kickoff Mon 7:15pm CT. Sold 1,129, 3,388 resting. Worst line -$469 (goal -$150)."
         ]
       },
       {
@@ -92,14 +92,14 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$382).",
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$469).",
           "Batches used: none (max 3 per side)."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
+          "Backstop ON: DAL by 7-14 stopped adding until worst line is above -$300 (now -$469).",
           "Paid balancing starts Mon 6:55pm CT: worst line to -$150 by Mon 7:10pm CT, up to $100.",
           "At Mon 6:45pm CT, if worst line is -$150 or better, paid balancing stops.",
           "Kickoff Mon 7:15pm CT: the in-game engine takes over."
@@ -140,10 +140,10 @@
       },
       {
         "label": "DAL by 7-14",
-        "held": 473.2,
-        "resting": 426.8,
+        "held": 569.2,
+        "resting": 330.8,
         "target": null,
-        "status": "even",
+        "status": "heavy",
         "price": 0.09
       },
       {
@@ -180,7 +180,7 @@
       }
     ],
     "book": "W14-DALSEA",
-    "ts": "2026-12-07T00:50:38Z"
+    "ts": "2026-12-07T00:52:39Z"
   },
   "posts": [
     {
@@ -2807,6 +2807,26 @@
       "text": "Quiet for 15 min. 3,484 resting. Next: Even-done check, Mon 6:45pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1796604739255-71bb03",
+      "ts": "2026-12-07T00:52:09Z",
+      "book": "W14-DALSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Backstop on: worst line -$469 is under -$450. DAL by 7-14 stops adding.",
+      "severity": "warn",
+      "title": "Backstop"
+    },
+    {
+      "id": "1796604759304-1915b1",
+      "ts": "2026-12-07T00:52:39Z",
+      "book": "W14-DALSEA",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff Mon 7:15pm CT. Worst line -$469, goal -$150. Next: Even-done check, Mon 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
