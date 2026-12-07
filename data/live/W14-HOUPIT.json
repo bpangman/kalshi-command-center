@@ -1,132 +1,47 @@
 {
   "key": "W14-HOUPIT",
-  "generated_at": "2026-12-07T01:16:19.833279Z",
+  "generated_at": "2026-12-07T01:17:34.237371Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:20pm CT. Worst line -$99.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$99.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "HOU by 1-6",
-        "resting": "none",
-        "exposure": -98.96,
-        "exposure_text": "-$99",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:20pm CT",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-06T16:15:04Z"
-      },
-      {
-        "side": "PIT by 1-6",
-        "resting": "none",
-        "exposure": -98.96,
-        "exposure_text": "-$99",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:20pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-07T01:05:27Z"
-      },
-      {
-        "side": "HOU by 7-14",
-        "resting": "59 @ 18-21c",
-        "exposure": -40.96,
-        "exposure_text": "-$41",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-07T01:05:27Z"
-      },
-      {
-        "side": "HOU by 15+",
-        "resting": "323 @ 14-18c",
-        "exposure": 10.04,
-        "exposure_text": "+$10",
-        "move": "Hold price at 14c",
-        "when": "crowd pays 14c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-07T01:10:36Z",
-        "lag_note": "Price 14c matches the crowd."
-      },
-      {
-        "side": "PIT by 7-14",
-        "resting": "179 @ 15-17c",
-        "exposure": 78.53,
-        "exposure_text": "+$79",
-        "move": "Hold price at 15c",
-        "when": "crowd pays 15c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-07T00:35:19Z",
-        "lag_note": "Price 15c matches the crowd."
-      },
-      {
-        "side": "PIT by 15+",
-        "resting": "650 @ 9-13c",
-        "exposure": 487.04,
-        "exposure_text": "+$487",
-        "move": "Hold price at 9c",
-        "when": "crowd pays 9c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "lag_note": "Price 9c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:20pm CT. Sold 2,586, 1,211 resting. Worst line -$99 (goal -$150)."
+          "In game (Ingame). Sold 2,586, 1,211 resting. Worst line -$99. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): HOU by 15+, PIT by 7-14, PIT by 15+.",
-          "PIT by 15+: 586 behind. Price 9c matches the crowd.",
-          "PIT by 7-14: 178 behind. Price 15c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$150.",
-          "Batches used: 2 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$99; spent $10 of $100.",
-          "Kickoff 7:20pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-07T01:20:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "HOU by 1-6",
@@ -142,15 +57,15 @@
         "resting": 59.0,
         "target": null,
         "status": "even",
-        "price": 0.18
+        "price": null
       },
       {
         "label": "HOU by 15+",
         "held": 477.0,
         "resting": 323.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.14
+        "status": "even",
+        "price": null
       },
       {
         "label": "PIT by 1-6",
@@ -165,52 +80,30 @@
         "held": 408.5,
         "resting": 179.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.15
+        "status": "even",
+        "price": null
       },
       {
         "label": "PIT by 15+",
         "held": 0.0,
         "resting": 650.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.09
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W14-HOUPIT",
-    "ts": "2026-12-07T01:15:25Z"
+    "ts": "2026-12-07T01:17:26Z"
   },
   "posts": [
-    {
-      "id": "1796427142670-13bf9d",
-      "ts": "2026-12-04T23:32:22Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796428050748-d2737f",
-      "ts": "2026-12-04T23:47:30Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796428959384-b0424c",
-      "ts": "2026-12-05T00:02:39Z",
-      "book": "W14-HOUPIT",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,628 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796429230474-9685cf",
       "ts": "2026-12-05T00:07:10Z",
@@ -3285,6 +3178,36 @@
       "text": "Bot note: COVERAGE-CAP decrease PIT7TO14: resting 231 -> 179 (held 409 + resting was over the cap 588 = 1.08x; tighten p",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1796606246076-fcdc88",
+      "ts": "2026-12-07T01:17:17Z",
+      "book": "W14-HOUPIT",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -98.96, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796606246079-08ed4e",
+      "ts": "2026-12-07T01:17:26Z",
+      "book": "W14-HOUPIT",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796606246079-b0addc",
+      "ts": "2026-12-07T01:17:26Z",
+      "book": "W14-HOUPIT",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$99.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
     }
   ],
   "audits": [
@@ -3791,6 +3714,24 @@
       "source": "bot",
       "text": "+477 on HOU 15+ @ 0.13 (taker)\nworst outcome now -159\nheld 586/409/0/586/528/477\nIf the game ends... you make\nPIT 1-6: -99 (-1.2% of bankroll)\nPIT 7-14: +79 (+1.0% of bankroll)\nPIT 15+: +487 (+6.0% of bankroll)\nHOU 1-6: -99 (-1.2% of bankroll)\nHOU 7-14: -41 (-0.5% of bankroll)\nHOU 15+: +10 (+0.1% of bankroll)",
       "severity": "warn"
+    },
+    {
+      "id": "1796606237117-35f174",
+      "ts": "2026-12-07T01:17:17Z",
+      "book": "W14-HOUPIT",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nPIT 1-6: -99 (-1.2% of bankroll)\nPIT 7-14: +79 (+1.0% of bankroll)\nPIT 15+: +487 (+6.0% of bankroll)\nHOU 1-6: -99 (-1.2% of bankroll)\nHOU 7-14: -41 (-0.5% of bankroll)\nHOU 15+: +10 (+0.1% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796606238433-c03d28",
+      "ts": "2026-12-07T01:17:18Z",
+      "book": "W14-HOUPIT",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W14-HOUPIT): 1 order(s) with an unsafe price. Check the command center.",
+      "severity": "critical"
     }
   ]
 }
