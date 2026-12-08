@@ -1,128 +1,47 @@
 {
   "key": "W14-DALSEA",
-  "generated_at": "2026-12-08T01:11:52.471076Z",
+  "generated_at": "2026-12-08T01:13:05.994017Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$242.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$242.",
     "confidence": "medium",
-    "confidence_note": "Timers are set, but reaching -$150 depends on the crowd.",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "DAL by 7-14",
-        "resting": "none",
-        "exposure": -241.87,
-        "exposure_text": "-$242",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-08T01:03:40Z"
-      },
-      {
-        "side": "DAL by 1-6",
-        "resting": "none",
-        "exposure": -241.33,
-        "exposure_text": "-$241",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-08T01:05:42Z"
-      },
-      {
-        "side": "SEA by 1-6",
-        "resting": "none",
-        "exposure": -240.9,
-        "exposure_text": "-$241",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-08T01:05:42Z"
-      },
-      {
-        "side": "DAL by 15+",
-        "resting": "none",
-        "exposure": -234.16,
-        "exposure_text": "-$234",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-08T01:00:54Z"
-      },
-      {
-        "side": "SEA by 7-14",
-        "resting": "16 @ 26c",
-        "exposure": -160.87,
-        "exposure_text": "-$161",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-07T23:04:38Z"
-      },
-      {
-        "side": "SEA by 15+",
-        "resting": "897 @ 23-29c",
-        "exposure": 667.83,
-        "exposure_text": "+$668",
-        "move": "Hold price at 23c",
-        "when": "crowd pays 23c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-07T22:32:28Z",
-        "lag_note": "Price 23c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,652, 913 resting. Worst line -$242 (goal -$150)."
+          "In game (Ingame). Sold 4,652, 913 resting. Worst line -$242. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): SEA by 15+.",
-          "SEA by 15+: 910 behind. Price 23c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$150 (now -$242).",
-          "Batches used: 9 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$242; spent $2 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-08T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "DAL by 1-6",
@@ -162,71 +81,29 @@
         "resting": 16.0,
         "target": null,
         "status": "even",
-        "price": 0.26
+        "price": null
       },
       {
         "label": "SEA by 15+",
         "held": 32.3,
         "resting": 897.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.23
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W14-DALSEA",
-    "ts": "2026-12-08T01:11:50Z"
+    "ts": "2026-12-08T01:12:50Z"
   },
   "posts": [
-    {
-      "id": "1796567178184-7d4d59",
-      "ts": "2026-12-06T14:26:18Z",
-      "book": "W14-DALSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,378 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796567198262-81b355",
-      "ts": "2026-12-06T14:24:23Z",
-      "book": "W14-DALSEA",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 48: DAL by 7-14 x48 at 9c. Worst line -$82.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 48.0,
-        "fills": [
-          {
-            "side": "DAL by 7-14",
-            "price": 0.09,
-            "qty": 48.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1796568084202-13a50a",
-      "ts": "2026-12-06T14:41:24Z",
-      "book": "W14-DALSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,378 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796568989877-9f2d2d",
-      "ts": "2026-12-06T14:56:29Z",
-      "book": "W14-DALSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,378 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796569825685-799492",
       "ts": "2026-12-06T15:10:25Z",
@@ -3882,18 +3759,48 @@
       "text": "Bot note: COVERAGE-CAP blocked SEA7TO14 65@0.23 (REPLENISH batch #2): held 861 is at the cap 864 (premium 700) [tighten ",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1796692370832-30b439",
+      "ts": "2026-12-08T01:12:35Z",
+      "book": "W14-DALSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -241.87, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796692370835-dd2a98",
+      "ts": "2026-12-08T01:12:50Z",
+      "book": "W14-DALSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796692370835-2ff78c",
+      "ts": "2026-12-08T01:12:50Z",
+      "book": "W14-DALSEA",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$242.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
+    },
+    {
+      "id": "1796692375928-9b7c99",
+      "ts": "2026-12-08T01:12:55Z",
+      "book": "W14-DALSEA",
+      "kind": "text",
+      "source": "bot",
+      "text": "Inactivity on W14-DALSEA: 0 orders posted in 10 min while the market traded 30836 contracts. Cause: our prices had no room to sell on most buckets. Remedy: raised the room slack on tied buckets for 15 min.",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1796633870053-1fb206",
-      "ts": "2026-12-07T08:57:50Z",
-      "book": "W14-DALSEA",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W14-DALSEA): held worst -383.16 (backstop -300) or lagging gap 630 (batch-ahead cap None) for 60+ min. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1796634052517-28d3ad",
       "ts": "2026-12-07T09:00:52Z",
@@ -4783,6 +4690,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Lopsided: DAL 7-14 worst outcome -10\nIf the game ends... you make\nSEA 1-6: -233 (-1.5% of bankroll)\nSEA 7-14: -165 (-1.1% of bankroll)\nSEA 15+: +664 (+4.3% of bankroll)\nDAL 1-6: -233 (-1.5% of bankroll)\nDAL 7-14: -246 (-1.6% of bankroll)\nDAL 15+: -238 (-1.6% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796692355148-9e00e7",
+      "ts": "2026-12-08T01:12:35Z",
+      "book": "W14-DALSEA",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nSEA 1-6: -241 (-1.6% of bankroll)\nSEA 7-14: -161 (-1.1% of bankroll)\nSEA 15+: +668 (+4.4% of bankroll)\nDAL 1-6: -241 (-1.6% of bankroll)\nDAL 7-14: -242 (-1.6% of bankroll)\nDAL 15+: -234 (-1.5% of bankroll)",
       "severity": "warn"
     }
   ]
