@@ -1,21 +1,32 @@
 {
   "key": "W14-DALSEA",
-  "generated_at": "2026-12-08T01:01:37.284534Z",
+  "generated_at": "2026-12-08T01:02:51.078364Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$235.",
+    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$240.",
     "confidence": "medium",
     "confidence_note": "Timers are set, but reaching -$150 depends on the crowd.",
     "checks_every_s": 20,
     "moves": [
       {
-        "side": "DAL by 1-6",
+        "side": "DAL by 15+",
         "resting": "none",
-        "exposure": -235.14,
-        "exposure_text": "-$235",
+        "exposure": -239.61,
+        "exposure_text": "-$240",
         "move": "Holding",
         "when": "no move planned until kickoff at 7:15pm CT",
+        "at": null,
+        "stuck": false,
+        "last_fill": "2026-12-08T01:00:54Z"
+      },
+      {
+        "side": "DAL by 1-6",
+        "resting": "none",
+        "exposure": -234.78,
+        "exposure_text": "-$235",
+        "move": "Paid balancing (trickle)",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$198); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-08T00:14:34Z"
@@ -23,21 +34,10 @@
       {
         "side": "DAL by 7-14",
         "resting": "13 @ 11c",
-        "exposure": -235.14,
-        "exposure_text": "-$235",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-08T00:55:17Z"
-      },
-      {
-        "side": "DAL by 15+",
-        "resting": "5 @ 7-8c",
-        "exposure": -234.97,
+        "exposure": -234.78,
         "exposure_text": "-$235",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$211); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$198); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-08T00:55:17Z"
@@ -45,10 +45,10 @@
       {
         "side": "SEA by 1-6",
         "resting": "3 @ 24-25c",
-        "exposure": -234.71,
-        "exposure_text": "-$235",
+        "exposure": -234.35,
+        "exposure_text": "-$234",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$211); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$198); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-08T00:55:17Z"
@@ -56,10 +56,10 @@
       {
         "side": "SEA by 7-14",
         "resting": "68 @ 26-27c",
-        "exposure": -166.68,
-        "exposure_text": "-$167",
+        "exposure": -166.32,
+        "exposure_text": "-$166",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$211); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$198); up to $100 in all",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-07T23:04:38Z"
@@ -67,7 +67,7 @@
       {
         "side": "SEA by 15+",
         "resting": "897 @ 23-29c",
-        "exposure": 662.02,
+        "exposure": 662.38,
         "exposure_text": "+$662",
         "move": "Hold price at 23c",
         "when": "crowd pays 23c; steps down 1c only if it trades lower",
@@ -82,14 +82,14 @@
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,611, 986 resting. Worst line -$235 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 4,616, 981 resting. Worst line -$240 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
           "Lagging (150+ behind the leader): SEA by 15+.",
-          "SEA by 15+: 897 behind. Price 23c matches the crowd.",
+          "SEA by 15+: 902 behind. Price 23c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -97,7 +97,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$211 (now -$235).",
+          "Gate closed: batches wait for the worst line to reach -$198 (now -$240).",
           "Batches used: 9 (max 3 per side)."
         ]
       },
@@ -105,7 +105,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$211, worst line -$235; spent $2 of $100.",
+          "Paid balancing is running: plan -$198, worst line -$240; spent $2 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -142,11 +142,11 @@
       },
       {
         "label": "DAL by 15+",
-        "held": 929.3,
-        "resting": 5.0,
+        "held": 934.3,
+        "resting": 0.0,
         "target": null,
         "status": "even",
-        "price": 0.07
+        "price": null
       },
       {
         "label": "SEA by 1-6",
@@ -174,7 +174,7 @@
       }
     ],
     "book": "W14-DALSEA",
-    "ts": "2026-12-08T01:00:48Z"
+    "ts": "2026-12-08T01:02:48Z"
   },
   "posts": [
     {
@@ -3844,24 +3844,6 @@
   ],
   "audits": [
     {
-      "id": "1796630409905-9b0ead",
-      "ts": "2026-12-07T08:00:09Z",
-      "book": "W14-DALSEA",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W14-DALSEA): worst -383.16 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
-    {
-      "id": "1796632048893-ee4b7f",
-      "ts": "2026-12-07T08:27:28Z",
-      "book": "W14-DALSEA",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W14-DALSEA): held worst -383.16 (backstop -300) or lagging gap 630 (batch-ahead cap None) for 60+ min. Check the command center.",
-      "severity": "warn"
-    },
-    {
       "id": "1796632231140-5cdec4",
       "ts": "2026-12-07T08:30:31Z",
       "book": "W14-DALSEA",
@@ -4741,6 +4723,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "Lopsided: DAL 1-6 worst outcome -39\nIf the game ends... you make\nSEA 1-6: -235 (-1.5% of bankroll)\nSEA 7-14: -167 (-1.1% of bankroll)\nSEA 15+: +662 (+4.3% of bankroll)\nDAL 1-6: -235 (-1.5% of bankroll)\nDAL 7-14: -235 (-1.5% of bankroll)\nDAL 15+: -235 (-1.5% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796691717550-e5c22c",
+      "ts": "2026-12-08T01:01:57Z",
+      "book": "W14-DALSEA",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W14-DALSEA): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=25212. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796691750758-d24689",
+      "ts": "2026-12-08T01:02:30Z",
+      "book": "W14-DALSEA",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+4 on DAL 15+ @ 0.07 (maker)\n+1 on DAL 15+ @ 0.08 (maker)\nworst outcome now -10\nheld 929/861/32/929/929/934\nIf the game ends... you make\nSEA 1-6: -234 (-1.5% of bankroll)\nSEA 7-14: -166 (-1.1% of bankroll)\nSEA 15+: +662 (+4.3% of bankroll)\nDAL 1-6: -235 (-1.5% of bankroll)\nDAL 7-14: -235 (-1.5% of bankroll)\nDAL 15+: -240 (-1.6% of bankroll)",
       "severity": "warn"
     }
   ]
