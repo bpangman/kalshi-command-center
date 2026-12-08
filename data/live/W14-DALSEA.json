@@ -1,6 +1,6 @@
 {
   "key": "W14-DALSEA",
-  "generated_at": "2026-12-08T00:56:22.796819Z",
+  "generated_at": "2026-12-08T00:57:55.659768Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -37,7 +37,7 @@
         "exposure": -234.97,
         "exposure_text": "-$235",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$244); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$231); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-08T00:55:17Z"
@@ -48,7 +48,7 @@
         "exposure": -234.71,
         "exposure_text": "-$235",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$244); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$231); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-08T00:55:17Z"
@@ -59,7 +59,7 @@
         "exposure": -166.68,
         "exposure_text": "-$167",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$244); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$231); up to $100 in all",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-07T23:04:38Z"
@@ -82,7 +82,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,611, 1,038 resting. Worst line -$235 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 4,611, 986 resting. Worst line -$235 (goal -$150)."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$235 is better than -$244.",
+          "Gate closed: batches wait for the worst line to reach -$231 (now -$235).",
           "Batches used: 9 (max 3 per side)."
         ]
       },
@@ -105,7 +105,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$244, worst line -$235; spent $2 of $100.",
+          "Paid balancing is running: plan -$231, worst line -$235; spent $2 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -151,7 +151,7 @@
       {
         "label": "SEA by 1-6",
         "held": 929.0,
-        "resting": 55.2,
+        "resting": 3.0,
         "target": null,
         "status": "even",
         "price": 0.24
@@ -174,18 +174,9 @@
       }
     ],
     "book": "W14-DALSEA",
-    "ts": "2026-12-08T00:55:47Z"
+    "ts": "2026-12-08T00:57:47Z"
   },
   "posts": [
-    {
-      "id": "1796558990582-ee1520",
-      "ts": "2026-12-06T12:09:50Z",
-      "book": "W14-DALSEA",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nSEA 1-6: -18 (-0.1% of bankroll)\nSEA 7-14: +14 (+0.1% of bankroll)\nSEA 15+: +7 (+0.0% of bankroll)\nDAL 1-6: +14 (+0.1% of bankroll)\nDAL 7-14: -38 (-0.3% of bankroll)\nDAL 15+: +14 (+0.1% of bankroll)\nCollected $14 premium ($0 fees) | Paper margin over fair $1 (not realized until settlement)\nheld / resting\nSEA 1-6: 32 / 554\nSEA 7-14: 0 / 601\nSEA 15+: 7 / 893\nDAL 1-6: 0 / 530\nDAL 7-14: 52 / 848\nDAL 15+: 0 / 1000\nPosted book 1.07 | Sold avg 1.061 | Worst now -236 | Cash free $2500\nAnchor age 0s | Last fill 18994s ago",
-      "severity": "info"
-    },
     {
       "id": "1796559022947-38c3b3",
       "ts": "2026-12-06T12:10:22Z",
@@ -3819,6 +3810,36 @@
       "text": "Final tightening before kickoff 7:15pm CT. Worst line -$235. Next: Kickoff, 7:15pm CT.",
       "severity": "info",
       "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1796691467893-ceddd5",
+      "ts": "2026-12-08T00:55:37Z",
+      "book": "W14-DALSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 85: SEA by 1-6 x67 at 21c, DAL by 7-14 x13 at 8c, DAL by 15+ x5 at 4c. Worst line -$235.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 85.0,
+        "fills": [
+          {
+            "side": "SEA by 1-6",
+            "price": 0.21,
+            "qty": 67.0
+          },
+          {
+            "side": "DAL by 7-14",
+            "price": 0.08,
+            "qty": 13.0
+          },
+          {
+            "side": "DAL by 15+",
+            "price": 0.04,
+            "qty": 5.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
