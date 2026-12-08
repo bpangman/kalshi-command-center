@@ -1,10 +1,10 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-08T16:43:01.373820Z",
+  "generated_at": "2026-12-08T16:44:57.628877Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Thu 7:15pm CT. Worst line -$197, goal -$150.",
+    "headline": "Building toward kickoff Thu 7:15pm CT. Worst line -$196, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
@@ -12,8 +12,8 @@
       {
         "side": "MIN by 1-6",
         "resting": "320 @ 24-25c",
-        "exposure": -196.72,
-        "exposure_text": "-$197",
+        "exposure": -196.02,
+        "exposure_text": "-$196",
         "move": "Holding",
         "when": "no move planned until the even-done check at Thu 6:45pm CT",
         "at": null,
@@ -22,20 +22,20 @@
       },
       {
         "side": "NE by 15+",
-        "resting": "813 @ 6-9c",
-        "exposure": -109.38,
-        "exposure_text": "-$109",
+        "resting": "802 @ 6-9c",
+        "exposure": -120.4,
+        "exposure_text": "-$120",
         "move": "Paid balancing (trickle)",
         "when": "starts Thu 6:55pm CT, up to $100 in all",
         "at": "2026-12-11T00:55:00Z",
-        "stuck": true,
-        "last_fill": "2026-12-08T04:19:12Z"
+        "stuck": false,
+        "last_fill": "2026-12-08T16:41:23Z"
       },
       {
         "side": "NE by 1-6",
         "resting": "620 @ 16-18c",
-        "exposure": 64.37,
-        "exposure_text": "+$64",
+        "exposure": 65.07,
+        "exposure_text": "+$65",
         "move": "Paid balancing (trickle)",
         "when": "starts Thu 6:55pm CT, up to $100 in all",
         "at": "2026-12-11T00:55:00Z",
@@ -45,8 +45,8 @@
       {
         "side": "MIN by 15+",
         "resting": "1,000 @ 24-28c",
-        "exposure": 77.37,
-        "exposure_text": "+$77",
+        "exposure": 78.07,
+        "exposure_text": "+$78",
         "move": "Paid balancing (trickle)",
         "when": "starts Thu 6:55pm CT, up to $100 in all",
         "at": "2026-12-11T00:55:00Z",
@@ -55,8 +55,8 @@
       {
         "side": "MIN by 7-14",
         "resting": "601 @ 25-26c",
-        "exposure": 77.37,
-        "exposure_text": "+$77",
+        "exposure": 78.07,
+        "exposure_text": "+$78",
         "move": "Paid balancing (trickle)",
         "when": "starts Thu 6:55pm CT, up to $100 in all",
         "at": "2026-12-11T00:55:00Z",
@@ -65,8 +65,8 @@
       {
         "side": "NE by 7-14",
         "resting": "900 @ 11-12c",
-        "exposure": 77.37,
-        "exposure_text": "+$77",
+        "exposure": 78.07,
+        "exposure_text": "+$78",
         "move": "Paid balancing (trickle)",
         "when": "starts Thu 6:55pm CT, up to $100 in all",
         "at": "2026-12-11T00:55:00Z",
@@ -77,7 +77,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Thu 7:15pm CT. Sold 474, 4,254 resting. Worst line -$197 (goal -$150)."
+          "Pregame build, kickoff Thu 7:15pm CT. Sold 486, 4,242 resting. Worst line -$196 (goal -$150)."
         ]
       },
       {
@@ -90,7 +90,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$197 is better than -$200.",
+          "Gate open: worst line -$196 is better than -$200.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -170,15 +170,15 @@
       },
       {
         "label": "NE by 15+",
-        "held": 186.8,
-        "resting": 813.2,
+        "held": 198.5,
+        "resting": 801.5,
         "target": null,
         "status": "even",
         "price": 0.06
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-08T16:42:02Z"
+    "ts": "2026-12-08T16:44:03Z"
   },
   "posts": [
     {
@@ -1073,6 +1073,26 @@
       "text": "Quiet for 15 min. 4,254 resting. Next: Even-done check, Thu 6:45pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1796748283374-536ffe",
+      "ts": "2026-12-08T16:42:27Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 12: NE by 15+ x12 at 6c. Worst line -$196.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 12.0,
+        "fills": [
+          {
+            "side": "NE by 15+",
+            "price": 0.06,
+            "qty": 12.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
@@ -1201,6 +1221,15 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (W15-MINNE): 1 order(s) with an unsafe price. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1796748210097-cada00",
+      "ts": "2026-12-08T16:43:30Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+12 on NE 15+ @ 0.06 (maker)\nworst outcome now -178\nheld 13/0/198/274/0/0\nIf the game ends... you make\nNE 1-6: +65 (+0.4% of bankroll)\nNE 7-14: +78 (+0.5% of bankroll)\nNE 15+: -120 (-0.7% of bankroll)\nMIN 1-6: -196 (-1.2% of bankroll)\nMIN 7-14: +78 (+0.5% of bankroll)\nMIN 15+: +78 (+0.5% of bankroll)",
+      "severity": "warn"
     }
   ]
 }
