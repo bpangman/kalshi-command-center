@@ -1,6 +1,6 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-10T20:09:16.511252Z",
+  "generated_at": "2026-12-10T20:10:47.064909Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -80,7 +80,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 3,089, 2,408 resting. Worst line -$309 (goal -$150)."
+          "Pregame build, kickoff 7:15pm CT. Sold 3,089, 2,420 resting. Worst line -$309 (goal -$150)."
         ]
       },
       {
@@ -134,7 +134,7 @@
       {
         "label": "MIN by 1-6",
         "held": 718.0,
-        "resting": 88.0,
+        "resting": 100.0,
         "target": null,
         "status": "even",
         "price": 0.26
@@ -181,19 +181,9 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-10T20:09:06Z"
+    "ts": "2026-12-10T20:10:06Z"
   },
   "posts": [
-    {
-      "id": "1796757201390-583fed",
-      "ts": "2026-12-08T19:13:21Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,242 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796757684682-99ee4f",
       "ts": "2026-12-08T19:19:11Z",
@@ -3636,18 +3626,29 @@
       "text": "Row sold out: MIN by 1-6 at 25c (95 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1796933447108-3af1f5",
+      "ts": "2026-12-10T20:08:39Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 95: MIN by 1-6 x95 at 25c. Worst line -$309.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 95.0,
+        "fills": [
+          {
+            "side": "MIN by 1-6",
+            "price": 0.25,
+            "qty": 95.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1796794974841-514c77",
-      "ts": "2026-12-09T05:42:54Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): worst -374.39 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796795559241-56882b",
       "ts": "2026-12-09T05:52:39Z",
@@ -4537,6 +4538,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W15-MINNE): held worst -332.50 (backstop -300) or lagging gap 868 (batch-ahead cap None) for 60+ min. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796933382847-269aac",
+      "ts": "2026-12-10T20:09:42Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+95 on MIN 1-6 @ 0.25 (maker)\nworst outcome now -29\nheld 633/630/198/718/889/21\nIf the game ends... you make\nNE 1-6: -53 (-0.3% of bankroll)\nNE 7-14: -50 (-0.3% of bankroll)\nNE 15+: +382 (+2.3% of bankroll)\nMIN 1-6: -138 (-0.8% of bankroll)\nMIN 7-14: -309 (-1.8% of bankroll)\nMIN 15+: +559 (+3.3% of bankroll)",
       "severity": "warn"
     }
   ]
