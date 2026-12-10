@@ -1,6 +1,6 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-10T16:55:29.091031Z",
+  "generated_at": "2026-12-10T16:57:07.147908Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -71,7 +71,7 @@
         "exposure_text": "+$482",
         "move": "Step price down 1c (24c to 23c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-10T16:55:24Z",
+        "at": "2026-12-10T16:56:24Z",
         "stuck": false,
         "also": "Also: paid balancing starts 6:55pm CT",
         "lag_note": "Steps to 23c at the next check."
@@ -184,29 +184,9 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-10T16:55:24Z"
+    "ts": "2026-12-10T16:56:24Z"
   },
   "posts": [
-    {
-      "id": "1796736970898-ffa8f6",
-      "ts": "2026-12-08T13:33:51Z",
-      "book": "W15-MINNE",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 212: MIN by 1-6 x212 at 24c. Worst line -$167.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 212.0,
-        "fills": [
-          {
-            "side": "MIN by 1-6",
-            "price": 0.24,
-            "qty": 212.0
-          }
-        ]
-      }
-    },
     {
       "id": "1796737736266-bf12d6",
       "ts": "2026-12-08T13:48:56Z",
@@ -3563,18 +3543,29 @@
       "text": "Quiet for 15 min. 2,387 resting. Next: Even-done check, 6:45pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1796921825266-502ad8",
+      "ts": "2026-12-10T16:54:46Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 4: MIN by 7-14 x4 at 24c. Worst line -$151.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 4.0,
+        "fills": [
+          {
+            "side": "MIN by 7-14",
+            "price": 0.24,
+            "qty": 4.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1796767418995-505cb2",
-      "ts": "2026-12-08T22:03:38Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796768343194-2e74c5",
       "ts": "2026-12-08T22:19:03Z",
@@ -4464,6 +4455,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W15-MINNE): lagging bucket priced over the crowd: MIN15PLUS ask 0.24 vs clearing 0.210 for 115 min. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1796921749408-4f9ba8",
+      "ts": "2026-12-10T16:55:49Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+4 on MIN 7-14 @ 0.24 (maker)\nworst outcome now -104\nheld 633/630/198/623/602/0\nIf the game ends... you make\nNE 1-6: -151 (-0.9% of bankroll)\nNE 7-14: -148 (-0.9% of bankroll)\nNE 15+: +284 (+1.7% of bankroll)\nMIN 1-6: -141 (-0.8% of bankroll)\nMIN 7-14: -120 (-0.7% of bankroll)\nMIN 15+: +482 (+2.9% of bankroll)",
       "severity": "warn"
     }
   ]
