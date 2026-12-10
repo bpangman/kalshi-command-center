@@ -1,6 +1,6 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-10T05:35:39.225803Z",
+  "generated_at": "2026-12-10T05:37:08.526332Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -160,7 +160,7 @@
         "resting": 82.0,
         "target": null,
         "status": "even",
-        "price": 0.18
+        "price": 0.17
       },
       {
         "label": "NE by 7-14",
@@ -180,7 +180,7 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-10T05:35:24Z"
+    "ts": "2026-12-10T05:36:25Z"
   },
   "posts": [
     {
@@ -3355,18 +3355,43 @@
       "text": "Row sold out: NE by 1-6 at 17c (81 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1796881025387-09fabb",
+      "ts": "2026-12-10T05:34:58Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 81: NE by 1-6 x81 at 17c. Worst line -$283.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 81.0,
+        "fills": [
+          {
+            "side": "NE by 1-6",
+            "price": 0.17,
+            "qty": 81.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796881025387-f440d1",
+      "ts": "2026-12-10T05:34:59Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 57 (TRIM-KEEP row (public bought 1): NE by 1-6 x57 at 17c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 57.0,
+        "rows": 1
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1796698117931-a3346b",
-      "ts": "2026-12-08T02:48:37Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796700045322-5b203d",
       "ts": "2026-12-08T03:20:45Z",
@@ -4256,6 +4281,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W15-MINNE - Minnesota by 1 to 6 has had no resting orders for at least 131 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1796880961489-715c83",
+      "ts": "2026-12-10T05:36:01Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+81 on NE 1-6 @ 0.17 (maker)\nworst outcome now -149\nheld 551/630/198/623/102/0\nIf the game ends... you make\nNE 1-6: -204 (-1.2% of bankroll)\nNE 7-14: -283 (-1.7% of bankroll)\nNE 15+: +148 (+0.9% of bankroll)\nMIN 1-6: -276 (-1.7% of bankroll)\nMIN 7-14: +245 (+1.5% of bankroll)\nMIN 15+: +347 (+2.1% of bankroll)",
       "severity": "warn"
     }
   ]
