@@ -1,19 +1,19 @@
 {
   "key": "DPWT-AFBMO26",
-  "generated_at": "2026-12-10T13:02:11.476160Z",
+  "generated_at": "2026-12-10T13:03:42.616148Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
     "headline": "In race (Ingame). Worst line +$55.",
     "confidence": "medium",
-    "confidence_note": "In-race steps follow the live race.",
+    "confidence_note": "The bot is up, but something needs a look.",
     "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 100,832, 12,551 resting. Worst line +$55. Floor protocol off."
+          "In race (Ingame). Sold 100,832, 12,551 resting. Worst line +$55. Floor protocol off. Bot is slow (checks every 2m, set for 30s)."
         ]
       },
       {
@@ -44,29 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "DPWT-AFBMO26",
-    "ts": "2026-12-10T13:01:13Z"
+    "ts": "2026-12-10T13:03:14Z"
   },
   "posts": [
-    {
-      "id": "1796830030442-2f3a03",
-      "ts": "2026-12-09T15:27:10Z",
-      "book": "DPWT-AFBMO26",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 17,591 resting. Next: Risk glide starts, 4:15pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796830936604-5e22a6",
-      "ts": "2026-12-09T15:42:16Z",
-      "book": "DPWT-AFBMO26",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 17,591 resting. Next: Risk glide starts, 4:15pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796831788253-705c37",
       "ts": "2026-12-09T15:56:28Z",
@@ -3702,18 +3682,28 @@
       "text": "Sharp price move on 4 drivers: driver LCAN, driver HDUP, driver AHAL.",
       "severity": "info",
       "title": "Price shock"
+    },
+    {
+      "id": "1796907768227-2a203e",
+      "ts": "2026-12-10T13:02:48Z",
+      "book": "DPWT-AFBMO26",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the race ends now, vs bankroll\nHennie Du Plessis: +55\nAnirban Lahiri: +63\nLouis Albertse: +64\nEliot Baker: +64\nJose Luis Ballester Barrio: +64\nAustin Bautista: +64\nAdam Blomme: +64\nJonathan Broomhead: +64\nall others (147) >= +64\nCollected $1064 premium ($0 fees) | Paper margin over fair $405 (not realized until settlement)\nEvent: Adam Blomme: running: T1 E; Adam Wallin: running: T1 E\nCore posted book 0.57 | Worst now +55 | Cash free $16201\nAnchor age 290s (source: kalshi)",
+      "severity": "info"
+    },
+    {
+      "id": "1796907794230-686be5",
+      "ts": "2026-12-10T13:03:14Z",
+      "book": "DPWT-AFBMO26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line +$55.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796882677738-312ee4",
-      "ts": "2026-12-10T06:04:37Z",
-      "book": "DPWT-AFBMO26",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (DPWT-AFBMO26): 15 ladder(s) stale 10+ min: KXDPWORLDTOUR-AFBMO26-PBEA low 956c, KXDPWORLDTOUR-AFBMO26-ABER low 955c, KXDPWORLDTOUR-AFBMO26-KDEB low 956c, KXDPWORLDTOUR-AFBMO26-PFIG low 614c, KXDPWORLDTOUR-AFBMO26-KHJO low 956c, KXDPWORLDTOUR-AFBMO26-BKED low 958c, KXDPWORLDTOUR-AFBMO26-PLAR low 956c, KXDPWORLDTOUR-AFBMO26-HLOU low 958c, KXDPWORLDTOUR-AFBMO26-RLUM low 956c, KXDPWORLDTOUR-AFBMO26-DNAI low 958c, KXDPWORLDTOUR-AFBMO26-NRAM low 958c, KXDPWORLDTOUR-AFBMO26-JROE low 958c, KXDPWORLDTOUR-AFBMO26-SSIM low 394c, KXDPWORLDTOUR-AFBMO26-MVIL low 958c, KXDPWORLDTOUR-AFBMO26-RWIL low 958c. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1796882894103-099c58",
       "ts": "2026-12-10T06:08:14Z",
@@ -4603,6 +4593,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+256 on Philipp Katich @ 0.01 (maker)\nworst outcome now +55\nIf the race ends... you make\nHennie Du Plessis: +55\nAnirban Lahiri: +63\nLouis Albertse: +64\nEliot Baker: +64\nJose Luis Ballester Barrio: +64\nAustin Bautista: +64\nAdam Blomme: +64\nJonathan Broomhead: +64\nall others (147) >= +64",
+      "severity": "warn"
+    },
+    {
+      "id": "1796907803509-8cf069",
+      "ts": "2026-12-10T13:03:23Z",
+      "book": "DPWT-AFBMO26",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Qualifying moved 8 driver(s): Julien Sale (+90%), Oihan Guillamoundeguy (+53%), Brandon Stone (+37%), Anirban Lahiri (+33%), Jose Luis Ballester Barrio (+27%), Maxence Giboudot (+24%), Andreas Halvorsen (+23%), Malan Potgieter (+21%)",
       "severity": "warn"
     }
   ]
