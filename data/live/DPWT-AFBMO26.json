@@ -1,19 +1,19 @@
 {
   "key": "DPWT-AFBMO26",
-  "generated_at": "2026-12-10T14:08:12.952120Z",
+  "generated_at": "2026-12-10T14:09:44.367758Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
     "headline": "In race (Ingame). Worst line +$68.",
     "confidence": "medium",
-    "confidence_note": "In-race steps follow the live race.",
+    "confidence_note": "The bot is up, but something needs a look.",
     "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 102,441, 12,551 resting. Worst line +$68. Floor protocol off."
+          "In race (Ingame). Sold 102,441, 12,551 resting. Worst line +$68. Floor protocol off. Bot is slow (checks every 46s, set for 30s)."
         ]
       },
       {
@@ -44,18 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "DPWT-AFBMO26",
-    "ts": "2026-12-10T14:07:39Z"
+    "ts": "2026-12-10T14:09:39Z"
   },
   "posts": [
-    {
-      "id": "1796847717096-ffb9b2",
-      "ts": "2026-12-09T20:21:57Z",
-      "book": "DPWT-AFBMO26",
-      "kind": "text",
-      "source": "bot",
-      "text": "Inactivity on DPWT-AFBMO26: 0 orders posted in 10 min while the market traded 57903 contracts. Cause: no specific cause could be identified.",
-      "severity": "info"
-    },
     {
       "id": "1796848155295-5404d7",
       "ts": "2026-12-09T20:29:15Z",
@@ -3756,18 +3747,19 @@
       "text": "Sharp price move on 3 drivers: driver ADEL, driver CBUR, driver CJOH.",
       "severity": "info",
       "title": "Price shock"
+    },
+    {
+      "id": "1796911779561-d8afd5",
+      "ts": "2026-12-10T14:09:39Z",
+      "book": "DPWT-AFBMO26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line +$68.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796886668760-e0b849",
-      "ts": "2026-12-10T07:11:08Z",
-      "book": "DPWT-AFBMO26",
-      "kind": "audit",
-      "source": "bot",
-      "text": "+37 on Jayden Schaper @ 0.12 (maker)\n+290 on Pablo Ereno Perez @ 0.01 (maker)\n+27 on Jaco Ahlers @ 0.02 (maker)\n+960 on Cole Stevens @ 0.00 (maker)\nworst outcome now -10\nIf the race ends... you make\nLouis Albertse: -10\nEliot Baker: -10\nJose Luis Ballester Barrio: -10\nAustin Bautista: -10\nAdam Blomme: -10\nJonathan Broomhead: -10\nHamish Brown: -10\nChristiaan Burke: -10\nall others (147) >= -10",
-      "severity": "warn"
-    },
     {
       "id": "1796886781434-59686b",
       "ts": "2026-12-10T07:13:01Z",
@@ -4657,6 +4649,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Qualifying moved 1 driver(s): Antoine Rozner (+35%)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796911697868-521b27",
+      "ts": "2026-12-10T14:08:17Z",
+      "book": "DPWT-AFBMO26",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Empty side watch: 2 unexplained\n- DPWT-AFBMO26 - Graham Van Der Merwe has had no resting orders for at least 192 min (reason unknown: no reason logged).\n- DPWT-AFBMO26 - Pablo Ereno Perez has had no resting orders for at least 71 min (reason unknown: no reason logged).",
       "severity": "warn"
     }
   ]
