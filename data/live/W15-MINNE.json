@@ -1,6 +1,6 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-10T22:15:05.905742Z",
+  "generated_at": "2026-12-10T22:16:37.133378Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -69,11 +69,13 @@
         "resting": "1,000 @ 21-28c",
         "exposure": 617.01,
         "exposure_text": "+$617",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-11T00:55:00Z",
+        "move": "Hold price at 21c",
+        "when": "next cent is under the crowd price (20.4c)",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-10T19:44:37Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-10T19:44:37Z",
+        "lag_note": "Price 21c is at its floor."
       }
     ],
     "sections": [
@@ -86,7 +88,9 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): MIN by 15+.",
+          "MIN by 15+: 893 behind. Price 21c is at its floor.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -152,7 +156,7 @@
         "held": 21.0,
         "resting": 1000.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.21
       },
       {
@@ -181,48 +185,9 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-10T22:14:51Z"
+    "ts": "2026-12-10T22:15:51Z"
   },
   "posts": [
-    {
-      "id": "1796770955616-e66af6",
-      "ts": "2026-12-08T23:02:35Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,126 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796771074996-e75b8a",
-      "ts": "2026-12-08T23:04:34Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nNE 1-6: +95 (+0.6% of bankroll)\nNE 7-14: -63 (-0.4% of bankroll)\nNE 15+: -91 (-0.5% of bankroll)\nMIN 1-6: -166 (-1.0% of bankroll)\nMIN 7-14: +60 (+0.4% of bankroll)\nMIN 15+: +108 (+0.6% of bankroll)\nCollected $108 premium ($0 fees) | Paper margin over fair $3 (not realized until settlement)\nheld / resting\nNE 1-6: 13 / 620\nNE 7-14: 171 / 729\nNE 15+: 198 / 802\nMIN 1-6: 274 / 320\nMIN 7-14: 47 / 656\nMIN 15+: 0 / 1000\nPosted book 1.10 | Sold avg 1.051 | Worst now -155 | Cash free $2500\nAnchor age 0s | Last fill 1035s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1796771861503-8d06b2",
-      "ts": "2026-12-08T23:17:41Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,126 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796772767354-915ecc",
-      "ts": "2026-12-08T23:32:47Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,126 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796773673546-066c88",
       "ts": "2026-12-08T23:47:53Z",
@@ -3649,6 +3614,55 @@
           }
         ]
       }
+    },
+    {
+      "id": "1796940931832-34a672",
+      "ts": "2026-12-10T22:13:30Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 49: NE by 1-6 x49 at 17c. Worst line -$276.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 49.0,
+        "fills": [
+          {
+            "side": "NE by 1-6",
+            "price": 0.17,
+            "qty": 49.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796940935222-468092",
+      "ts": "2026-12-10T22:15:35Z",
+      "book": "W15-MINNE",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nNE 1-6: -94 (-0.6% of bankroll)\nNE 7-14: +8 (+0.0% of bankroll)\nNE 15+: +283 (+1.7% of bankroll)\nMIN 1-6: -178 (-1.1% of bankroll)\nMIN 7-14: -276 (-1.7% of bankroll)\nMIN 15+: +617 (+3.7% of bankroll)\nCollected $638 premium ($0 fees) | Paper margin over fair $36 (not realized until settlement)\nEvent: NE 7-14: NE 0-0, Q0 0:00; MIN 7-14: MIN 0-0, Q0 0:00\nheld / resting\nNE 1-6: 732 / 182\nNE 7-14: 630 / 270\nNE 15+: 355 / 645\nMIN 1-6: 816 / 77\nMIN 7-14: 914 / 0\nMIN 15+: 21 / 1000\nPosted book 1.10 | Sold avg 1.031 | Worst now -38 | Cash free $2500\nAnchor age 0s | Last fill 160s ago",
+      "severity": "info"
+    },
+    {
+      "id": "1796940951988-d768b2",
+      "ts": "2026-12-10T22:15:35Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Checkpoint: worst line -$276. Lagging: MIN by 15+.",
+      "severity": "info",
+      "title": "Checkpoint"
+    },
+    {
+      "id": "1796940952000-31f06c",
+      "ts": "2026-12-10T22:15:51Z",
+      "book": "W15-MINNE",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$276, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
