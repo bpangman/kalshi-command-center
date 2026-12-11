@@ -1,6 +1,6 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-11T00:58:42.438458Z",
+  "generated_at": "2026-12-11T01:00:18.860797Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -44,25 +44,29 @@
       },
       {
         "side": "NE by 7-14",
-        "resting": "116 @ 10-12c",
+        "resting": "132 @ 9-12c",
         "exposure": 84.79,
         "exposure_text": "+$85",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "move": "Hold price at 9c",
+        "when": "crowd pays 9.4c; steps down 1c only if it trades lower",
         "at": null,
         "stuck": false,
-        "last_fill": "2026-12-11T00:35:53Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-11T00:35:53Z",
+        "lag_note": "Price 9c matches the crowd."
       },
       {
         "side": "NE by 1-6",
         "resting": "154 @ 18-20c",
         "exposure": 106.79,
         "exposure_text": "+$107",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
+        "move": "Step price down 1c (18c to 17c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-11T00:59:23Z",
         "stuck": false,
-        "last_fill": "2026-12-11T00:12:15Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-11T00:12:15Z",
+        "lag_note": "Steps to 17c at the next check."
       },
       {
         "side": "NE by 15+",
@@ -88,8 +92,9 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): NE by 15+.",
+          "Lagging (150+ behind the leader): NE by 1-6, NE by 7-14, NE by 15+.",
           "NE by 15+: 584 behind. Price 5c matches the crowd.",
+          "NE by 1-6: 154 behind. Steps to 17c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -153,7 +158,7 @@
         "held": 785.0,
         "resting": 154.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.18
       },
       {
@@ -161,7 +166,7 @@
         "held": 807.0,
         "resting": 116.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.1
       },
       {
@@ -174,19 +179,9 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-11T00:58:23Z"
+    "ts": "2026-12-11T00:59:23Z"
   },
   "posts": [
-    {
-      "id": "1796803466796-7154da",
-      "ts": "2026-12-09T08:04:26Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,196 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796803794217-995fda",
       "ts": "2026-12-09T08:09:54Z",
@@ -3697,6 +3692,16 @@
     {
       "id": "1796950583156-acba21",
       "ts": "2026-12-11T00:56:23Z",
+      "book": "W15-MINNE",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:15pm CT. Worst line -$47. Next: Kickoff, 7:15pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1796950763895-e355b8",
+      "ts": "2026-12-11T00:59:23Z",
       "book": "W15-MINNE",
       "kind": "plan",
       "source": "narrator",
