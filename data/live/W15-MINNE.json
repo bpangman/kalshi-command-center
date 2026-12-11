@@ -1,6 +1,6 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-11T03:47:40.565034Z",
+  "generated_at": "2026-12-11T03:49:14.096680Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,564, 500 resting. Worst line -$13. Game 83% done. Floor mode ON: only raising the worst line."
+          "In game (Ingame). Sold 5,564, 121 resting. Worst line -$13. Game 84% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -86,7 +86,7 @@
       {
         "label": "NE by 15+",
         "held": 427.2,
-        "resting": 500.0,
+        "resting": 121.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,28 +101,9 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-11T03:47:12Z"
+    "ts": "2026-12-11T03:49:12Z"
   },
   "posts": [
-    {
-      "id": "1796832787830-1c7f7d",
-      "ts": "2026-12-09T16:13:07Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nNE 1-6: -98 (-0.6% of bankroll)\nNE 7-14: -362 (-2.2% of bankroll)\nNE 15+: +70 (+0.4% of bankroll)\nMIN 1-6: -166 (-1.0% of bankroll)\nMIN 7-14: +166 (+1.0% of bankroll)\nMIN 15+: +268 (+1.6% of bankroll)\nCollected $268 premium ($0 fees) | Paper margin over fair $11 (not realized until settlement)\nheld / resting\nNE 1-6: 366 / 267\nNE 7-14: 630 / 270\nNE 15+: 198 / 802\nMIN 1-6: 434 / 189\nMIN 7-14: 102 / 601\nMIN 15+: 0 / 1000\nPosted book 1.12 | Sold avg 1.048 | Worst now -148 | Cash free $2500\nAnchor age 0s | Last fill 932s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1796832828654-3f83c8",
-      "ts": "2026-12-09T16:13:48Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,128 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796833734488-8f5583",
       "ts": "2026-12-09T16:28:54Z",
@@ -3885,18 +3866,28 @@
       "text": "Bot note: endgame: active (favorite MIN 1-6 at 0.39); likely ['MIN 1-6', 'MIN 7-14']; floor mode: KXNFLWINMARGIN-26DEC10",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1796960892694-dd8438",
+      "ts": "2026-12-11T03:47:57Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: endgame: active (favorite MIN 1-6 at 0.43); likely ['MIN 1-6', 'MIN 7-14', 'NE 1-6']; floor mode: KXNFLWINMARG",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1796960932298-c9dfe7",
+      "ts": "2026-12-11T03:48:52Z",
+      "book": "W15-MINNE",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nNE 1-6: -13 (-0.1% of bankroll)\nNE 7-14: -12 (-0.1% of bankroll)\nNE 15+: +609 (+3.6% of bankroll)\nMIN 1-6: -13 (-0.1% of bankroll)\nMIN 7-14: -13 (-0.1% of bankroll)\nMIN 15+: +95 (+0.6% of bankroll)\nCollected $1036 premium ($0 fees) | Paper margin over fair $183 (not realized until settlement)\nEvent: MIN 1-6: MIN 6-10, Q4 9:37; MIN 7-14: MIN 6-10, Q4 9:37\nheld / resting\nNE 1-6: 1049 / 0\nNE 7-14: 1048 / 0\nNE 15+: 427 / 121\nMIN 1-6: 1049 / 0\nMIN 7-14: 1049 / 0\nMIN 15+: 942 / 0\nPosted book 1.19 | Sold avg 1.042 | Worst now -10 | Cash free $2500\nAnchor age 2648s | Last fill 867s ago",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1796853382488-9667d2",
-      "ts": "2026-12-09T21:56:22Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): worst -359.03 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796855219831-26c7a1",
       "ts": "2026-12-09T22:26:59Z",
@@ -4786,6 +4777,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1796960877876-acb2d0",
+      "ts": "2026-12-11T03:47:57Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Late window: inside the final 10 min before settlement -- harvesting above-fair asks, no longer pulling them on TTL/drift",
       "severity": "warn"
     }
   ]
