@@ -1,19 +1,19 @@
 {
   "key": "DPWT-AFBMO26",
-  "generated_at": "2026-12-11T14:56:34.915761Z",
+  "generated_at": "2026-12-11T14:58:01.191768Z",
   "plan": {
     "engine": "race",
     "phase": "In race (Ingame)",
     "headline": "In race (Ingame). Worst line +$68.",
     "confidence": "medium",
-    "confidence_note": "The bot is up, but something needs a look.",
+    "confidence_note": "In-race steps follow the live race.",
     "checks_every_s": 30,
     "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "In race (Ingame). Sold 103,561, ? resting. Worst line +$68. Floor protocol off. Bot is slow (checks every 52s, set for 30s)."
+          "In race (Ingame). Sold 103,561, ? resting. Worst line +$68. Floor protocol off."
         ]
       },
       {
@@ -44,34 +44,9 @@
     "next_steps": [],
     "sides": [],
     "book": "DPWT-AFBMO26",
-    "ts": "2026-12-11T14:55:35Z"
+    "ts": "2026-12-11T14:57:36Z"
   },
   "posts": [
-    {
-      "id": "1796906606446-6b5953",
-      "ts": "2026-12-10T12:41:40Z",
-      "book": "DPWT-AFBMO26",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 635: driver STAL x408 at 0.9c, driver PKAT x227 at 0.9c. Worst line +$52.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 635.0,
-        "fills": [
-          {
-            "side": "driver STAL",
-            "price": 0.009,
-            "qty": 408.0
-          },
-          {
-            "side": "driver PKAT",
-            "price": 0.009,
-            "qty": 227.0
-          }
-        ]
-      }
-    },
     {
       "id": "1796906626637-916b47",
       "ts": "2026-12-10T12:41:41Z",
@@ -3203,18 +3178,19 @@
       "text": "In race (Ingame). Worst line +$68.",
       "severity": "info",
       "title": "Plan updated: In race (Ingame)"
+    },
+    {
+      "id": "1797000995629-cab31a",
+      "ts": "2026-12-11T14:56:35Z",
+      "book": "DPWT-AFBMO26",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In race (Ingame). Worst line +$68.",
+      "severity": "info",
+      "title": "Plan updated: In race (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796977256709-0e7d70",
-      "ts": "2026-12-11T08:20:56Z",
-      "book": "DPWT-AFBMO26",
-      "kind": "audit",
-      "source": "bot",
-      "text": "Anomaly: websocket feed -> REST fallback",
-      "severity": "warn"
-    },
     {
       "id": "1796977307387-9b8b65",
       "ts": "2026-12-11T08:21:47Z",
@@ -4104,6 +4080,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (DPWT-AFBMO26): 3 ladder(s) stale 10+ min: KXDPWORLDTOUR-AFBMO26-BGRA high 26c, KXDPWORLDTOUR-AFBMO26-JPAR high 99c, KXDPWORLDTOUR-AFBMO26-MVIL low 958c. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1797001025543-b7911b",
+      "ts": "2026-12-11T14:57:05Z",
+      "book": "DPWT-AFBMO26",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Empty side watch: 1 unexplained\n- DPWT-AFBMO26 - Anirban Lahiri has had no resting orders for at least 1651 min (reason unknown: no reason logged).",
       "severity": "warn"
     }
   ]
