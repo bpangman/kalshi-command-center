@@ -1,6 +1,6 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-11T03:29:59.207459Z",
+  "generated_at": "2026-12-11T03:31:33.271609Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,393, 219 resting. Worst line -$34. Game 74% done."
+          "In game (Ingame). Sold 5,393, 224 resting. Worst line -$34. Game 75% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -78,7 +78,7 @@
       {
         "label": "NE by 7-14",
         "held": 949.4,
-        "resting": 12.0,
+        "resting": 17.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,18 +101,9 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-11T03:29:06Z"
+    "ts": "2026-12-11T03:31:07Z"
   },
   "posts": [
-    {
-      "id": "1796829146514-09502f",
-      "ts": "2026-12-09T15:12:26Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nNE 1-6: -101 (-0.6% of bankroll)\nNE 7-14: -365 (-2.2% of bankroll)\nNE 15+: +66 (+0.4% of bankroll)\nMIN 1-6: -154 (-0.9% of bankroll)\nMIN 7-14: +163 (+1.0% of bankroll)\nMIN 15+: +265 (+1.6% of bankroll)\nCollected $265 premium ($0 fees) | Paper margin over fair $8 (not realized until settlement)\nheld / resting\nNE 1-6: 366 / 267\nNE 7-14: 630 / 270\nNE 15+: 198 / 802\nMIN 1-6: 419 / 193\nMIN 7-14: 102 / 601\nMIN 15+: 0 / 1000\nPosted book 1.12 | Sold avg 1.048 | Worst now -151 | Cash free $2500\nAnchor age 0s | Last fill 941s ago",
-      "severity": "info"
-    },
     {
       "id": "1796830050635-192c28",
       "ts": "2026-12-09T15:27:30Z",
@@ -3865,27 +3856,18 @@
           }
         ]
       }
+    },
+    {
+      "id": "1796959851083-8d950d",
+      "ts": "2026-12-11T03:30:51Z",
+      "book": "W15-MINNE",
+      "kind": "text",
+      "source": "bot",
+      "text": "Floor mode: guaranteed minimum is -34; from here only trades that raise it",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1796842439118-6dafaf",
-      "ts": "2026-12-09T18:53:59Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): worst -359.03 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
-    {
-      "id": "1796844255659-703e07",
-      "ts": "2026-12-09T19:24:15Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): worst -359.03 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796846093924-025314",
       "ts": "2026-12-09T19:54:53Z",
@@ -4766,6 +4748,24 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W15-MINNE - New England by 1 to 6 has had no resting orders for at least 10 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1796959808580-bb1695",
+      "ts": "2026-12-11T03:30:08Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+53 on MIN 1-6 @ 0.33 (maker)\nworst outcome now -29\nheld 1011/949/427/1015/1049/942\nIf the game ends... you make\nNE 1-6: +4 (+0.0% of bankroll)\nNE 7-14: +65 (+0.4% of bankroll)\nNE 15+: +588 (+3.5% of bankroll)\nMIN 1-6: -0 (-0.0% of bankroll)\nMIN 7-14: -34 (-0.2% of bankroll)\nMIN 15+: +73 (+0.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796959851182-ca4366",
+      "ts": "2026-12-11T03:30:51Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: Floor clamp on (hard clamp (end of Q3))\nIf the game ends... you make\nNE 1-6: +4 (+0.0% of bankroll)\nNE 7-14: +65 (+0.4% of bankroll)\nNE 15+: +588 (+3.5% of bankroll)\nMIN 1-6: -0 (-0.0% of bankroll)\nMIN 7-14: -34 (-0.2% of bankroll)\nMIN 15+: +73 (+0.4% of bankroll)",
       "severity": "warn"
     }
   ]
