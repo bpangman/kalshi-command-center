@@ -1,13 +1,13 @@
 {
   "key": "W15-BUFGB",
-  "generated_at": "2026-12-11T22:37:35.379637Z",
+  "generated_at": "2026-12-11T22:50:31.698368Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
     "headline": "Building toward kickoff Sun 7:22pm CT. Worst line -$142, goal -$150.",
     "confidence": "medium",
     "confidence_note": "The bot is up, but something needs a look.",
-    "checks_every_s": 103,
+    "checks_every_s": 123,
     "moves": [
       {
         "side": "BUF by 1-6",
@@ -177,7 +177,7 @@
       }
     ],
     "book": "W15-BUFGB",
-    "ts": "2026-12-11T22:36:46Z"
+    "ts": "2026-12-11T22:49:54Z"
   },
   "posts": [
     {
@@ -1302,6 +1302,35 @@
       "text": "Building toward kickoff Sun 7:21pm CT. Worst line -$142, goal -$150. Next: Even-done check, Sun 6:51pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1797028809144-c22c9f",
+      "ts": "2026-12-11T22:39:58Z",
+      "book": "W15-BUFGB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot could not read Kalshi (1 of 3 tries). It does nothing and retries.",
+      "severity": "warn",
+      "title": "Read failure"
+    },
+    {
+      "id": "1797029022570-350e37",
+      "ts": "2026-12-11T22:43:42Z",
+      "book": "W15-BUFGB",
+      "kind": "update",
+      "source": "resistance_monitor",
+      "text": "Buffalo Bills at Green Bay Packers bot looks down: no heartbeat for 4 min. Worth a look.",
+      "severity": "warn"
+    },
+    {
+      "id": "1797029293403-d3f6c6",
+      "ts": "2026-12-11T22:48:04Z",
+      "book": "W15-BUFGB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot restarted. It adopts the orders already resting.",
+      "severity": "warn",
+      "title": "Bot restarted"
     }
   ],
   "audits": [
@@ -1357,6 +1386,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+4 on BUF 7-14 @ 0.19 (maker)\nworst outcome now -181\nheld 0/0/0/190/4/0\nIf the game ends... you make\nGB 1-6: +48 (+0.2% of bankroll)\nGB 7-14: +48 (+0.2% of bankroll)\nGB 15+: +48 (+0.2% of bankroll)\nBUF 1-6: -142 (-0.7% of bankroll)\nBUF 7-14: +44 (+0.2% of bankroll)\nBUF 15+: +48 (+0.2% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797029285316-fb7792",
+      "ts": "2026-12-11T22:48:05Z",
+      "book": "W15-BUFGB",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: websocket feed recovered, back off REST",
       "severity": "warn"
     }
   ]
