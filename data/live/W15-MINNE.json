@@ -1,131 +1,47 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-11T01:11:10.631509Z",
+  "generated_at": "2026-12-11T01:12:40.755188Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$40.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$40.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "MIN by 15+",
-        "resting": "3 @ 24-28c",
-        "exposure": -39.9,
-        "exposure_text": "-$40",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-10T22:55:28Z"
-      },
-      {
-        "side": "MIN by 1-6",
-        "resting": "5 @ 26-28c",
-        "exposure": -37.9,
-        "exposure_text": "-$38",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-11T00:09:29Z"
-      },
-      {
-        "side": "MIN by 7-14",
-        "resting": "none",
-        "exposure": -34.9,
-        "exposure_text": "-$35",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-10T23:16:39Z"
-      },
-      {
-        "side": "NE by 7-14",
-        "resting": "93 @ 11-12c",
-        "exposure": 53.1,
-        "exposure_text": "+$53",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-11T01:09:02Z"
-      },
-      {
-        "side": "NE by 1-6",
-        "resting": "154 @ 18-20c",
-        "exposure": 114.1,
-        "exposure_text": "+$114",
-        "move": "Step price down 1c (18c to 17c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-11T01:10:27Z",
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-11T00:12:15Z",
-        "lag_note": "Steps to 17c at the next check."
-      },
-      {
-        "side": "NE by 15+",
-        "resting": "513 @ 5-9c",
-        "exposure": 472.88,
-        "exposure_text": "+$473",
-        "move": "Hold price at 5c",
-        "when": "crowd pays 5c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-11T01:09:52Z",
-        "lag_note": "Price 5c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,867, 768 resting. Worst line -$40 (goal -$150)."
+          "In game (Ingame). Sold 4,867, 768 resting. Worst line -$40. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): NE by 1-6, NE by 15+.",
-          "NE by 15+: 513 behind. Price 5c matches the crowd.",
-          "NE by 1-6: 154 behind. Steps to 17c at the next check.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$40 is better than -$150.",
-          "Batches used: 17 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$40; spent $0 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-11T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "MIN by 1-6",
@@ -133,7 +49,7 @@
         "resting": 5.0,
         "target": null,
         "status": "even",
-        "price": 0.26
+        "price": null
       },
       {
         "label": "MIN by 7-14",
@@ -149,15 +65,15 @@
         "resting": 3.0,
         "target": null,
         "status": "even",
-        "price": 0.24
+        "price": null
       },
       {
         "label": "NE by 1-6",
         "held": 785.0,
         "resting": 154.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.18
+        "status": "even",
+        "price": null
       },
       {
         "label": "NE by 7-14",
@@ -165,60 +81,29 @@
         "resting": 93.0,
         "target": null,
         "status": "even",
-        "price": 0.11
+        "price": null
       },
       {
         "label": "NE by 15+",
         "held": 426.2,
         "resting": 512.6,
         "target": null,
-        "status": "lagging",
-        "price": 0.05
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-11T01:10:27Z"
+    "ts": "2026-12-11T01:12:28Z"
   },
   "posts": [
-    {
-      "id": "1796807091957-8ee469",
-      "ts": "2026-12-09T09:04:51Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,196 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796807410694-f2bc07",
-      "ts": "2026-12-09T09:10:10Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nNE 1-6: -60 (-0.4% of bankroll)\nNE 7-14: -371 (-2.2% of bankroll)\nNE 15+: +55 (+0.3% of bankroll)\nMIN 1-6: -159 (-1.0% of bankroll)\nMIN 7-14: +152 (+0.9% of bankroll)\nMIN 15+: +254 (+1.5% of bankroll)\nCollected $254 premium ($0 fees) | Paper margin over fair $7 (not realized until settlement)\nheld / resting\nNE 1-6: 313 / 320\nNE 7-14: 625 / 275\nNE 15+: 198 / 802\nMIN 1-6: 413 / 199\nMIN 7-14: 102 / 601\nMIN 15+: 0 / 1000\nPosted book 1.12 | Sold avg 1.048 | Worst now -151 | Cash free $2500\nAnchor age 0s | Last fill 9397s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1796807999133-8d7b6e",
-      "ts": "2026-12-09T09:19:59Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,196 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1796808906061-eb43fc",
-      "ts": "2026-12-09T09:35:06Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,196 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796809813585-04ddbd",
       "ts": "2026-12-09T09:50:13Z",
@@ -3717,27 +3602,64 @@
       "text": "Final tightening before kickoff 7:15pm CT. Worst line -$43. Next: Kickoff, 7:15pm CT.",
       "severity": "info",
       "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1796951487608-09ccf2",
+      "ts": "2026-12-11T01:10:07Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 94: NE by 15+ x71 at 5c, NE by 7-14 x23 at 10c. Worst line -$40.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 94.0,
+        "fills": [
+          {
+            "side": "NE by 15+",
+            "price": 0.05,
+            "qty": 71.0
+          },
+          {
+            "side": "NE by 7-14",
+            "price": 0.1,
+            "qty": 23.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1796951548021-e228c7",
+      "ts": "2026-12-11T01:12:13Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -39.90, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796951548024-ec4899",
+      "ts": "2026-12-11T01:12:28Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1796951548024-a7b55f",
+      "ts": "2026-12-11T01:12:28Z",
+      "book": "W15-MINNE",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$40.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1796828290877-3f8267",
-      "ts": "2026-12-09T14:58:10Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "bot",
-      "text": "+3 on MIN 1-6 @ 0.24 (maker)\nworst outcome now -151\nheld 366/630/198/419/102/0\nIf the game ends... you make\nNE 1-6: -101 (-0.6% of bankroll)\nNE 7-14: -365 (-2.2% of bankroll)\nNE 15+: +66 (+0.4% of bankroll)\nMIN 1-6: -154 (-0.9% of bankroll)\nMIN 7-14: +163 (+1.0% of bankroll)\nMIN 15+: +265 (+1.6% of bankroll)",
-      "severity": "warn"
-    },
-    {
-      "id": "1796829683713-cec9dc",
-      "ts": "2026-12-09T15:21:23Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): worst -365.27 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796831500086-6ad0e6",
       "ts": "2026-12-09T15:51:40Z",
@@ -4618,6 +4540,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "+16 on NE 7-14 @ 0.09 (maker)\nworst outcome now +26\nheld 785/823/355/937/934/939\nIf the game ends... you make\nNE 1-6: +108 (+0.6% of bankroll)\nNE 7-14: +70 (+0.4% of bankroll)\nNE 15+: +538 (+3.2% of bankroll)\nMIN 1-6: -44 (-0.3% of bankroll)\nMIN 7-14: -41 (-0.2% of bankroll)\nMIN 15+: -46 (-0.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796951533968-577dce",
+      "ts": "2026-12-11T01:12:13Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nNE 1-6: +114 (+0.7% of bankroll)\nNE 7-14: +53 (+0.3% of bankroll)\nNE 15+: +473 (+2.8% of bankroll)\nMIN 1-6: -38 (-0.2% of bankroll)\nMIN 7-14: -35 (-0.2% of bankroll)\nMIN 15+: -40 (-0.2% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796951546574-6c1782",
+      "ts": "2026-12-11T01:12:26Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Back: W15-MINNE - Minnesota by 7 to 14 is posting again.",
       "severity": "warn"
     }
   ]
