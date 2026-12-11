@@ -1,10 +1,10 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-11T01:01:48.390158Z",
+  "generated_at": "2026-12-11T01:03:31.106885Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$47.",
+    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$46.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "MIN by 15+",
         "resting": "3 @ 24-28c",
-        "exposure": -47.21,
-        "exposure_text": "-$47",
+        "exposure": -45.77,
+        "exposure_text": "-$46",
         "move": "Holding",
         "when": "no move planned until kickoff at 7:15pm CT",
         "at": null,
@@ -23,8 +23,8 @@
       {
         "side": "MIN by 1-6",
         "resting": "5 @ 26-28c",
-        "exposure": -45.21,
-        "exposure_text": "-$45",
+        "exposure": -43.77,
+        "exposure_text": "-$44",
         "move": "Paid balancing (trickle)",
         "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
         "at": null,
@@ -34,8 +34,8 @@
       {
         "side": "MIN by 7-14",
         "resting": "none",
-        "exposure": -42.21,
-        "exposure_text": "-$42",
+        "exposure": -40.77,
+        "exposure_text": "-$41",
         "move": "Paid balancing (trickle)",
         "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
         "at": null,
@@ -44,25 +44,25 @@
       },
       {
         "side": "NE by 7-14",
-        "resting": "132 @ 9-12c",
-        "exposure": 84.79,
-        "exposure_text": "+$85",
-        "move": "Hold price at 9c",
-        "when": "crowd pays 9.4c; steps down 1c only if it trades lower",
+        "resting": "116 @ 10-12c",
+        "exposure": 70.23,
+        "exposure_text": "+$70",
+        "move": "Hold price at 10c",
+        "when": "next cent is under the crowd price (9.4c)",
         "at": null,
         "stuck": false,
         "also": "Also: paid balancing",
-        "last_fill": "2026-12-11T00:35:53Z",
-        "lag_note": "Price 9c matches the crowd."
+        "last_fill": "2026-12-11T01:01:09Z",
+        "lag_note": "Price 10c is at its floor."
       },
       {
         "side": "NE by 1-6",
         "resting": "154 @ 18-20c",
-        "exposure": 106.79,
-        "exposure_text": "+$107",
+        "exposure": 108.23,
+        "exposure_text": "+$108",
         "move": "Step price down 1c (18c to 17c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-11T01:01:24Z",
+        "at": "2026-12-11T01:03:24Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-11T00:12:15Z",
@@ -71,8 +71,8 @@
       {
         "side": "NE by 15+",
         "resting": "584 @ 5-9c",
-        "exposure": 536.99,
-        "exposure_text": "+$537",
+        "exposure": 538.43,
+        "exposure_text": "+$538",
         "move": "Hold price at 5c",
         "when": "crowd pays 5c; steps down 1c only if it trades lower",
         "at": null,
@@ -86,7 +86,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,757, 878 resting. Worst line -$47 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 4,773, 862 resting. Worst line -$46 (goal -$150)."
         ]
       },
       {
@@ -102,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$47 is better than -$150.",
+          "Gate open: worst line -$46 is better than -$150.",
           "Batches used: 17 (max 3 per side)."
         ]
       },
@@ -110,7 +110,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$47; spent $0 of $100.",
+          "Paid balancing is running: plan -$150, worst line -$46; spent $0 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -163,11 +163,11 @@
       },
       {
         "label": "NE by 7-14",
-        "held": 807.0,
-        "resting": 132.0,
+        "held": 823.0,
+        "resting": 116.0,
         "target": null,
         "status": "lagging",
-        "price": 0.09
+        "price": 0.1
       },
       {
         "label": "NE by 15+",
@@ -179,7 +179,7 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-11T01:01:24Z"
+    "ts": "2026-12-11T01:03:24Z"
   },
   "posts": [
     {
@@ -3713,15 +3713,6 @@
   ],
   "audits": [
     {
-      "id": "1796827866875-d54b61",
-      "ts": "2026-12-09T14:51:06Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): worst -365.99 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
-    {
       "id": "1796828290877-3f8267",
       "ts": "2026-12-09T14:58:10Z",
       "book": "W15-MINNE",
@@ -4611,6 +4602,15 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (W15-MINNE): 1 order(s) with an unsafe price. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1796950949343-963b11",
+      "ts": "2026-12-11T01:02:29Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+16 on NE 7-14 @ 0.09 (maker)\nworst outcome now +26\nheld 785/823/355/937/934/939\nIf the game ends... you make\nNE 1-6: +108 (+0.6% of bankroll)\nNE 7-14: +70 (+0.4% of bankroll)\nNE 15+: +538 (+3.2% of bankroll)\nMIN 1-6: -44 (-0.3% of bankroll)\nMIN 7-14: -41 (-0.2% of bankroll)\nMIN 15+: -46 (-0.3% of bankroll)",
+      "severity": "warn"
     }
   ]
 }
