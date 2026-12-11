@@ -1,10 +1,10 @@
 {
   "key": "W15-MINNE",
-  "generated_at": "2026-12-11T03:33:07.042225Z",
+  "generated_at": "2026-12-11T03:34:45.131483Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$31.",
+    "headline": "In game (Ingame). Worst line -$19.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,403, 782 resting. Worst line -$31. Game 75% done. Floor mode ON: only raising the worst line."
+          "In game (Ingame). Sold 5,545, 640 resting. Worst line -$19. Game 75% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -45,8 +45,8 @@
     "sides": [
       {
         "label": "MIN by 1-6",
-        "held": 1025.0,
-        "resting": 24.0,
+        "held": 1030.0,
+        "resting": 19.0,
         "target": null,
         "status": "even",
         "price": null
@@ -69,16 +69,16 @@
       },
       {
         "label": "NE by 1-6",
-        "held": 1011.0,
-        "resting": 38.0,
+        "held": 1049.0,
+        "resting": 0.0,
         "target": null,
         "status": "even",
         "price": null
       },
       {
         "label": "NE by 7-14",
-        "held": 949.4,
-        "resting": 99.0,
+        "held": 1048.4,
+        "resting": 0.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W15-MINNE",
-    "ts": "2026-12-11T03:32:07Z"
+    "ts": "2026-12-11T03:34:08Z"
   },
   "posts": [
-    {
-      "id": "1796830050635-192c28",
-      "ts": "2026-12-09T15:27:30Z",
-      "book": "W15-MINNE",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,132 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1796830956794-e924db",
       "ts": "2026-12-09T15:42:36Z",
@@ -3865,18 +3855,39 @@
       "source": "bot",
       "text": "Floor mode: guaranteed minimum is -34; from here only trades that raise it",
       "severity": "info"
+    },
+    {
+      "id": "1796960048383-bae22f",
+      "ts": "2026-12-11T03:33:39Z",
+      "book": "W15-MINNE",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 152: NE by 7-14 x99 at 3c, NE by 1-6 x38 at 18c, MIN by 1-6 x15 at 35c. Worst line -$19.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 152.0,
+        "fills": [
+          {
+            "side": "NE by 7-14",
+            "price": 0.03,
+            "qty": 99.0
+          },
+          {
+            "side": "NE by 1-6",
+            "price": 0.18,
+            "qty": 38.0
+          },
+          {
+            "side": "MIN by 1-6",
+            "price": 0.35,
+            "qty": 15.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1796846093924-025314",
-      "ts": "2026-12-09T19:54:53Z",
-      "book": "W15-MINNE",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-MINNE): worst -359.03 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1796847910742-26c07c",
       "ts": "2026-12-09T20:25:10Z",
@@ -4766,6 +4777,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: Floor clamp on (hard clamp (end of Q3))\nIf the game ends... you make\nNE 1-6: +4 (+0.0% of bankroll)\nNE 7-14: +65 (+0.4% of bankroll)\nNE 15+: +588 (+3.5% of bankroll)\nMIN 1-6: -0 (-0.0% of bankroll)\nMIN 7-14: -34 (-0.2% of bankroll)\nMIN 15+: +73 (+0.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1796960082777-c2166a",
+      "ts": "2026-12-11T03:34:42Z",
+      "book": "W15-MINNE",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: anchor stale > 30 min",
       "severity": "warn"
     }
   ]
