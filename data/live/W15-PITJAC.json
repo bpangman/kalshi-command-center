@@ -1,72 +1,73 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-12T16:49:37.508332Z",
+  "generated_at": "2026-12-12T16:51:09.709116Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Mon 7:15pm CT. Worst line $0, goal -$150.",
+    "headline": "Building toward kickoff Mon 7:15pm CT. Worst line -$151, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
     "moves": [
       {
-        "side": "JAC by 1-6",
-        "resting": "586 @ 23-24c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
+        "side": "PIT by 15+",
+        "resting": "844 @ 3-7c",
+        "exposure": -151.38,
+        "exposure_text": "-$151",
         "move": "Holding",
         "when": "no move planned until the even-done check at Mon 6:45pm CT",
         "at": null,
+        "stuck": false,
+        "last_fill": "2026-12-12T16:49:07Z"
+      },
+      {
+        "side": "JAC by 1-6",
+        "resting": "586 @ 23-24c",
+        "exposure": 4.68,
+        "exposure_text": "+$5",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Mon 6:55pm CT, up to $100 in all",
+        "at": "2026-12-15T00:55:00Z",
         "stuck": false
       },
       {
         "side": "JAC by 15+",
         "resting": "1,000 @ 26-28c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Mon 6:45pm CT",
-        "at": null,
+        "exposure": 4.68,
+        "exposure_text": "+$5",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Mon 6:55pm CT, up to $100 in all",
+        "at": "2026-12-15T00:55:00Z",
         "stuck": false
       },
       {
         "side": "JAC by 7-14",
         "resting": "627 @ 28-29c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Mon 6:45pm CT",
-        "at": null,
+        "exposure": 4.68,
+        "exposure_text": "+$5",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Mon 6:55pm CT, up to $100 in all",
+        "at": "2026-12-15T00:55:00Z",
         "stuck": false
       },
       {
         "side": "PIT by 1-6",
         "resting": "543 @ 17-18c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Mon 6:45pm CT",
-        "at": null,
-        "stuck": false
-      },
-      {
-        "side": "PIT by 15+",
-        "resting": "1,000 @ 3-7c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Mon 6:45pm CT",
-        "at": null,
+        "exposure": 4.68,
+        "exposure_text": "+$5",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Mon 6:55pm CT, up to $100 in all",
+        "at": "2026-12-15T00:55:00Z",
         "stuck": false
       },
       {
         "side": "PIT by 7-14",
         "resting": "900 @ 9-10c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Mon 6:45pm CT",
-        "at": null,
+        "exposure": 4.68,
+        "exposure_text": "+$5",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Mon 6:55pm CT, up to $100 in all",
+        "at": "2026-12-15T00:55:00Z",
         "stuck": false
       }
     ],
@@ -74,7 +75,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Mon 7:15pm CT. Sold 0, 4,656 resting. Worst line $0 (goal -$150)."
+          "Pregame build, kickoff Mon 7:15pm CT. Sold 156, 4,500 resting. Worst line -$151 (goal -$150)."
         ]
       },
       {
@@ -87,7 +88,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line $0 is better than -$200.",
+          "Gate open: worst line -$151 is better than -$200.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -167,15 +168,15 @@
       },
       {
         "label": "PIT by 15+",
-        "held": 0.0,
-        "resting": 1000.0,
+        "held": 156.1,
+        "resting": 843.9,
         "target": null,
-        "status": "even",
+        "status": "heavy",
         "price": 0.03
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-12T16:48:41Z"
+    "ts": "2026-12-12T16:50:41Z"
   },
   "posts": [
     {
@@ -1221,6 +1222,24 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (W15-PITJAC): 2 order(s) with an unsafe price. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1797094180239-f8bc60",
+      "ts": "2026-12-12T16:49:40Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: RISK-BREACH (repairs blocked) - repair ledger spent 2.24 over banked margin 0.00",
+      "severity": "warn"
+    },
+    {
+      "id": "1797094242712-f01a2b",
+      "ts": "2026-12-12T16:50:42Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+156 on PIT 15+ @ 0.03 (maker)\nworst outcome now -201\nheld 0/0/0/0/0/156\nIf the game ends... you make\nJAC 1-6: +5 (+0.0% of bankroll)\nJAC 7-14: +5 (+0.0% of bankroll)\nJAC 15+: +5 (+0.0% of bankroll)\nPIT 1-6: +5 (+0.0% of bankroll)\nPIT 7-14: +5 (+0.0% of bankroll)\nPIT 15+: -151 (-0.7% of bankroll)",
+      "severity": "warn"
     }
   ]
 }
