@@ -1,13 +1,13 @@
 {
   "key": "W15-BUFGB",
-  "generated_at": "2026-12-13T22:19:39.455351Z",
+  "generated_at": "2026-12-13T22:20:50.721163Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
     "headline": "Building toward kickoff 7:20pm CT. Worst line -$55, goal -$150.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
-    "checks_every_s": 60,
+    "confidence": "medium",
+    "confidence_note": "The bot is up, but something needs a look.",
+    "checks_every_s": 63,
     "moves": [
       {
         "side": "GB by 7-14",
@@ -33,7 +33,7 @@
       },
       {
         "side": "BUF by 1-6",
-        "resting": "19 @ 25-26c",
+        "resting": "351 @ 23-26c",
         "exposure": -18.89,
         "exposure_text": "-$19",
         "move": "Paid balancing (trickle)",
@@ -66,27 +66,31 @@
       },
       {
         "side": "GB by 15+",
-        "resting": "237 @ 9-12c",
+        "resting": "261 @ 8-12c",
         "exposure": 198.33,
         "exposure_text": "+$198",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-14T01:00:00Z",
+        "move": "Hold price at 8c",
+        "when": "crowd pays 8c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-13T21:31:14Z"
+        "also": "Also: paid balancing starts 7:00pm CT",
+        "last_fill": "2026-12-13T21:31:14Z",
+        "lag_note": "Price 8c matches the crowd."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,277, 905 resting. Worst line -$55 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 1,277, 929 resting. Worst line -$55 (goal -$150). Bot is slow (checks every 1m, set for 20s)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): GB by 15+.",
+          "GB by 15+: 254 behind. Price 8c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -94,7 +98,7 @@
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
           "Gate open: worst line -$55 is better than -$200.",
-          "Batches used: 21 (max 3 per side)."
+          "Batches used: 22 (max 3 per side)."
         ]
       },
       {
@@ -174,46 +178,16 @@
       {
         "label": "GB by 15+",
         "held": 41.8,
-        "resting": 237.2,
+        "resting": 261.2,
         "target": null,
-        "status": "even",
-        "price": 0.09
+        "status": "lagging",
+        "price": 0.08
       }
     ],
     "book": "W15-BUFGB",
-    "ts": "2026-12-13T22:19:32Z"
+    "ts": "2026-12-13T22:20:32Z"
   },
   "posts": [
-    {
-      "id": "1797017188233-49954e",
-      "ts": "2026-12-11T19:26:28Z",
-      "book": "W15-BUFGB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,508 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797018101647-bde375",
-      "ts": "2026-12-11T19:41:41Z",
-      "book": "W15-BUFGB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,508 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797019004749-44090d",
-      "ts": "2026-12-11T19:56:44Z",
-      "book": "W15-BUFGB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,508 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797019338982-b7f7b0",
       "ts": "2026-12-11T20:02:18Z",
@@ -3419,6 +3393,35 @@
       "text": "Quiet for 15 min. 455 resting. Next: Even-done check, 6:50pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1797200403292-d72ea2",
+      "ts": "2026-12-13T22:20:03Z",
+      "book": "W15-BUFGB",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nGB 1-6: -55 (-0.3% of bankroll)\nGB 7-14: -55 (-0.3% of bankroll)\nGB 15+: +198 (+0.9% of bankroll)\nBUF 1-6: -19 (-0.1% of bankroll)\nBUF 7-14: +27 (+0.1% of bankroll)\nBUF 15+: +67 (+0.3% of bankroll)\nCollected $240 premium ($0 fees) | Paper margin over fair $12 (not realized until settlement)\nEvent: GB 7-14: GB 0-0, Q0 0:00; BUF 7-14: BUF 0-0, Q0 0:00\nheld / resting\nGB 1-6: 295 / 16\nGB 7-14: 295 / 14\nGB 15+: 42 / 237\nBUF 1-6: 259 / 19\nBUF 7-14: 213 / 64\nBUF 15+: 173 / 555\nPosted book 1.09 | Sold avg 1.040 | Worst now -351 | Cash free $2500\nAnchor age 0s | Last fill 1498s ago",
+      "severity": "info"
+    },
+    {
+      "id": "1797200412780-f3123d",
+      "ts": "2026-12-13T22:20:04Z",
+      "book": "W15-BUFGB",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Checkpoint: worst line -$55. Lagging: GB by 15+.",
+      "severity": "info",
+      "title": "Checkpoint"
+    },
+    {
+      "id": "1797200432851-0bf265",
+      "ts": "2026-12-13T22:20:32Z",
+      "book": "W15-BUFGB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$55, goal -$150. Next: Even-done check, 6:50pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
