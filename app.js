@@ -561,6 +561,39 @@ function updateHeaderTimestamps() {
   badge.hidden = !computeStale();
 }
 
+/* "Last 2 weeks" tile (Blake 2026-12-13): everything that SETTLED in the
+   last 14 days, house books plus Clinch, from the same two sources as
+   "Profit since 9/15" (results.json rows and feed.clinch_summary.settled).
+   A rolling window, recomputed on every redraw. Sits beside the Clinch
+   tile (styles.css gives it order 1 so it always comes last). */
+var LAST2W_MS = 14 * 24 * 60 * 60 * 1000;
+
+function last2wTile() {
+  var cutoff = Date.now() - LAST2W_MS;
+  var inWindow = function (ts) {
+    var ms = ts ? new Date(ts).getTime() : NaN;
+    return !isNaN(ms) && ms >= cutoff;
+  };
+  var house = 0;
+  (state.results || []).forEach(function (r) {
+    if (r && typeof r.realized_pnl === "number" && inWindow(r.settled_time)) house += r.realized_pnl;
+  });
+  var cs = state.feed && state.feed.clinch_summary;
+  var haveClinch = !!(cs && Array.isArray(cs.settled));
+  var clinch = 0;
+  if (haveClinch) {
+    cs.settled.forEach(function (c) {
+      if (c && typeof c.profit === "number" && inWindow(c.settled_time)) clinch += c.profit;
+    });
+  }
+  house = round2(house);
+  clinch = round2(clinch);
+  var t = tile("Last 2 weeks", moneySpan(round2(house + clinch)), haveClinch ? "House books " + fmtMoney(house) + ", Clinch " + fmtMoney(clinch) : "");
+  t.classList.add("tile-last2w");
+  t.title = "Everything that settled in the last 14 days: the house books plus the Clinch module's wins and losses after fees.";
+  return t;
+}
+
 function renderHomeTiles() {
   var f = state.feed;
   var tiles = document.getElementById("stat-tiles");
@@ -605,6 +638,7 @@ function renderHomeTiles() {
     sub = "Market-implied " + fmtMoney(implied) + (hasTrend ? " (15m " + fmtMoney(trend) + ")" : "") + " across " + books.length + " book" + (books.length === 1 ? "" : "s");
   }
   tiles.appendChild(tile("Open books right now", rangeNode, sub));
+  tiles.appendChild(last2wTile());
 
   var allocNote = document.getElementById("allocation-note");
   if (allocNote) {

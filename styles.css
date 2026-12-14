@@ -2703,10 +2703,15 @@ body.on-clinch .fills-toggle { display: none; }
 /* home tile */
 .cl-home-tile { display: block; text-decoration: none; color: inherit; }
 .cl-home-tile:hover, .cl-home-tile:focus-visible { border-color: var(--accent); outline: none; }
-.stat-tiles.has-clinch .cl-home-tile { grid-column: 1 / -1; }
+/* Blake 2026-12-13: the Clinch tile is the same size as the other tiles (it used to span the whole row on a phone) and the
+   "Last 2 weeks" tile sits beside it. order 1 keeps Last 2 weeks last, after the Clinch tile clinch.js appends. */
+.tile-last2w { order: 1; }
 @media (min-width: 640px) {
-  .stat-tiles.has-clinch { grid-template-columns: repeat(5, 1fr); }
-  .stat-tiles.has-clinch .cl-home-tile { grid-column: auto; }
+  .stat-tiles { grid-template-columns: repeat(5, 1fr); }
+  .stat-tiles.has-clinch { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 1000px) {
+  .stat-tiles.has-clinch { grid-template-columns: repeat(6, 1fr); }
 }
 
 /* day tabs */
