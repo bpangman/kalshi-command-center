@@ -1,6 +1,6 @@
 {
   "key": "W15-BUFGB",
-  "generated_at": "2026-12-14T00:23:10.665840Z",
+  "generated_at": "2026-12-14T00:24:22.443917Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -11,7 +11,7 @@
     "moves": [
       {
         "side": "BUF by 1-6",
-        "resting": "163 @ 23-26c",
+        "resting": "221 @ 23-26c",
         "exposure": -108.98,
         "exposure_text": "-$109",
         "move": "Holding",
@@ -73,20 +73,24 @@
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-14T01:00:00Z",
         "stuck": false,
-        "last_fill": "2026-12-14T00:01:25Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-14T00:01:25Z",
+        "lag_note": "Price 9c matches the crowd."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,874, 1,666 resting. Worst line -$109 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 1,874, 1,724 resting. Worst line -$109 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): GB by 15+.",
+          "GB by 15+: 245 behind. Price 9c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -94,7 +98,7 @@
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
           "Gate open: worst line -$109 is better than -$200.",
-          "Batches used: 27 (max 3 per side)."
+          "Batches used: 28 (max 3 per side)."
         ]
       },
       {
@@ -134,10 +138,10 @@
       {
         "label": "BUF by 1-6",
         "held": 447.0,
-        "resting": 163.0,
+        "resting": 221.0,
         "target": null,
         "status": "even",
-        "price": 0.24
+        "price": 0.23
       },
       {
         "label": "BUF by 7-14",
@@ -176,24 +180,14 @@
         "held": 202.0,
         "resting": 448.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.09
       }
     ],
     "book": "W15-BUFGB",
-    "ts": "2026-12-14T00:22:59Z"
+    "ts": "2026-12-14T00:23:59Z"
   },
   "posts": [
-    {
-      "id": "1797042456289-d7b93f",
-      "ts": "2026-12-12T02:27:36Z",
-      "book": "W15-BUFGB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,461 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797043360631-cb97ed",
       "ts": "2026-12-12T02:42:40Z",
@@ -3503,6 +3497,16 @@
       "text": "Building toward kickoff 7:20pm CT. Worst line -$109, goal -$150. Next: Even-done check, 6:50pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1797207839525-9398e0",
+      "ts": "2026-12-14T00:23:59Z",
+      "book": "W15-BUFGB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$109, goal -$150. Next: Even-done check, 6:50pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
@@ -3891,6 +3895,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "House v2 T-60 table\nIf the game ends... you make\nGB 1-6: +8 (+0.0% of bankroll)\nGB 7-14: +7 (+0.0% of bankroll)\nGB 15+: +101 (+0.5% of bankroll)\nBUF 1-6: -144 (-0.7% of bankroll)\nBUF 7-14: +63 (+0.3% of bankroll)\nBUF 15+: +130 (+0.6% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797207808613-c5d6bf",
+      "ts": "2026-12-14T00:23:28Z",
+      "book": "W15-BUFGB",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+221 on BUF 15+ @ 0.16 (maker)\nworst outcome now -90\nheld 295/295/202/447/240/394\nIf the game ends... you make\nGB 1-6: +43 (+0.2% of bankroll)\nGB 7-14: +43 (+0.2% of bankroll)\nGB 15+: +136 (+0.6% of bankroll)\nBUF 1-6: -109 (-0.5% of bankroll)\nBUF 7-14: +98 (+0.5% of bankroll)\nBUF 15+: -56 (-0.3% of bankroll)",
       "severity": "warn"
     }
   ]
