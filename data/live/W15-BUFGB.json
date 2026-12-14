@@ -1,10 +1,10 @@
 {
   "key": "W15-BUFGB",
-  "generated_at": "2026-12-14T00:50:34.431901Z",
+  "generated_at": "2026-12-14T00:51:45.487141Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:20pm CT. Worst line -$189, goal -$150.",
+    "headline": "Building toward kickoff 7:20pm CT. Worst line -$158, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "BUF by 15+",
         "resting": "143 @ 18-21c",
-        "exposure": -188.54,
-        "exposure_text": "-$189",
+        "exposure": -158.14,
+        "exposure_text": "-$158",
         "move": "Holding",
         "when": "no move planned until paid balancing starts at 7:00pm CT",
         "at": null,
@@ -22,9 +22,9 @@
       },
       {
         "side": "BUF by 7-14",
-        "resting": "60 @ 21c",
-        "exposure": -105.54,
-        "exposure_text": "-$106",
+        "resting": "60 @ 20-21c",
+        "exposure": -75.14,
+        "exposure_text": "-$75",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-14T01:00:00Z",
@@ -34,8 +34,8 @@
       {
         "side": "BUF by 1-6",
         "resting": "124 @ 23-26c",
-        "exposure": -75.54,
-        "exposure_text": "-$76",
+        "exposure": -45.14,
+        "exposure_text": "-$45",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-14T01:00:00Z",
@@ -43,10 +43,23 @@
         "last_fill": "2026-12-14T00:38:09Z"
       },
       {
+        "side": "GB by 1-6",
+        "resting": "197 @ 21-23c",
+        "exposure": 51.86,
+        "exposure_text": "+$52",
+        "move": "Step price down 1c (21c to 20c)",
+        "when": "if no fill by 6:59pm CT (FILLFAIR: 10 min with no fill)",
+        "at": "2026-12-14T00:59:43Z",
+        "stuck": false,
+        "also": "Also: paid balancing starts 7:00pm CT",
+        "last_fill": "2026-12-14T00:49:43Z",
+        "lag_note": "Steps to 20c if no fill by 6:59pm CT."
+      },
+      {
         "side": "GB by 7-14",
         "resting": "311 @ 14-17c",
-        "exposure": 173.0,
-        "exposure_text": "+$173",
+        "exposure": 203.4,
+        "exposure_text": "+$203",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-14T01:00:00Z",
@@ -56,23 +69,10 @@
         "lag_note": "Price 14c matches the crowd."
       },
       {
-        "side": "GB by 1-6",
-        "resting": "349 @ 20-23c",
-        "exposure": 173.46,
-        "exposure_text": "+$173",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-14T01:00:00Z",
-        "stuck": false,
-        "also": "Also: price step",
-        "last_fill": "2026-12-13T21:55:02Z",
-        "lag_note": "Price 20c matches the crowd."
-      },
-      {
         "side": "GB by 15+",
         "resting": "448 @ 9-12c",
-        "exposure": 266.46,
-        "exposure_text": "+$266",
+        "exposure": 296.86,
+        "exposure_text": "+$297",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-14T01:00:00Z",
@@ -86,7 +86,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 2,567, 1,435 resting. Worst line -$189 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 2,719, 1,283 resting. Worst line -$158 (goal -$150)."
         ]
       },
       {
@@ -94,7 +94,7 @@
         "lines": [
           "Lagging (150+ behind the leader): GB by 1-6, GB by 7-14, GB by 15+.",
           "GB by 15+: 455 behind. Price 9c matches the crowd.",
-          "GB by 1-6: 362 behind. Price 20c matches the crowd.",
+          "GB by 7-14: 362 behind. Price 14c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -102,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$189 is better than -$200.",
+          "Gate open: worst line -$158 is better than -$200.",
           "Batches used: 30 (max 3 per side)."
         ]
       },
@@ -122,11 +122,6 @@
       }
     ],
     "next_steps": [
-      {
-        "at": "2026-12-14T00:50:00Z",
-        "label": "Even-done check",
-        "detail": "Paid balancing stops if worst line is -$150 or better."
-      },
       {
         "at": "2026-12-14T01:00:00Z",
         "label": "Paid balancing starts",
@@ -153,7 +148,7 @@
         "resting": 60.0,
         "target": null,
         "status": "even",
-        "price": 0.21
+        "price": 0.2
       },
       {
         "label": "BUF by 15+",
@@ -165,11 +160,11 @@
       },
       {
         "label": "GB by 1-6",
-        "held": 295.0,
-        "resting": 349.0,
+        "held": 447.0,
+        "resting": 197.0,
         "target": null,
         "status": "lagging",
-        "price": 0.2
+        "price": 0.21
       },
       {
         "label": "GB by 7-14",
@@ -189,29 +184,9 @@
       }
     ],
     "book": "W15-BUFGB",
-    "ts": "2026-12-14T00:50:05Z"
+    "ts": "2026-12-14T00:51:05Z"
   },
   "posts": [
-    {
-      "id": "1797063657825-de34f8",
-      "ts": "2026-12-12T08:20:57Z",
-      "book": "W15-BUFGB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,449 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797064566197-8bc296",
-      "ts": "2026-12-12T08:36:06Z",
-      "book": "W15-BUFGB",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,449 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797065474380-e8d28b",
       "ts": "2026-12-12T08:51:14Z",
@@ -3604,6 +3579,25 @@
       "text": "Row sold out: GB by 1-6 at 20c (152 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1797209453132-32a219",
+      "ts": "2026-12-14T00:50:53Z",
+      "book": "W15-BUFGB",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nGB 1-6: +52 (+0.2% of bankroll)\nGB 7-14: +203 (+1.0% of bankroll)\nGB 15+: +297 (+1.4% of bankroll)\nBUF 1-6: -45 (-0.2% of bankroll)\nBUF 7-14: -75 (-0.4% of bankroll)\nBUF 15+: -158 (-0.7% of bankroll)\nCollected $499 premium ($0 fees) | Paper margin over fair $19 (not realized until settlement)\nEvent: GB 7-14: GB 0-0, Q0 0:00; BUF 7-14: BUF 0-0, Q0 0:00\nheld / resting\nGB 1-6: 447 / 197\nGB 7-14: 295 / 311\nGB 15+: 202 / 448\nBUF 1-6: 544 / 124\nBUF 7-14: 574 / 60\nBUF 15+: 657 / 143\nPosted book 1.09 | Sold avg 1.033 | Worst now -102 | Cash free $2500\nAnchor age 0s | Last fill 69s ago",
+      "severity": "info"
+    },
+    {
+      "id": "1797209465414-5b5192",
+      "ts": "2026-12-14T00:51:05Z",
+      "book": "W15-BUFGB",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$158, goal -$150. Next: Paid balancing starts, 7:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
@@ -4010,6 +4004,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+194 on BUF 7-14 @ 0.19 (maker)\n+14 on BUF 7-14 @ 0.20 (maker)\n+8 on BUF 1-6 @ 0.23 (maker)\nworst outcome now -161\nheld 295/295/202/488/487/657\nIf the game ends... you make\nGB 1-6: +143 (+0.7% of bankroll)\nGB 7-14: +142 (+0.7% of bankroll)\nGB 15+: +236 (+1.1% of bankroll)\nBUF 1-6: -50 (-0.2% of bankroll)\nBUF 7-14: -49 (-0.2% of bankroll)\nBUF 15+: -219 (-1.0% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797209453130-63b900",
+      "ts": "2026-12-14T00:50:53Z",
+      "book": "W15-BUFGB",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+152 on GB 1-6 @ 0.20 (maker)\nworst outcome now -102\nheld 447/295/202/544/574/657\nIf the game ends... you make\nGB 1-6: +52 (+0.2% of bankroll)\nGB 7-14: +203 (+1.0% of bankroll)\nGB 15+: +297 (+1.4% of bankroll)\nBUF 1-6: -45 (-0.2% of bankroll)\nBUF 7-14: -75 (-0.4% of bankroll)\nBUF 15+: -158 (-0.7% of bankroll)",
       "severity": "warn"
     }
   ]
