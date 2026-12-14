@@ -1,6 +1,6 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-14T06:58:06.776193Z",
+  "generated_at": "2026-12-14T06:59:14.511208Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -180,7 +180,7 @@
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-14T06:57:36Z"
+    "ts": "2026-12-14T06:58:36Z"
   },
   "posts": [
     {
@@ -3283,18 +3283,34 @@
       "text": "Row sold out: PIT by 1-6 at 16c (166 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1797231536908-251a15",
+      "ts": "2026-12-14T06:56:55Z",
+      "book": "W15-PITJAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 192: PIT by 7-14 x144 at 9c, PIT by 1-6 x48 at 16c. Worst line -$558.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 192.0,
+        "fills": [
+          {
+            "side": "PIT by 7-14",
+            "price": 0.09,
+            "qty": 144.0
+          },
+          {
+            "side": "PIT by 1-6",
+            "price": 0.16,
+            "qty": 48.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797106523989-30c843",
-      "ts": "2026-12-12T20:15:23Z",
-      "book": "W15-PITJAC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-PITJAC): 2 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1797108347178-c88fcc",
       "ts": "2026-12-12T20:45:47Z",
@@ -4184,6 +4200,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+4 on JAC 1-6 @ 0.23 (maker)\nworst outcome now -23\nheld 230/24/0/118/153/709\nIf the game ends... you make\nJAC 1-6: -117 (-0.5% of bankroll)\nJAC 7-14: +89 (+0.4% of bankroll)\nJAC 15+: +113 (+0.5% of bankroll)\nPIT 1-6: -5 (-0.0% of bankroll)\nPIT 7-14: -41 (-0.2% of bankroll)\nPIT 15+: -596 (-2.8% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797231549570-c72a36",
+      "ts": "2026-12-14T06:59:09Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W15-PITJAC): held worst -558.43 (backstop -300) or lagging gap 709 (batch-ahead cap None) for 60+ min. Check the command center.",
       "severity": "warn"
     }
   ]
