@@ -1,6 +1,6 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-14T19:13:29.922744Z",
+  "generated_at": "2026-12-14T19:14:37.283195Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -180,19 +180,9 @@
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-14T19:13:05Z"
+    "ts": "2026-12-14T19:14:05Z"
   },
   "posts": [
-    {
-      "id": "1797096902801-dccbe7",
-      "ts": "2026-12-12T17:35:02Z",
-      "book": "W15-PITJAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,500 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797097810514-b9eba6",
       "ts": "2026-12-12T17:50:10Z",
@@ -3596,18 +3586,29 @@
       "text": "Quiet for 15 min. 2,152 resting. Next: Even-done check, 6:45pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1797275645944-6e62ce",
+      "ts": "2026-12-14T19:12:05Z",
+      "book": "W15-PITJAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 28: PIT by 1-6 x28 at 16c. Worst line -$534.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 28.0,
+        "fills": [
+          {
+            "side": "PIT by 1-6",
+            "price": 0.16,
+            "qty": 28.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797202980472-dbfb1d",
-      "ts": "2026-12-13T23:03:00Z",
-      "book": "W15-PITJAC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-PITJAC): worst -674.36 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1797204808253-1bf8e8",
       "ts": "2026-12-13T23:33:28Z",
@@ -4497,6 +4498,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+28 on PIT 1-6 @ 0.16 (maker)\nworst outcome now -61\nheld 454/24/0/705/859/709\nIf the game ends... you make\nJAC 1-6: -129 (-0.6% of bankroll)\nJAC 7-14: +301 (+1.4% of bankroll)\nJAC 15+: +325 (+1.5% of bankroll)\nPIT 1-6: -380 (-1.8% of bankroll)\nPIT 7-14: -534 (-2.5% of bankroll)\nPIT 15+: -384 (-1.8% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797275610938-e43a21",
+      "ts": "2026-12-14T19:13:30Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W15-PITJAC): held worst -534.22 (backstop -300) or lagging gap 859 (batch-ahead cap None) for 60+ min. Check the command center.",
       "severity": "warn"
     }
   ]
