@@ -1,10 +1,10 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-15T01:22:03.559820Z",
+  "generated_at": "2026-12-15T01:23:11.697546Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$58.",
+    "headline": "In game (Ingame). Worst line -$54.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,291, 505 resting. Worst line -$58. Game 3% done."
+          "In game (Ingame). Sold 5,311, 447 resting. Worst line -$54. Game 5% done."
         ]
       },
       {
@@ -45,8 +45,8 @@
     "sides": [
       {
         "label": "JAC by 1-6",
-        "held": 929.0,
-        "resting": 57.0,
+        "held": 937.0,
+        "resting": 72.0,
         "target": null,
         "status": "even",
         "price": null
@@ -61,8 +61,8 @@
       },
       {
         "label": "JAC by 15+",
-        "held": 884.0,
-        "resting": 124.0,
+        "held": 896.0,
+        "resting": 112.0,
         "target": null,
         "status": "even",
         "price": null
@@ -70,7 +70,7 @@
       {
         "label": "PIT by 1-6",
         "held": 940.0,
-        "resting": 61.0,
+        "resting": 39.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "PIT by 15+",
         "held": 787.0,
-        "resting": 142.0,
+        "resting": 103.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-15T01:21:56Z"
+    "ts": "2026-12-15T01:22:56Z"
   },
   "posts": [
-    {
-      "id": "1797173327263-1f96a4",
-      "ts": "2026-12-13T14:48:47Z",
-      "book": "W15-PITJAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,178 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797174232230-19c360",
       "ts": "2026-12-13T15:03:52Z",
@@ -3870,18 +3860,44 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797297756292-524839",
+      "ts": "2026-12-15T01:22:11Z",
+      "book": "W15-PITJAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 90: JAC by 15+ x30 at 22c, PIT by 1-6 x29 at 18c, JAC by 7-14 x23 at 26c, +1 more. Worst line -$57.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 90.0,
+        "fills": [
+          {
+            "side": "JAC by 15+",
+            "price": 0.22,
+            "qty": 30.0
+          },
+          {
+            "side": "PIT by 1-6",
+            "price": 0.18,
+            "qty": 29.0
+          },
+          {
+            "side": "JAC by 7-14",
+            "price": 0.26,
+            "qty": 23.0
+          },
+          {
+            "side": "JAC by 1-6",
+            "price": 0.24,
+            "qty": 8.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797239644133-d368a4",
-      "ts": "2026-12-14T09:14:04Z",
-      "book": "W15-PITJAC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-PITJAC): worst -558.43 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1797240744356-60befe",
       "ts": "2026-12-14T09:32:24Z",
@@ -4771,6 +4787,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+93 on JAC 7-14 @ 0.23 (maker)\n+71 on JAC 1-6 @ 0.23 (maker)\n+1 on JAC 15+ @ 0.25 (maker)\n+37 on JAC 7-14 @ 0.25 (maker)\n+53 on PIT 1-6 @ 0.18 (maker)\n+18 on JAC 1-6 @ 0.25 (maker)\nworst outcome now -9\nheld 929/869/854/911/859/787\nIf the game ends... you make\nJAC 1-6: -65 (-0.3% of bankroll)\nJAC 7-14: -5 (-0.0% of bankroll)\nJAC 15+: +10 (+0.0% of bankroll)\nPIT 1-6: -47 (-0.2% of bankroll)\nPIT 7-14: +5 (+0.0% of bankroll)\nPIT 15+: +77 (+0.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797297753433-96ba33",
+      "ts": "2026-12-15T01:22:33Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: RISK-BREACH (repairs blocked) - repair ledger spent 26.27 over banked margin 26.21",
       "severity": "warn"
     }
   ]
