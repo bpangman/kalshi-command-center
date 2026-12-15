@@ -1,10 +1,10 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-15T01:18:41.338535Z",
+  "generated_at": "2026-12-15T01:19:48.934319Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$58.",
+    "headline": "In game (Ingame). Worst line -$67.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,153, 564 resting. Worst line -$58. Game 0% done."
+          "In game (Ingame). Sold 5,198, 509 resting. Worst line -$67. Game 1% done."
         ]
       },
       {
@@ -45,8 +45,8 @@
     "sides": [
       {
         "label": "JAC by 1-6",
-        "held": 911.0,
-        "resting": 67.0,
+        "held": 929.0,
+        "resting": 49.0,
         "target": null,
         "status": "even",
         "price": null
@@ -54,7 +54,7 @@
       {
         "label": "JAC by 7-14",
         "held": 868.6,
-        "resting": 77.0,
+        "resting": 66.0,
         "target": null,
         "status": "even",
         "price": null
@@ -69,8 +69,8 @@
       },
       {
         "label": "PIT by 1-6",
-        "held": 873.8,
-        "resting": 95.2,
+        "held": 900.0,
+        "resting": 69.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-15T01:17:55Z"
+    "ts": "2026-12-15T01:18:55Z"
   },
   "posts": [
-    {
-      "id": "1797172422188-dd9a3a",
-      "ts": "2026-12-13T14:33:42Z",
-      "book": "W15-PITJAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,178 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797173327263-1f96a4",
       "ts": "2026-12-13T14:48:47Z",
@@ -3850,18 +3840,39 @@
       "source": "bot",
       "text": "If the game ends... you make\nJAC 1-6: -71 (-0.3% of bankroll)\nJAC 7-14: +9 (+0.0% of bankroll)\nJAC 15+: -14 (-0.1% of bankroll)\nPIT 1-6: -18 (-0.1% of bankroll)\nPIT 7-14: -19 (-0.1% of bankroll)\nPIT 15+: +53 (+0.2% of bankroll)\nCollected $850 premium ($9 fees) | Paper margin over fair $18 (not realized until settlement)\nEvent: JAC 7-14: JAC 0-0, Q1 15:00; PIT 7-14: PIT 0-0, Q1 15:00\nheld / resting\nJAC 1-6: 911 / 49\nJAC 7-14: 832 / 117\nJAC 15+: 854 / 124\nPIT 1-6: 858 / 111\nPIT 7-14: 859 / 59\nPIT 15+: 787 / 142\nPosted book 1.27 | Sold avg 0.987 | Worst now -13 | Cash free $2500\nAnchor age 0s | Last fill 112s ago",
       "severity": "info"
+    },
+    {
+      "id": "1797297575658-e49c8f",
+      "ts": "2026-12-15T01:19:05Z",
+      "book": "W15-PITJAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 107: PIT by 1-6 x52 at 18c, JAC by 7-14 x37 at 25c, JAC by 1-6 x18 at 25c. Worst line -$65.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 107.0,
+        "fills": [
+          {
+            "side": "PIT by 1-6",
+            "price": 0.18,
+            "qty": 52.0
+          },
+          {
+            "side": "JAC by 7-14",
+            "price": 0.25,
+            "qty": 37.0
+          },
+          {
+            "side": "JAC by 1-6",
+            "price": 0.25,
+            "qty": 18.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797238891230-3858fb",
-      "ts": "2026-12-14T09:01:31Z",
-      "book": "W15-PITJAC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-PITJAC): held worst -558.43 (backstop -300) or lagging gap 709 (batch-ahead cap None) for 60+ min. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1797239644133-d368a4",
       "ts": "2026-12-14T09:14:04Z",
@@ -4751,6 +4762,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Back: W15-PITJAC - Pittsburgh by 1 to 6 is posting again.",
+      "severity": "warn"
+    },
+    {
+      "id": "1797297566237-9a40c8",
+      "ts": "2026-12-15T01:19:26Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+93 on JAC 7-14 @ 0.23 (maker)\n+71 on JAC 1-6 @ 0.23 (maker)\n+1 on JAC 15+ @ 0.25 (maker)\n+37 on JAC 7-14 @ 0.25 (maker)\n+53 on PIT 1-6 @ 0.18 (maker)\n+18 on JAC 1-6 @ 0.25 (maker)\nworst outcome now -9\nheld 929/869/854/911/859/787\nIf the game ends... you make\nJAC 1-6: -65 (-0.3% of bankroll)\nJAC 7-14: -5 (-0.0% of bankroll)\nJAC 15+: +10 (+0.0% of bankroll)\nPIT 1-6: -47 (-0.2% of bankroll)\nPIT 7-14: +5 (+0.0% of bankroll)\nPIT 15+: +77 (+0.4% of bankroll)",
       "severity": "warn"
     }
   ]
