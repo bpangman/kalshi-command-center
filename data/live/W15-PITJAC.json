@@ -1,157 +1,76 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-15T01:11:54.193255Z",
+  "generated_at": "2026-12-15T01:13:01.670089Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$57.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$57.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "PIT by 7-14",
-        "resting": "1 @ 12c",
-        "exposure": -56.56,
-        "exposure_text": "-$57",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-14T18:40:12Z"
-      },
-      {
-        "side": "PIT by 1-6",
-        "resting": "none",
-        "exposure": -55.56,
-        "exposure_text": "-$56",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-14T21:56:27Z"
-      },
-      {
-        "side": "JAC by 15+",
-        "resting": "6 @ 25-28c",
-        "exposure": -50.56,
-        "exposure_text": "-$51",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-15T01:06:23Z"
-      },
-      {
-        "side": "JAC by 1-6",
-        "resting": "19 @ 25-26c",
-        "exposure": -37.56,
-        "exposure_text": "-$38",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-14T21:44:32Z"
-      },
-      {
-        "side": "PIT by 15+",
-        "resting": "72 @ 6-7c",
-        "exposure": 15.44,
-        "exposure_text": "+$15",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-15T01:02:34Z"
-      },
-      {
-        "side": "JAC by 7-14",
-        "resting": "119 @ 25-29c",
-        "exposure": 63.8,
-        "exposure_text": "+$64",
-        "move": "Step price down 1c (25c to 24c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-15T01:11:53Z",
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-15T00:55:09Z",
-        "lag_note": "Steps to 24c at the next check."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,936, 217 resting. Worst line -$57 (goal -$150)."
+          "In game (Ingame). Sold 4,936, 479 resting. Worst line -$57. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): JAC by 7-14.",
-          "JAC by 7-14: 120 behind. Steps to 24c at the next check.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$57 is better than -$150.",
-          "Batches used: 9 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$57; spent $20 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-15T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "JAC by 1-6",
         "held": 840.0,
-        "resting": 19.0,
+        "resting": 90.0,
         "target": null,
         "status": "even",
-        "price": 0.25
+        "price": null
       },
       {
         "label": "JAC by 7-14",
         "held": 738.6,
         "resting": 119.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.25
+        "status": "even",
+        "price": null
       },
       {
         "label": "JAC by 15+",
         "held": 853.0,
-        "resting": 6.0,
+        "resting": 32.0,
         "target": null,
         "status": "even",
-        "price": 0.25
+        "price": null
       },
       {
         "label": "PIT by 1-6",
         "held": 858.0,
-        "resting": 0.0,
+        "resting": 62.0,
         "target": null,
         "status": "even",
         "price": null
@@ -159,54 +78,32 @@
       {
         "label": "PIT by 7-14",
         "held": 859.0,
-        "resting": 1.0,
+        "resting": 43.0,
         "target": null,
         "status": "even",
-        "price": 0.12
+        "price": null
       },
       {
         "label": "PIT by 15+",
         "held": 787.0,
-        "resting": 72.0,
+        "resting": 133.0,
         "target": null,
         "status": "even",
-        "price": 0.06
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-15T01:11:53Z"
+    "ts": "2026-12-15T01:12:53Z"
   },
   "posts": [
-    {
-      "id": "1797168802885-7d9ffd",
-      "ts": "2026-12-13T13:33:22Z",
-      "book": "W15-PITJAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,178 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797169707404-d041ef",
-      "ts": "2026-12-13T13:48:27Z",
-      "book": "W15-PITJAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,178 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797170612161-d5751e",
-      "ts": "2026-12-13T14:03:32Z",
-      "book": "W15-PITJAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,178 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797171110928-323839",
       "ts": "2026-12-13T14:11:50Z",
@@ -3903,27 +3800,39 @@
       "text": "Bot note: COVERAGE-CAP blocked PIT1TO6 42@0.17 (REPLENISH batch #3): held 858 is at the cap 857 (premium 802) [tighten 1",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1797297133631-8b5939",
+      "ts": "2026-12-15T01:12:01Z",
+      "book": "W15-PITJAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -56.56, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1797297173948-a51f09",
+      "ts": "2026-12-15T01:12:53Z",
+      "book": "W15-PITJAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1797297173949-5fa8a1",
+      "ts": "2026-12-15T01:12:53Z",
+      "book": "W15-PITJAC",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$57.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1797237058135-2b05a4",
-      "ts": "2026-12-14T08:30:58Z",
-      "book": "W15-PITJAC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-PITJAC): held worst -558.43 (backstop -300) or lagging gap 709 (batch-ahead cap None) for 60+ min. Check the command center.",
-      "severity": "warn"
-    },
-    {
-      "id": "1797237791697-8a78fa",
-      "ts": "2026-12-14T08:43:11Z",
-      "book": "W15-PITJAC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-PITJAC): worst -558.43 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1797238891230-3858fb",
       "ts": "2026-12-14T09:01:31Z",
@@ -4804,6 +4713,24 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W15-PITJAC - Pittsburgh by 1 to 6 has had no resting orders for at least 191 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1797297121373-cf9e9c",
+      "ts": "2026-12-15T01:12:01Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nJAC 1-6: -38 (-0.2% of bankroll)\nJAC 7-14: +64 (+0.3% of bankroll)\nJAC 15+: -51 (-0.2% of bankroll)\nPIT 1-6: -56 (-0.3% of bankroll)\nPIT 7-14: -57 (-0.3% of bankroll)\nPIT 15+: +15 (+0.1% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797297143411-4bed6f",
+      "ts": "2026-12-15T01:12:23Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Back: W15-PITJAC - Pittsburgh by 1 to 6 is posting again.",
       "severity": "warn"
     }
   ]
