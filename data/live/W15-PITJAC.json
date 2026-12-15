@@ -1,6 +1,6 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-15T04:00:40.005944Z",
+  "generated_at": "2026-12-15T04:01:50.373086Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 6,611, 0 resting. Worst line -$30. Game 93% done. Floor mode ON: only raising the worst line."
+          "In game (Ingame). Sold 6,611, 131 resting. Worst line -$30. Game 95% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -78,7 +78,7 @@
       {
         "label": "PIT by 7-14",
         "held": 1060.0,
-        "resting": 0.0,
+        "resting": 131.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,7 +101,7 @@
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-15T04:00:35Z"
+    "ts": "2026-12-15T04:01:35Z"
   },
   "posts": [
     {
@@ -4328,15 +4328,6 @@
   ],
   "audits": [
     {
-      "id": "1797259823964-fc34a2",
-      "ts": "2026-12-14T14:50:23Z",
-      "book": "W15-PITJAC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W15-PITJAC): worst -506.43 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
-    {
       "id": "1797260923641-e3a859",
       "ts": "2026-12-14T15:08:43Z",
       "book": "W15-PITJAC",
@@ -5225,6 +5216,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W15-PITJAC has no resting orders on any side for at least 10 min while it should be posting.",
+      "severity": "warn"
+    },
+    {
+      "id": "1797307285090-23a963",
+      "ts": "2026-12-15T04:01:25Z",
+      "book": "W15-PITJAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: anchor stale > 30 min",
       "severity": "warn"
     }
   ]
