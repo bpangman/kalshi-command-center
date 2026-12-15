@@ -1,6 +1,6 @@
 {
   "key": "W15-PITJAC",
-  "generated_at": "2026-12-15T01:07:21.746755Z",
+  "generated_at": "2026-12-15T01:08:29.258283Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -26,7 +26,7 @@
         "exposure": -55.56,
         "exposure_text": "-$56",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$173); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$166); up to $100 in all",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-14T21:56:27Z"
@@ -37,7 +37,7 @@
         "exposure": -50.56,
         "exposure_text": "-$51",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$173); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$166); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-15T01:06:23Z"
@@ -48,7 +48,7 @@
         "exposure": -37.56,
         "exposure_text": "-$38",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$173); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$166); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-14T21:44:32Z"
@@ -59,7 +59,7 @@
         "exposure": 15.44,
         "exposure_text": "+$15",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$173); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$166); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-15T01:02:34Z"
@@ -71,7 +71,7 @@
         "exposure_text": "+$64",
         "move": "Step price down 1c (25c to 24c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-15T01:06:52Z",
+        "at": "2026-12-15T01:07:52Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-15T00:55:09Z",
@@ -97,7 +97,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$57 is better than -$173.",
+          "Gate open: worst line -$57 is better than -$166.",
           "Batches used: 9 (max 3 per side)."
         ]
       },
@@ -105,7 +105,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$173, worst line -$57; spent $20 of $100.",
+          "Paid balancing is running: plan -$166, worst line -$57; spent $20 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -174,19 +174,9 @@
       }
     ],
     "book": "W15-PITJAC",
-    "ts": "2026-12-15T01:06:52Z"
+    "ts": "2026-12-15T01:07:52Z"
   },
   "posts": [
-    {
-      "id": "1797166994278-09dad6",
-      "ts": "2026-12-13T13:03:14Z",
-      "book": "W15-PITJAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,178 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797167495522-7a21b7",
       "ts": "2026-12-13T13:11:35Z",
@@ -3887,6 +3877,31 @@
       "text": "Bot note: COVERAGE-CAP clipped JAC7TO14 165 -> 21@0.24 (REPLENISH batch #2): held 739, cap 879 [tighten 1.09x]",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1797296892747-de8c61",
+      "ts": "2026-12-15T01:06:25Z",
+      "book": "W15-PITJAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 96: JAC by 15+ x95 at 23c, JAC by 15+ x1 at 24c. Worst line -$57.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 96.0,
+        "fills": [
+          {
+            "side": "JAC by 15+",
+            "price": 0.23,
+            "qty": 95.0
+          },
+          {
+            "side": "JAC by 15+",
+            "price": 0.24,
+            "qty": 1.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
