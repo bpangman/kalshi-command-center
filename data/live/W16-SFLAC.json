@@ -1,12 +1,12 @@
 {
   "key": "W16-SFLAC",
-  "generated_at": "2026-12-16T09:00:15.921189Z",
+  "generated_at": "2026-12-16T09:01:31.815197Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
     "headline": "Building toward kickoff Thu 7:15pm CT. Worst line $0, goal -$150.",
-    "confidence": "low",
-    "confidence_note": "The bot looks unhealthy, so no step below is certain.",
+    "confidence": "high",
+    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
     "moves": [
       {
@@ -74,7 +74,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Thu 7:15pm CT. Sold 0, 0 resting. Worst line $0 (goal -$150). Bot heartbeat is 7m old: it may be down."
+          "Pregame build, kickoff Thu 7:15pm CT. Sold 0, 0 resting. Worst line $0 (goal -$150)."
         ]
       },
       {
@@ -175,7 +175,7 @@
       }
     ],
     "book": "W16-SFLAC",
-    "ts": "2026-12-16T08:59:34Z"
+    "ts": "2026-12-16T09:00:35Z"
   },
   "posts": [
     {
@@ -1745,18 +1745,29 @@
       "text": "Building toward kickoff Thu 7:15pm CT. Worst line $0, goal -$150. Next: Even-done check, Thu 6:45pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1797411635305-225302",
+      "ts": "2026-12-16T09:00:35Z",
+      "book": "W16-SFLAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot heartbeat is back to normal.",
+      "severity": "info",
+      "title": "Heartbeat back"
+    },
+    {
+      "id": "1797411635312-5000c1",
+      "ts": "2026-12-16T09:00:35Z",
+      "book": "W16-SFLAC",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff Thu 7:15pm CT. Worst line $0, goal -$150. Next: Even-done check, Thu 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
-    {
-      "id": "1797358779999-d08632",
-      "ts": "2026-12-15T18:19:39Z",
-      "book": "W16-SFLAC",
-      "kind": "audit",
-      "source": "bot",
-      "text": "Anomaly: anchor stale > 30 min",
-      "severity": "warn"
-    },
     {
       "id": "1797359400929-e87d22",
       "ts": "2026-12-15T18:30:00Z",
@@ -2646,6 +2657,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1797411678548-c34dfa",
+      "ts": "2026-12-16T09:01:18Z",
+      "book": "W16-SFLAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: anchor stale > 30 min",
       "severity": "warn"
     }
   ]
