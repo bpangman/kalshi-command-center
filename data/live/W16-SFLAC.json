@@ -1,6 +1,6 @@
 {
   "key": "W16-SFLAC",
-  "generated_at": "2026-12-18T01:56:32.042812Z",
+  "generated_at": "2026-12-18T01:57:50.160676Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 603, 558 resting. Worst line -$44. Game 25% done."
+          "In game (Ingame). Sold 603, 562 resting. Worst line -$44. Game 25% done."
         ]
       },
       {
@@ -78,7 +78,7 @@
       {
         "label": "SF by 7-14",
         "held": 210.0,
-        "resting": 20.0,
+        "resting": 22.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "SF by 15+",
         "held": 226.0,
-        "resting": 4.0,
+        "resting": 6.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W16-SFLAC",
-    "ts": "2026-12-18T01:56:07Z"
+    "ts": "2026-12-18T01:57:08Z"
   },
   "posts": [
-    {
-      "id": "1797368333720-194c75",
-      "ts": "2026-12-15T20:58:53Z",
-      "book": "W16-SFLAC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 0 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797368470959-f28f94",
       "ts": "2026-12-15T21:01:10Z",
@@ -3282,18 +3272,34 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797559068319-263617",
+      "ts": "2026-12-18T01:56:02Z",
+      "book": "W16-SFLAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 7: SF by 7-14 x4 at 27c, SF by 15+ x3 at 53c. Worst line -$44.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 7.0,
+        "fills": [
+          {
+            "side": "SF by 7-14",
+            "price": 0.27,
+            "qty": 4.0
+          },
+          {
+            "side": "SF by 15+",
+            "price": 0.53,
+            "qty": 3.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797517271350-981eb9",
-      "ts": "2026-12-17T14:21:11Z",
-      "book": "W16-SFLAC",
-      "kind": "audit",
-      "source": "sentinel",
-      "text": "Back: W16-SFLAC - Los Angeles C by 7 to 14 is posting again.",
-      "severity": "warn"
-    },
     {
       "id": "1797517491275-23f754",
       "ts": "2026-12-17T14:24:51Z",
@@ -4183,6 +4189,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1797559025892-d50fdf",
+      "ts": "2026-12-18T01:57:05Z",
+      "book": "W16-SFLAC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+27 on SF 7-14 @ 0.27 (maker)\n+7 on SF 15+ @ 0.49 (maker)\n+3 on SF 15+ @ 0.53 (maker)\nworst outcome now -50\nheld 0/0/0/167/210/226\nIf the game ends... you make\nLAC 1-6: +182 (+0.8% of bankroll)\nLAC 7-14: +182 (+0.8% of bankroll)\nLAC 15+: +182 (+0.8% of bankroll)\nSF 1-6: +15 (+0.1% of bankroll)\nSF 7-14: -28 (-0.1% of bankroll)\nSF 15+: -44 (-0.2% of bankroll)",
       "severity": "warn"
     }
   ]
