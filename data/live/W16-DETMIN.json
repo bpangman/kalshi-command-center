@@ -1,6 +1,6 @@
 {
   "key": "W16-DETMIN",
-  "generated_at": "2026-12-18T02:01:48.487150Z",
+  "generated_at": "2026-12-18T02:03:10.298565Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -21,7 +21,7 @@
       },
       {
         "side": "DET by 15+",
-        "resting": "none",
+        "resting": "650 @ 8-9c",
         "exposure": 0.0,
         "exposure_text": "$0",
         "move": "Holding",
@@ -51,7 +51,7 @@
       },
       {
         "side": "MIN by 15+",
-        "resting": "none",
+        "resting": "900 @ 21-22c",
         "exposure": 0.0,
         "exposure_text": "$0",
         "move": "Holding",
@@ -61,7 +61,7 @@
       },
       {
         "side": "MIN by 7-14",
-        "resting": "none",
+        "resting": "586 @ 23-24c",
         "exposure": 0.0,
         "exposure_text": "$0",
         "move": "Holding",
@@ -74,7 +74,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Sun 7:20pm CT. Sold 0, 1,158 resting. Worst line $0 (goal -$150)."
+          "Pregame build, kickoff Sun 7:20pm CT. Sold 0, 1,744 resting. Worst line $0 (goal -$150)."
         ]
       },
       {
@@ -160,10 +160,10 @@
       {
         "label": "MIN by 7-14",
         "held": 0.0,
-        "resting": 0.0,
+        "resting": 586.0,
         "target": null,
         "status": "even",
-        "price": null
+        "price": 0.23
       },
       {
         "label": "MIN by 15+",
@@ -175,7 +175,7 @@
       }
     ],
     "book": "W16-DETMIN",
-    "ts": "2026-12-18T02:01:08Z"
+    "ts": "2026-12-18T02:03:09Z"
   },
   "posts": [
     {
@@ -234,6 +234,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1797559323380-5f14a3",
+      "ts": "2026-12-18T02:02:03Z",
+      "book": "W16-DETMIN",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Empty side watch: 3 unexplained\n- W16-DETMIN - Detroit by 15 or more has had no resting orders for at least 10 min (reason unknown: no reason logged).\n- W16-DETMIN - Detroit by 7 to 14 has had no resting orders for at least 10 min (reason unknown: no reason logged).\n- W16-DETMIN - Minnesota by 15 or more has had no resting orders for at least 10 min (reason unknown: no reason logged).",
       "severity": "warn"
     }
   ]
