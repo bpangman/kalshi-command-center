@@ -1,6 +1,6 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-19T21:32:43.991213Z",
+  "generated_at": "2026-12-19T21:34:02.212514Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -71,7 +71,7 @@
         "exposure_text": "+$605",
         "move": "Step price down 1c (8c to 7c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-19T21:32:40Z",
+        "at": "2026-12-19T21:33:40Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "lag_note": "Steps to 7c at the next check."
@@ -81,7 +81,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 3,184, 1,588 resting. Worst line -$139 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 3,184, 1,626 resting. Worst line -$139 (goal -$150)."
         ]
       },
       {
@@ -137,10 +137,10 @@
       {
         "label": "BUF by 1-6",
         "held": 650.8,
-        "resting": 55.0,
+        "resting": 93.0,
         "target": null,
         "status": "even",
-        "price": 0.25
+        "price": 0.24
       },
       {
         "label": "BUF by 7-14",
@@ -184,19 +184,9 @@
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-19T21:32:40Z"
+    "ts": "2026-12-19T21:33:40Z"
   },
   "posts": [
-    {
-      "id": "1797544178678-69ddfe",
-      "ts": "2026-12-17T21:49:38Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,916 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797545006790-165ee0",
       "ts": "2026-12-17T22:03:26Z",
@@ -3590,6 +3580,26 @@
       "text": "Row sold out: BUF by 1-6 at 24c (58 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1797716040836-f2d292",
+      "ts": "2026-12-19T21:31:58Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 58: BUF by 1-6 x58 at 24c. Worst line -$139.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 58.0,
+        "fills": [
+          {
+            "side": "BUF by 1-6",
+            "price": 0.24,
+            "qty": 58.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
@@ -3915,6 +3925,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W16-CHIBUF): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=609. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1797715981505-e1a7ad",
+      "ts": "2026-12-19T21:33:01Z",
+      "book": "W16-CHIBUF",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+58 on BUF 1-6 @ 0.24 (maker)\nworst outcome now -42\nheld 651/715/407/744/667/0\nIf the game ends... you make\nBUF 1-6: -45 (-0.3% of bankroll)\nBUF 7-14: -110 (-0.8% of bankroll)\nBUF 15+: +198 (+1.4% of bankroll)\nCHI 1-6: -139 (-1.0% of bankroll)\nCHI 7-14: -62 (-0.4% of bankroll)\nCHI 15+: +605 (+4.2% of bankroll)",
       "severity": "warn"
     }
   ]
