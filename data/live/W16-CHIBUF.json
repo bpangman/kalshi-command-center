@@ -1,6 +1,6 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-19T23:52:42.607759Z",
+  "generated_at": "2026-12-19T23:53:58.979243Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -68,16 +68,16 @@
       },
       {
         "side": "CHI by 15+",
-        "resting": "851 @ 8-12c",
+        "resting": "876 @ 6-12c",
         "exposure": 661.42,
         "exposure_text": "+$661",
-        "move": "Step price down 1c (8c to 7c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-19T23:52:17Z",
+        "move": "Paid balancing (trickle)",
+        "when": "starts 7:00pm CT, up to $100 in all",
+        "at": "2026-12-20T01:00:00Z",
         "stuck": false,
-        "also": "Also: paid balancing starts 7:00pm CT",
+        "also": "Also: price step",
         "last_fill": "2026-12-19T23:42:12Z",
-        "lag_note": "Steps to 7c at the next check."
+        "lag_note": "Price 6c matches the crowd."
       }
     ],
     "sections": [
@@ -91,7 +91,7 @@
         "title": "Lagging sides",
         "lines": [
           "Lagging (150+ behind the leader): BUF by 15+, CHI by 15+.",
-          "CHI by 15+: 951 behind. Steps to 7c at the next check.",
+          "CHI by 15+: 951 behind. Price 6c matches the crowd.",
           "BUF by 15+: 593 behind. No crowd trade data yet.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
@@ -184,11 +184,11 @@
         "resting": 851.0,
         "target": null,
         "status": "lagging",
-        "price": 0.08
+        "price": 0.07
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-19T23:52:17Z"
+    "ts": "2026-12-19T23:53:17Z"
   },
   "posts": [
     {
@@ -4104,6 +4104,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+3 on CHI 15+ @ 0.07 (maker)\nworst outcome now +10\nheld 753/715/407/958/667/49\nIf the game ends... you make\nBUF 1-6: -77 (-0.5% of bankroll)\nBUF 7-14: -39 (-0.3% of bankroll)\nBUF 15+: +269 (+1.9% of bankroll)\nCHI 1-6: -282 (-2.0% of bankroll)\nCHI 7-14: +9 (+0.1% of bankroll)\nCHI 15+: +627 (+4.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797724432688-902bed",
+      "ts": "2026-12-19T23:53:52Z",
+      "book": "W16-CHIBUF",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Empty side watch: 1 unexplained\n- W16-CHIBUF - Chicago by 1 to 6 has had no resting orders for at least 10 min (reason unknown: no reason logged).",
       "severity": "warn"
     }
   ]
