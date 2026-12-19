@@ -1,6 +1,6 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-19T23:47:30.395266Z",
+  "generated_at": "2026-12-19T23:48:46.645363Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -62,7 +62,9 @@
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
         "stuck": false,
-        "last_fill": "2026-12-19T08:00:16Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-19T08:00:16Z",
+        "lag_note": "No crowd trade data yet."
       },
       {
         "side": "CHI by 15+",
@@ -88,8 +90,9 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): CHI by 15+.",
+          "Lagging (150+ behind the leader): BUF by 15+, CHI by 15+.",
           "CHI by 15+: 951 behind. Price 8c is at its floor.",
+          "BUF by 15+: 593 behind. No crowd trade data yet.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -156,7 +159,7 @@
         "held": 407.0,
         "resting": 551.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.19
       },
       {
@@ -185,39 +188,9 @@
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-19T23:47:16Z"
+    "ts": "2026-12-19T23:48:16Z"
   },
   "posts": [
-    {
-      "id": "1797568116736-e105fc",
-      "ts": "2026-12-18T04:26:18Z",
-      "book": "W16-CHIBUF",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 47: CHI by 1-6 x47 at 20c. Worst line -$166.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 47.0,
-        "fills": [
-          {
-            "side": "CHI by 1-6",
-            "price": 0.2,
-            "qty": 47.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1797568879760-cf4817",
-      "ts": "2026-12-18T04:41:19Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,623 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797569785153-664008",
       "ts": "2026-12-18T04:56:25Z",
@@ -3676,6 +3649,41 @@
     {
       "id": "1797723975862-2afcd6",
       "ts": "2026-12-19T23:46:15Z",
+      "book": "W16-CHIBUF",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$290, goal -$150. Next: Even-done check, 6:50pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1797724076254-bc88ad",
+      "ts": "2026-12-19T23:46:04Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 148: BUF by 1-6 x106 at 24c, CHI by 1-6 x42 at 21c. Worst line -$290.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 148.0,
+        "fills": [
+          {
+            "side": "BUF by 1-6",
+            "price": 0.24,
+            "qty": 106.0
+          },
+          {
+            "side": "CHI by 1-6",
+            "price": 0.21,
+            "qty": 42.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1797724096299-d14248",
+      "ts": "2026-12-19T23:48:16Z",
       "book": "W16-CHIBUF",
       "kind": "plan",
       "source": "narrator",
