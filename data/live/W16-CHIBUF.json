@@ -1,10 +1,10 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-19T08:01:05.869742Z",
+  "generated_at": "2026-12-19T08:02:33.047046Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:20pm CT. Worst line -$201, goal -$150.",
+    "headline": "Building toward kickoff 7:20pm CT. Worst line -$128, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
@@ -12,8 +12,8 @@
       {
         "side": "BUF by 1-6",
         "resting": "101 @ 24c",
-        "exposure": -200.88,
-        "exposure_text": "-$201",
+        "exposure": -127.62,
+        "exposure_text": "-$128",
         "move": "Holding",
         "when": "no move planned until the even-done check at 6:50pm CT",
         "at": null,
@@ -21,10 +21,21 @@
         "last_fill": "2026-12-19T05:48:06Z"
       },
       {
+        "side": "BUF by 15+",
+        "resting": "493 @ 19-20c",
+        "exposure": -107.87,
+        "exposure_text": "-$108",
+        "move": "Paid balancing (trickle)",
+        "when": "starts 7:00pm CT, up to $100 in all",
+        "at": "2026-12-20T01:00:00Z",
+        "stuck": false,
+        "last_fill": "2026-12-19T08:00:16Z"
+      },
+      {
         "side": "CHI by 1-6",
         "resting": "211 @ 20-21c",
-        "exposure": -126.87,
-        "exposure_text": "-$127",
+        "exposure": -53.61,
+        "exposure_text": "-$54",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
@@ -34,8 +45,8 @@
       {
         "side": "CHI by 7-14",
         "resting": "548 @ 14-15c",
-        "exposure": -126.13,
-        "exposure_text": "-$126",
+        "exposure": -52.87,
+        "exposure_text": "-$53",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
@@ -45,8 +56,8 @@
       {
         "side": "BUF by 7-14",
         "resting": "512 @ 20-21c",
-        "exposure": 173.75,
-        "exposure_text": "+$174",
+        "exposure": 247.01,
+        "exposure_text": "+$247",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
@@ -54,44 +65,38 @@
         "last_fill": "2026-12-19T07:50:34Z"
       },
       {
-        "side": "BUF by 15+",
-        "resting": "900 @ 18-20c",
-        "exposure": 225.87,
-        "exposure_text": "+$226",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-20T01:00:00Z",
-        "stuck": false
-      },
-      {
         "side": "CHI by 15+",
         "resting": "650 @ 11-12c",
-        "exposure": 225.87,
-        "exposure_text": "+$226",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-20T01:00:00Z",
-        "stuck": false
+        "exposure": 299.13,
+        "exposure_text": "+$299",
+        "move": "Hold price at 11c",
+        "when": "no crowd trade data yet",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing starts 7:00pm CT",
+        "lag_note": "No crowd trade data yet."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,184, 2,922 resting. Worst line -$201 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 1,591, 2,515 resting. Worst line -$128 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): CHI by 15+.",
+          "CHI by 15+: 427 behind. No crowd trade data yet.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$201).",
+          "Gate open: worst line -$128 is better than -$200.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -147,11 +152,11 @@
       },
       {
         "label": "BUF by 15+",
-        "held": 0.0,
-        "resting": 900.0,
+        "held": 407.0,
+        "resting": 493.0,
         "target": null,
         "status": "even",
-        "price": 0.18
+        "price": 0.19
       },
       {
         "label": "CHI by 1-6",
@@ -174,12 +179,12 @@
         "held": 0.0,
         "resting": 650.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.11
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-19T08:00:15Z"
+    "ts": "2026-12-19T08:02:16Z"
   },
   "posts": [
     {
@@ -3256,6 +3261,26 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797667276006-a3a485",
+      "ts": "2026-12-19T08:01:13Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: BUF by 15+ at 18c (407 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1797667276011-52a080",
+      "ts": "2026-12-19T08:01:16Z",
+      "book": "W16-CHIBUF",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$128, goal -$150. Next: Even-done check, 6:50pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
@@ -3419,6 +3444,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+24 on BUF 7-14 @ 0.20 (maker)\nworst outcome now -180\nheld 427/52/0/353/352/0\nIf the game ends... you make\nBUF 1-6: -201 (-1.4% of bankroll)\nBUF 7-14: +174 (+1.2% of bankroll)\nBUF 15+: +226 (+1.6% of bankroll)\nCHI 1-6: -127 (-0.9% of bankroll)\nCHI 7-14: -126 (-0.9% of bankroll)\nCHI 15+: +226 (+1.6% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797667342176-0a48d5",
+      "ts": "2026-12-19T08:02:22Z",
+      "book": "W16-CHIBUF",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+407 on BUF 15+ @ 0.18 (maker)\nworst outcome now -180\nheld 427/52/407/353/352/0\nIf the game ends... you make\nBUF 1-6: -128 (-0.9% of bankroll)\nBUF 7-14: +247 (+1.7% of bankroll)\nBUF 15+: -108 (-0.8% of bankroll)\nCHI 1-6: -54 (-0.4% of bankroll)\nCHI 7-14: -53 (-0.4% of bankroll)\nCHI 15+: +299 (+2.1% of bankroll)",
       "severity": "warn"
     }
   ]
