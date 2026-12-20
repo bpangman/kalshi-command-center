@@ -1,131 +1,47 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-20T01:16:32.195691Z",
+  "generated_at": "2026-12-20T01:17:48.471948Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:20pm CT. Worst line -$157.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$157.",
     "confidence": "medium",
-    "confidence_note": "Timers are set, but reaching -$150 depends on the crowd.",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "BUF by 7-14",
-        "resting": "3 @ 21-23c",
-        "exposure": -156.52,
-        "exposure_text": "-$157",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:20pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-20T01:00:20Z"
-      },
-      {
-        "side": "CHI by 1-6",
-        "resting": "none",
-        "exposure": -156.52,
-        "exposure_text": "-$157",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:20pm CT",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-19T23:46:00Z"
-      },
-      {
-        "side": "CHI by 7-14",
-        "resting": "1 @ 15c",
-        "exposure": -156.52,
-        "exposure_text": "-$157",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:20pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-20T01:00:19Z"
-      },
-      {
-        "side": "BUF by 1-6",
-        "resting": "5 @ 24-26c",
-        "exposure": -156.27,
-        "exposure_text": "-$156",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-20T01:00:20Z"
-      },
-      {
-        "side": "BUF by 15+",
-        "resting": "557 @ 17-20c",
-        "exposure": 400.73,
-        "exposure_text": "+$401",
-        "move": "Hold price at 17c",
-        "when": "crowd pays 17.1c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-20T01:06:27Z",
-        "lag_note": "Price 17c matches the crowd."
-      },
-      {
-        "side": "CHI by 15+",
-        "resting": "851 @ 7-12c",
-        "exposure": 694.48,
-        "exposure_text": "+$694",
-        "move": "Hold price at 7c",
-        "when": "crowd pays 7c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-20T00:51:38Z",
-        "lag_note": "Price 7c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:20pm CT. Sold 4,592, 1,417 resting. Worst line -$157 (goal -$150)."
+          "In game (Ingame). Sold 4,592, 1,417 resting. Worst line -$157. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): BUF by 15+, CHI by 15+.",
-          "CHI by 15+: 851 behind. Price 7c matches the crowd.",
-          "BUF by 15+: 557 behind. Price 17c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$150 (now -$157).",
-          "Batches used: 14 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$157; spent $12 of $100.",
-          "Kickoff 7:20pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-20T01:20:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "BUF by 1-6",
@@ -133,7 +49,7 @@
         "resting": 5.0,
         "target": null,
         "status": "even",
-        "price": 0.24
+        "price": null
       },
       {
         "label": "BUF by 7-14",
@@ -141,15 +57,15 @@
         "resting": 3.0,
         "target": null,
         "status": "even",
-        "price": 0.21
+        "price": null
       },
       {
         "label": "BUF by 15+",
         "held": 442.8,
         "resting": 557.2,
         "target": null,
-        "status": "lagging",
-        "price": 0.17
+        "status": "even",
+        "price": null
       },
       {
         "label": "CHI by 1-6",
@@ -165,61 +81,29 @@
         "resting": 1.0,
         "target": null,
         "status": "even",
-        "price": 0.15
+        "price": null
       },
       {
         "label": "CHI by 15+",
         "held": 149.0,
         "resting": 851.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.07
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-20T01:16:32Z"
+    "ts": "2026-12-20T01:17:32Z"
   },
   "posts": [
-    {
-      "id": "1797592768098-5e148c",
-      "ts": "2026-12-18T11:19:28Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,484 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797593673227-25b9d2",
-      "ts": "2026-12-18T11:34:33Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,484 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797594579488-88ce39",
-      "ts": "2026-12-18T11:49:39Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,484 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797595484850-3433a7",
-      "ts": "2026-12-18T12:04:44Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,484 resting. Next: Even-done check, Sat 6:51pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797595903124-06ebf1",
       "ts": "2026-12-18T12:11:43Z",
@@ -3772,6 +3656,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797729432294-9e8f18",
+      "ts": "2026-12-20T01:17:07Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -156.52, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1797729452345-ef5bee",
+      "ts": "2026-12-20T01:17:30Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: floor-only trim KXNFLWINMARGIN-26DEC19CHIBUF-BUF1TO6: held floor -150, resting 5 -> cap 0, trimmed 5 highest-p",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1797729452350-fd8810",
+      "ts": "2026-12-20T01:17:32Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1797729452351-28fcad",
+      "ts": "2026-12-20T01:17:32Z",
+      "book": "W16-CHIBUF",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$157.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
     }
   ],
   "audits": [
@@ -4313,6 +4237,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W16-CHIBUF): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=3321. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1797729427624-ff453f",
+      "ts": "2026-12-20T01:17:07Z",
+      "book": "W16-CHIBUF",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nBUF 1-6: -156 (-1.1% of bankroll)\nBUF 7-14: -157 (-1.1% of bankroll)\nBUF 15+: +401 (+2.8% of bankroll)\nCHI 1-6: -157 (-1.1% of bankroll)\nCHI 7-14: -157 (-1.1% of bankroll)\nCHI 15+: +694 (+4.9% of bankroll)",
       "severity": "warn"
     }
   ]
