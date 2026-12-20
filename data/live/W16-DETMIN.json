@@ -1,33 +1,44 @@
 {
   "key": "W16-DETMIN",
-  "generated_at": "2026-12-20T22:32:41.635529Z",
+  "generated_at": "2026-12-20T22:33:53.586924Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:20pm CT. Worst line -$468, goal -$150.",
+    "headline": "Building toward kickoff 7:20pm CT. Worst line -$423, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
     "moves": [
       {
         "side": "DET by 7-14",
-        "resting": "1 @ 13c",
-        "exposure": -468.35,
-        "exposure_text": "-$468",
-        "move": "Stops adding (backstop)",
-        "when": "holding until worst loss is back above -$300 (now -$468)",
+        "resting": "270 @ 13-15c",
+        "exposure": -422.81,
+        "exposure_text": "-$423",
+        "move": "Holding",
+        "when": "no move planned until the even-done check at 6:50pm CT",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-20T06:15:36Z"
       },
       {
+        "side": "DET by 1-6",
+        "resting": "279 @ 18-20c",
+        "exposure": -122.71,
+        "exposure_text": "-$123",
+        "move": "Paid balancing (trickle)",
+        "when": "starts 7:00pm CT, up to $100 in all",
+        "at": "2026-12-21T01:00:00Z",
+        "stuck": false,
+        "last_fill": "2026-12-20T22:33:33Z"
+      },
+      {
         "side": "MIN by 7-14",
         "resting": "531 @ 23-24c",
-        "exposure": -1.2,
-        "exposure_text": "-$1",
+        "exposure": 44.34,
+        "exposure_text": "+$44",
         "move": "Step price down 1c (23c to 22c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-20T22:31:50Z",
+        "at": "2026-12-20T22:33:50Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "last_fill": "2026-12-20T20:26:41Z",
@@ -36,8 +47,8 @@
       {
         "side": "MIN by 1-6",
         "resting": "601 @ 24-26c",
-        "exposure": 4.65,
-        "exposure_text": "+$5",
+        "exposure": 50.19,
+        "exposure_text": "+$50",
         "move": "Hold price at 24c",
         "when": "crowd pays 23.6c; steps down 1c only if it trades lower",
         "at": null,
@@ -47,26 +58,13 @@
         "lag_note": "Price 24c matches the crowd."
       },
       {
-        "side": "DET by 1-6",
-        "resting": "532 @ 18-20c",
-        "exposure": 84.75,
-        "exposure_text": "+$85",
-        "move": "Hold price at 18c",
-        "when": "crowd pays 17.9c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing starts 7:00pm CT",
-        "last_fill": "2026-12-20T17:17:55Z",
-        "lag_note": "Price 18c matches the crowd."
-      },
-      {
         "side": "DET by 15+",
         "resting": "650 @ 8-9c",
-        "exposure": 161.65,
-        "exposure_text": "+$162",
+        "exposure": 207.19,
+        "exposure_text": "+$207",
         "move": "Step price down 1c (8c to 7c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-20T22:31:50Z",
+        "at": "2026-12-20T22:33:50Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "lag_note": "Steps to 7c at the next check."
@@ -74,8 +72,8 @@
       {
         "side": "MIN by 15+",
         "resting": "900 @ 20-22c",
-        "exposure": 161.65,
-        "exposure_text": "+$162",
+        "exposure": 207.19,
+        "exposure_text": "+$207",
         "move": "Hold price at 20c",
         "when": "needs 50+ crowd trades under 20c (now 24)",
         "at": null,
@@ -88,13 +86,13 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 1,027, 3,215 resting. Worst line -$468 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 1,280, 2,962 resting. Worst line -$423 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): DET by 1-6, DET by 15+, MIN by 1-6, MIN by 7-14, MIN by 15+.",
+          "Lagging (150+ behind the leader): DET by 15+, MIN by 1-6, MIN by 7-14, MIN by 15+.",
           "DET by 15+: 630 behind. Steps to 7c at the next check.",
           "MIN by 15+: 630 behind. Crowd is quiet here (24 traded).",
           "A price step needs 10 min with no fill and the crowd paying less."
@@ -104,14 +102,14 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$468).",
-          "Batches used: none (max 3 per side)."
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$423).",
+          "Batches used: 1 (max 3 per side)."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop ON: DET by 7-14 stopped adding until worst line is above -$300 (now -$468).",
+          "Backstop off. It trips if the worst line falls under -$300.",
           "Paid balancing starts 7:00pm CT: worst line to -$150 by 7:15pm CT, up to $100.",
           "At 6:50pm CT, if worst line is -$150 or better, paid balancing stops.",
           "Kickoff 7:20pm CT: the in-game engine takes over."
@@ -144,10 +142,10 @@
     "sides": [
       {
         "label": "DET by 1-6",
-        "held": 76.9,
-        "resting": 532.0,
+        "held": 329.9,
+        "resting": 279.0,
         "target": null,
-        "status": "lagging",
+        "status": "even",
         "price": 0.18
       },
       {
@@ -192,28 +190,9 @@
       }
     ],
     "book": "W16-DETMIN",
-    "ts": "2026-12-20T22:31:50Z"
+    "ts": "2026-12-20T22:33:50Z"
   },
   "posts": [
-    {
-      "id": "1797605957919-b5b9c0",
-      "ts": "2026-12-18T14:59:17Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nMIN 1-6: +43 (+0.2% of bankroll)\nMIN 7-14: +43 (+0.2% of bankroll)\nMIN 15+: +43 (+0.2% of bankroll)\nDET 1-6: +43 (+0.2% of bankroll)\nDET 7-14: -314 (-1.5% of bankroll)\nDET 15+: +43 (+0.2% of bankroll)\nCollected $43 premium ($0 fees) | Paper margin over fair $4 (not realized until settlement)\nheld / resting\nMIN 1-6: 0 / 601\nMIN 7-14: 0 / 586\nMIN 15+: 0 / 900\nDET 1-6: 0 / 557\nDET 7-14: 357 / 543\nDET 15+: 0 / 1000\nPosted book 1.10 | Sold avg 1.095 | Worst now -219 | Cash free $2500\nAnchor age 0s | Last fill 3731s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1797606821376-d8d15a",
-      "ts": "2026-12-18T15:13:41Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,187 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797607727674-810317",
       "ts": "2026-12-18T15:28:47Z",
@@ -3292,6 +3271,26 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797806030707-b4772a",
+      "ts": "2026-12-20T22:33:40Z",
+      "book": "W16-DETMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Backstop released: worst line is back to -$423. The heavy side can add again.",
+      "severity": "info",
+      "title": "Backstop"
+    },
+    {
+      "id": "1797806030714-b69531",
+      "ts": "2026-12-20T22:33:50Z",
+      "book": "W16-DETMIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$423, goal -$150. Next: Even-done check, 6:50pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
