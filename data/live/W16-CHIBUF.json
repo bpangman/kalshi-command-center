@@ -1,19 +1,30 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-20T01:01:03.381985Z",
+  "generated_at": "2026-12-20T01:02:19.664696Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:20pm CT. Worst line -$236.",
+    "headline": "Final tightening before kickoff 7:20pm CT. Worst line -$163.",
     "confidence": "medium",
     "confidence_note": "Timers are set, but reaching -$150 depends on the crowd.",
     "checks_every_s": 20,
     "moves": [
       {
+        "side": "BUF by 7-14",
+        "resting": "3 @ 21-23c",
+        "exposure": -162.96,
+        "exposure_text": "-$163",
+        "move": "Holding",
+        "when": "no move planned until kickoff at 7:20pm CT",
+        "at": null,
+        "stuck": false,
+        "last_fill": "2026-12-20T01:00:20Z"
+      },
+      {
         "side": "CHI by 1-6",
         "resting": "none",
-        "exposure": -235.96,
-        "exposure_text": "-$236",
+        "exposure": -162.96,
+        "exposure_text": "-$163",
         "move": "Holding",
         "when": "no move planned until kickoff at 7:20pm CT",
         "at": null,
@@ -21,47 +32,32 @@
         "last_fill": "2026-12-19T23:46:00Z"
       },
       {
-        "side": "BUF by 7-14",
-        "resting": "71 @ 21-23c",
-        "exposure": -164.96,
-        "exposure_text": "-$165",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$233); up to $100 in all",
+        "side": "CHI by 7-14",
+        "resting": "1 @ 15c",
+        "exposure": -162.96,
+        "exposure_text": "-$163",
+        "move": "Holding",
+        "when": "no move planned until kickoff at 7:20pm CT",
         "at": null,
         "stuck": false,
-        "last_fill": "2026-12-20T00:45:40Z"
+        "last_fill": "2026-12-20T01:00:19Z"
       },
       {
         "side": "BUF by 1-6",
-        "resting": "122 @ 24-26c",
-        "exposure": -113.71,
-        "exposure_text": "-$114",
-        "move": "Hold price at 24c",
-        "when": "crowd pays 24c; steps down 1c only if it trades lower",
+        "resting": "5 @ 24-26c",
+        "exposure": -162.71,
+        "exposure_text": "-$163",
+        "move": "Paid balancing (trickle)",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$227); up to $100 in all",
         "at": null,
         "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-20T00:05:09Z",
-        "lag_note": "Price 24c matches the crowd."
-      },
-      {
-        "side": "CHI by 7-14",
-        "resting": "333 @ 14-15c",
-        "exposure": 97.04,
-        "exposure_text": "+$97",
-        "move": "Hold price at 14c",
-        "when": "crowd pays 14c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-19T17:06:35Z",
-        "lag_note": "Price 14c matches the crowd."
+        "last_fill": "2026-12-20T01:00:20Z"
       },
       {
         "side": "BUF by 15+",
         "resting": "593 @ 18-20c",
-        "exposure": 357.04,
-        "exposure_text": "+$357",
+        "exposure": 430.04,
+        "exposure_text": "+$430",
         "move": "Hold price at 18c",
         "when": "next cent is under the crowd price (17.1c)",
         "at": null,
@@ -73,8 +69,8 @@
       {
         "side": "CHI by 15+",
         "resting": "851 @ 7-12c",
-        "exposure": 615.04,
-        "exposure_text": "+$615",
+        "exposure": 688.04,
+        "exposure_text": "+$688",
         "move": "Hold price at 7c",
         "when": "crowd pays 7c; steps down 1c only if it trades lower",
         "at": null,
@@ -88,13 +84,13 @@
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:20pm CT. Sold 4,030, 1,970 resting. Worst line -$236 (goal -$150)."
+          "Final tightening, kickoff 7:20pm CT. Sold 4,556, 1,453 resting. Worst line -$163 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): BUF by 1-6, BUF by 15+, CHI by 7-14, CHI by 15+.",
+          "Lagging (150+ behind the leader): BUF by 15+, CHI by 15+.",
           "CHI by 15+: 851 behind. Price 7c matches the crowd.",
           "BUF by 15+: 593 behind. Price 18c is at its floor.",
           "A price step needs 10 min with no fill and the crowd paying less."
@@ -104,7 +100,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$233 (now -$236).",
+          "Gate open: worst line -$163 is better than -$227.",
           "Batches used: 14 (max 3 per side)."
         ]
       },
@@ -112,7 +108,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$233, worst line -$236; spent $12 of $100.",
+          "Paid balancing is running: plan -$227, worst line -$163; spent $12 of $100.",
           "Kickoff 7:20pm CT: the in-game engine takes over."
         ]
       },
@@ -125,11 +121,6 @@
     ],
     "next_steps": [
       {
-        "at": "2026-12-20T01:00:00Z",
-        "label": "Paid balancing starts",
-        "detail": "Worst line to -$150 by 7:15pm CT."
-      },
-      {
         "at": "2026-12-20T01:20:00Z",
         "label": "Kickoff",
         "detail": "In-game engine takes over."
@@ -138,16 +129,16 @@
     "sides": [
       {
         "label": "BUF by 1-6",
-        "held": 877.8,
-        "resting": 122.0,
+        "held": 999.8,
+        "resting": 5.0,
         "target": null,
-        "status": "lagging",
+        "status": "even",
         "price": 0.24
       },
       {
         "label": "BUF by 7-14",
-        "held": 929.0,
-        "resting": 71.0,
+        "held": 1000.0,
+        "resting": 3.0,
         "target": null,
         "status": "even",
         "price": 0.21
@@ -170,11 +161,11 @@
       },
       {
         "label": "CHI by 7-14",
-        "held": 667.0,
-        "resting": 333.0,
+        "held": 1000.0,
+        "resting": 1.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.14
+        "status": "even",
+        "price": 0.15
       },
       {
         "label": "CHI by 15+",
@@ -186,19 +177,9 @@
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-20T01:00:29Z"
+    "ts": "2026-12-20T01:01:29Z"
   },
   "posts": [
-    {
-      "id": "1797590957831-31c9b8",
-      "ts": "2026-12-18T10:49:17Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,484 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797591862660-211075",
       "ts": "2026-12-18T11:04:22Z",
@@ -3745,6 +3726,16 @@
       "text": "Bot note: COVERAGE-CAP decrease CHI7TO14: resting 333 -> 154 (held 1000 + resting was over the cap 1154 = 1.21x; tighten",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1797728489768-bbf667",
+      "ts": "2026-12-20T01:01:29Z",
+      "book": "W16-CHIBUF",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:20pm CT. Worst line -$163. Next: Kickoff, 7:20pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
@@ -4259,6 +4250,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Lopsided: BUF 7-14 worst outcome -221\nIf the game ends... you make\nBUF 1-6: -163 (-1.1% of bankroll)\nBUF 7-14: -163 (-1.1% of bankroll)\nBUF 15+: +430 (+3.0% of bankroll)\nCHI 1-6: -163 (-1.1% of bankroll)\nCHI 7-14: -163 (-1.1% of bankroll)\nCHI 15+: +688 (+4.8% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797728522991-6e4ec9",
+      "ts": "2026-12-20T01:02:02Z",
+      "book": "W16-CHIBUF",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+65 on CHI 7-14 @ 0.13 (taker)\n+268 on CHI 7-14 @ 0.11 (taker)\n+122 on BUF 1-6 @ 0.22 (taker)\n+71 on BUF 7-14 @ 0.18 (taker)\nworst outcome now +15\nheld 1000/1000/407/1000/1000/149\nIf the game ends... you make\nBUF 1-6: -163 (-1.1% of bankroll)\nBUF 7-14: -163 (-1.1% of bankroll)\nBUF 15+: +430 (+3.0% of bankroll)\nCHI 1-6: -163 (-1.1% of bankroll)\nCHI 7-14: -163 (-1.1% of bankroll)\nCHI 15+: +688 (+4.8% of bankroll)",
       "severity": "warn"
     }
   ]
