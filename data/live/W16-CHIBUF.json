@@ -1,6 +1,6 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-20T01:04:57.561656Z",
+  "generated_at": "2026-12-20T01:06:13.951067Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -48,7 +48,7 @@
         "exposure": -162.71,
         "exposure_text": "-$163",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$210); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$204); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-20T01:00:20Z"
@@ -100,7 +100,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$163 is better than -$210.",
+          "Gate open: worst line -$163 is better than -$204.",
           "Batches used: 14 (max 3 per side)."
         ]
       },
@@ -108,7 +108,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$210, worst line -$163; spent $12 of $100.",
+          "Paid balancing is running: plan -$204, worst line -$163; spent $12 of $100.",
           "Kickoff 7:20pm CT: the in-game engine takes over."
         ]
       },
@@ -177,7 +177,7 @@
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-20T01:04:30Z"
+    "ts": "2026-12-20T01:05:30Z"
   },
   "posts": [
     {
@@ -4284,6 +4284,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "+65 on CHI 7-14 @ 0.13 (taker)\n+268 on CHI 7-14 @ 0.11 (taker)\n+122 on BUF 1-6 @ 0.22 (taker)\n+71 on BUF 7-14 @ 0.18 (taker)\nworst outcome now +15\nheld 1000/1000/407/1000/1000/149\nIf the game ends... you make\nBUF 1-6: -163 (-1.1% of bankroll)\nBUF 7-14: -163 (-1.1% of bankroll)\nBUF 15+: +430 (+3.0% of bankroll)\nCHI 1-6: -163 (-1.1% of bankroll)\nCHI 7-14: -163 (-1.1% of bankroll)\nCHI 15+: +688 (+4.8% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797728714844-a68de1",
+      "ts": "2026-12-20T01:05:14Z",
+      "book": "W16-CHIBUF",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W16-CHIBUF): 1 order(s) with an unsafe price. Check the command center.",
+      "severity": "critical"
+    },
+    {
+      "id": "1797728714844-5b0de6",
+      "ts": "2026-12-20T01:05:14Z",
+      "book": "W16-CHIBUF",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W16-CHIBUF): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=3321. Check the command center.",
       "severity": "warn"
     }
   ]
