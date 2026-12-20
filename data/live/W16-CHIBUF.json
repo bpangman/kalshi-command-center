@@ -1,6 +1,6 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-20T00:28:38.914056Z",
+  "generated_at": "2026-12-20T00:29:54.656845Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -44,14 +44,16 @@
       },
       {
         "side": "CHI by 7-14",
-        "resting": "233 @ 15c",
+        "resting": "333 @ 14-15c",
         "exposure": 73.87,
         "exposure_text": "+$74",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
         "stuck": false,
-        "last_fill": "2026-12-19T17:06:35Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-19T17:06:35Z",
+        "lag_note": "Price 14c matches the crowd."
       },
       {
         "side": "BUF by 15+",
@@ -60,7 +62,7 @@
         "exposure_text": "+$334",
         "move": "Step price down 1c (18c to 17c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-20T00:28:24Z",
+        "at": "2026-12-20T00:29:24Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "last_fill": "2026-12-19T08:00:16Z",
@@ -90,7 +92,7 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): BUF by 15+, CHI by 15+.",
+          "Lagging (150+ behind the leader): BUF by 15+, CHI by 7-14, CHI by 15+.",
           "CHI by 15+: 926 behind. Price 7c matches the crowd.",
           "BUF by 15+: 593 behind. Steps to 17c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
@@ -175,7 +177,7 @@
         "held": 667.0,
         "resting": 233.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.15
       },
       {
@@ -188,19 +190,9 @@
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-20T00:28:24Z"
+    "ts": "2026-12-20T00:29:24Z"
   },
   "posts": [
-    {
-      "id": "1797575221476-b46aa1",
-      "ts": "2026-12-18T06:27:01Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,525 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797576126936-c64890",
       "ts": "2026-12-18T06:42:06Z",
@@ -3713,6 +3705,16 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797726564470-88a420",
+      "ts": "2026-12-20T00:29:24Z",
+      "book": "W16-CHIBUF",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$259, goal -$150. Next: Even-done check, 6:50pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
