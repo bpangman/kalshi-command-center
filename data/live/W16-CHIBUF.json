@@ -1,10 +1,10 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-20T00:51:48.615684Z",
+  "generated_at": "2026-12-20T00:53:08.960891Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:20pm CT. Worst line -$240, goal -$150.",
+    "headline": "Building toward kickoff 7:20pm CT. Worst line -$236, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "CHI by 1-6",
         "resting": "none",
-        "exposure": -240.46,
-        "exposure_text": "-$240",
+        "exposure": -235.96,
+        "exposure_text": "-$236",
         "move": "Holding",
         "when": "no move planned until paid balancing starts at 7:00pm CT",
         "at": null,
@@ -23,8 +23,8 @@
       {
         "side": "BUF by 7-14",
         "resting": "71 @ 21-23c",
-        "exposure": -169.46,
-        "exposure_text": "-$169",
+        "exposure": -164.96,
+        "exposure_text": "-$165",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
@@ -34,8 +34,8 @@
       {
         "side": "BUF by 1-6",
         "resting": "122 @ 24-26c",
-        "exposure": -118.21,
-        "exposure_text": "-$118",
+        "exposure": -113.71,
+        "exposure_text": "-$114",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
@@ -45,8 +45,8 @@
       {
         "side": "CHI by 7-14",
         "resting": "333 @ 14-15c",
-        "exposure": 92.54,
-        "exposure_text": "+$93",
+        "exposure": 97.04,
+        "exposure_text": "+$97",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
@@ -58,43 +58,43 @@
       {
         "side": "BUF by 15+",
         "resting": "593 @ 18-20c",
-        "exposure": 352.54,
-        "exposure_text": "+$353",
-        "move": "Step price down 1c (18c to 17c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-20T00:51:27Z",
-        "stuck": false,
-        "also": "Also: paid balancing starts 7:00pm CT",
-        "last_fill": "2026-12-19T08:00:16Z",
-        "lag_note": "Steps to 17c at the next check."
-      },
-      {
-        "side": "CHI by 15+",
-        "resting": "926 @ 6-12c",
-        "exposure": 685.54,
-        "exposure_text": "+$686",
+        "exposure": 357.04,
+        "exposure_text": "+$357",
         "move": "Paid balancing (trickle)",
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-20T01:00:00Z",
         "stuck": false,
         "also": "Also: price step",
-        "last_fill": "2026-12-20T00:19:18Z",
-        "lag_note": "Price 6c matches the crowd."
+        "last_fill": "2026-12-19T08:00:16Z",
+        "lag_note": "Price 18c is at its floor."
+      },
+      {
+        "side": "CHI by 15+",
+        "resting": "851 @ 7-12c",
+        "exposure": 615.04,
+        "exposure_text": "+$615",
+        "move": "Paid balancing (trickle)",
+        "when": "starts 7:00pm CT, up to $100 in all",
+        "at": "2026-12-20T01:00:00Z",
+        "stuck": false,
+        "also": "Also: price step 7:01pm CT",
+        "last_fill": "2026-12-20T00:51:38Z",
+        "lag_note": "Steps to 6c if no fill by 7:01pm CT."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 3,955, 2,045 resting. Worst line -$240 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 4,030, 1,970 resting. Worst line -$236 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
           "Lagging (150+ behind the leader): BUF by 15+, CHI by 7-14, CHI by 15+.",
-          "CHI by 15+: 926 behind. Price 6c matches the crowd.",
-          "BUF by 15+: 593 behind. Steps to 17c at the next check.",
+          "CHI by 15+: 851 behind. Steps to 6c if no fill by 7:01pm CT.",
+          "BUF by 15+: 593 behind. Price 18c is at its floor.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -102,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$240).",
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$236).",
           "Batches used: 14 (max 3 per side)."
         ]
       },
@@ -176,27 +176,17 @@
       },
       {
         "label": "CHI by 15+",
-        "held": 74.0,
-        "resting": 926.0,
+        "held": 149.0,
+        "resting": 851.0,
         "target": null,
         "status": "lagging",
-        "price": 0.06
+        "price": 0.07
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-20T00:51:27Z"
+    "ts": "2026-12-20T00:52:28Z"
   },
   "posts": [
-    {
-      "id": "1797582807409-b60ae1",
-      "ts": "2026-12-18T08:33:27Z",
-      "book": "W16-CHIBUF",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,484 resting. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797583712737-b90537",
       "ts": "2026-12-18T08:48:32Z",
@@ -3733,6 +3723,16 @@
       "source": "bot",
       "text": "If the game ends... you make\nBUF 1-6: -118 (-0.8% of bankroll)\nBUF 7-14: -169 (-1.2% of bankroll)\nBUF 15+: +353 (+2.5% of bankroll)\nCHI 1-6: -240 (-1.7% of bankroll)\nCHI 7-14: +93 (+0.6% of bankroll)\nCHI 15+: +686 (+4.8% of bankroll)\nCollected $760 premium ($0 fees) | Paper margin over fair $37 (not realized until settlement)\nEvent: BUF 7-14: BUF 0-0, Q0 0:00; CHI 7-14: CHI 0-0, Q0 0:00\nheld / resting\nBUF 1-6: 878 / 122\nBUF 7-14: 929 / 71\nBUF 15+: 407 / 593\nCHI 1-6: 1000 / 0\nCHI 7-14: 667 / 333\nCHI 15+: 74 / 926\nPosted book 1.08 | Sold avg 1.017 | Worst now +39 | Cash free $2500\nAnchor age 0s | Last fill 350s ago",
       "severity": "info"
+    },
+    {
+      "id": "1797727928222-1c687e",
+      "ts": "2026-12-20T00:51:53Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: CHI by 15+ at 6c (75 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
     }
   ],
   "audits": [
