@@ -1,6 +1,6 @@
 {
   "key": "W16-CHIBUF",
-  "generated_at": "2026-12-20T00:00:22.742954Z",
+  "generated_at": "2026-12-20T00:01:43.264415Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -58,13 +58,13 @@
         "resting": "593 @ 18-20c",
         "exposure": 303.42,
         "exposure_text": "+$303",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-20T01:00:00Z",
+        "move": "Step price down 1c (18c to 17c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-20T00:01:19Z",
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing starts 7:00pm CT",
         "last_fill": "2026-12-19T08:00:16Z",
-        "lag_note": "No crowd trade data yet."
+        "lag_note": "Steps to 17c at the next check."
       },
       {
         "side": "CHI by 15+",
@@ -92,7 +92,7 @@
         "lines": [
           "Lagging (150+ behind the leader): BUF by 15+, CHI by 15+.",
           "CHI by 15+: 951 behind. Price 6c matches the crowd.",
-          "BUF by 15+: 593 behind. No crowd trade data yet.",
+          "BUF by 15+: 593 behind. Steps to 17c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -188,19 +188,9 @@
       }
     ],
     "book": "W16-CHIBUF",
-    "ts": "2026-12-20T00:00:18Z"
+    "ts": "2026-12-20T00:01:19Z"
   },
   "posts": [
-    {
-      "id": "1797570691059-f21793",
-      "ts": "2026-12-18T05:11:31Z",
-      "book": "W16-CHIBUF",
-      "kind": "plan",
-      "source": "narrator",
-      "text": "Building toward kickoff Sat 7:20pm CT. Worst line -$216, goal -$150. Next: Even-done check, Sat 6:50pm CT.",
-      "severity": "info",
-      "title": "Plan updated: Pregame build"
-    },
     {
       "id": "1797570811945-6a35a6",
       "ts": "2026-12-18T05:11:15Z",
@@ -3693,6 +3683,20 @@
       "data": {
         "contracts": 752.0,
         "rows": 3
+      }
+    },
+    {
+      "id": "1797724859176-44d4d7",
+      "ts": "2026-12-19T23:58:53Z",
+      "book": "W16-CHIBUF",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 42 (SPORTSBOOK rate row (listed 0.): BUF by 15+ x42 at 18c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 42.0,
+        "rows": 1
       }
     }
   ],
