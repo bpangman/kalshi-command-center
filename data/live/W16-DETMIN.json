@@ -1,6 +1,6 @@
 {
   "key": "W16-DETMIN",
-  "generated_at": "2026-12-20T19:09:43.076756Z",
+  "generated_at": "2026-12-20T19:10:54.476057Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -11,7 +11,7 @@
     "moves": [
       {
         "side": "DET by 7-14",
-        "resting": "270 @ 13c",
+        "resting": "1 @ 13c",
         "exposure": -508.8,
         "exposure_text": "-$509",
         "move": "Stops adding (backstop)",
@@ -44,7 +44,7 @@
       },
       {
         "side": "DET by 15+",
-        "resting": "1,000 @ 8-9c",
+        "resting": "352 @ 8-9c",
         "exposure": 121.2,
         "exposure_text": "+$121",
         "move": "Paid balancing (trickle)",
@@ -64,7 +64,7 @@
       },
       {
         "side": "MIN by 15+",
-        "resting": "900 @ 21-22c",
+        "resting": "631 @ 21-22c",
         "exposure": 121.2,
         "exposure_text": "+$121",
         "move": "Paid balancing (trickle)",
@@ -77,7 +77,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 851, 3,853 resting. Worst line -$509 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 851, 2,667 resting. Worst line -$509 (goal -$150)."
         ]
       },
       {
@@ -139,7 +139,7 @@
       {
         "label": "DET by 7-14",
         "held": 630.0,
-        "resting": 270.0,
+        "resting": 1.0,
         "target": null,
         "status": "heavy",
         "price": 0.13
@@ -147,7 +147,7 @@
       {
         "label": "DET by 15+",
         "held": 0.0,
-        "resting": 1000.0,
+        "resting": 352.0,
         "target": null,
         "status": "even",
         "price": 0.08
@@ -171,14 +171,14 @@
       {
         "label": "MIN by 15+",
         "held": 0.0,
-        "resting": 900.0,
+        "resting": 631.0,
         "target": null,
         "status": "even",
         "price": 0.21
       }
     ],
     "book": "W16-DETMIN",
-    "ts": "2026-12-20T19:09:01Z"
+    "ts": "2026-12-20T19:10:01Z"
   },
   "posts": [
     {
@@ -3883,6 +3883,15 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (W16-DETMIN): worst -508.80 vs floor -325.00. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1797793797090-a3521c",
+      "ts": "2026-12-20T19:09:57Z",
+      "book": "W16-DETMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Cash line: trimmed 1186 contracts off the back of DET15PLUS, DET7TO14, MIN15PLUS so Kalshi would not pull the whole set (usable cash $-262). No row cancelled; the front rows kept their place in line.",
+      "severity": "warn"
     }
   ]
 }
