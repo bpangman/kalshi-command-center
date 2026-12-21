@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T23:34:17.935226Z",
+  "generated_at": "2026-12-21T23:35:30.005380Z",
   "cash_free": 25917.89,
   "cash_by_shard": {
-    "0": 25917.89,
+    "0": 10357.89,
     "1": 0.0,
     "2": 0.0,
-    "3": 0.0
+    "3": 15560.0
   },
   "locked_collateral": 198.86,
   "books": [
@@ -20,13 +20,13 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-19T01:53:34.965079Z",
-      "start_time": "2026-12-22T01:15:01.210960Z",
+      "start_time": "2026-12-22T01:15:04.093204Z",
       "ends_by_time": "2026-12-22T04:15:00Z",
       "ends_by_time_approx": true,
       "in_play": false,
-      "heartbeat_ts": "2026-12-21T23:33:50Z",
+      "heartbeat_ts": "2026-12-21T23:35:20Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 22.6,
+      "heartbeat_age_s": 6.4,
       "heartbeat_stale_threshold_s": 300.0,
       "anchor_age_s": 0.0,
       "allocation_dollars": 2500.0,
@@ -54,8 +54,8 @@
       "market_implied_outcome_now": 20.13,
       "market_implied_trend_15m": -0.0,
       "break_glass": {
-        "locked_floor": -4199.35,
-        "cost": 3791.49
+        "locked_floor": -4240.98,
+        "cost": 3788.12
       },
       "is_deci_cent": false,
       "outcomes": [
@@ -298,12 +298,12 @@
       },
       "activity": {
         "is_live": true,
-        "market_volume_last_30m": 2736.31,
-        "posts_last_10m": 1,
+        "market_volume_last_30m": 2403.02,
+        "posts_last_10m": 0,
         "fills_last_30m": 292.24,
         "resting_contracts": 1395.0,
-        "inactive": false,
-        "cause": null,
+        "inactive": true,
+        "cause": "unknown",
         "remedy": null
       },
       "floor_mode": {
@@ -327,13 +327,13 @@
         },
         "banked_margin_dollars": 33.42,
         "cap_phase": "taper",
-        "cap_mult": 1.625,
+        "cap_mult": 1.622,
         "v2": {
           "strategy": "v2",
           "sport": "nfl_primetime",
-          "flow_fraction": 0.381,
-          "glide_floor": 0.701,
-          "sweep_mult": 1.86,
+          "flow_fraction": 0.384,
+          "glide_floor": 0.702,
+          "sweep_mult": 1.85,
           "coverage": 0.763,
           "max_outcome": "KXNFLWINMARGIN-26DEC21NEKC-NE1TO6",
           "max_held": 840.0,
@@ -342,9 +342,9 @@
           "trajectory": "on_path"
         }
       },
-      "coverage_glide_floor": 0.701,
+      "coverage_glide_floor": 0.702,
       "coverage_on_glide": true,
-      "coverage_glide_f": 0.381,
+      "coverage_glide_f": 0.384,
       "posted_book_sum": 1.1,
       "posted_book_sum_outcomes": 6,
       "posted_book_sum_resting_outcomes": 5,
@@ -355,7 +355,7 @@
       "my_vig_on_schedule": true,
       "my_vig_scheduled_sum": 1.09,
       "my_vig_scheduled_outcomes": 6,
-      "vig_clock_f": 0.381,
+      "vig_clock_f": 0.384,
       "vig_clock_sport": "nfl_primetime",
       "livefair": {
         "info": {
@@ -363,19 +363,19 @@
             "spread_home": -10.5,
             "total": 36.5,
             "injury_rows": 10,
-            "ts": 1797895985.475277
+            "ts": 1797896115.906796
           },
           "bovada": {
             "p_home": 0.825,
             "spread_home": -10.5,
             "total": 37.0,
-            "ts": 1797895985.475277
+            "ts": 1797896115.906796
           },
           "stale": {
             "stale": false,
             "was": false,
-            "unchanged_s": 1128,
-            "need_s": 900.0,
+            "unchanged_s": 1215,
+            "need_s": 240.0,
             "moved": {
               "bovada": 0.0046
             },
@@ -385,14 +385,16 @@
           "field_posted": 2266.0
         },
         "backup_active": false,
-        "last_trigger_ts": 1797887830.11277,
+        "last_trigger_ts": 1797896115.906796,
         "trigger_reasons": [
+          "inactives checkpoint T-100 (official inactives post about T-90)",
           "ESPN injury report changed (KC +1/-1, NE +1/-1)",
-          "ESPN injury report changed (KC +1/-1)",
           "ESPN injury report changed (KC +1/-1)"
         ],
         "stale": false,
-        "inactives_checkpoints_done": []
+        "inactives_checkpoints_done": [
+          "100"
+        ]
       },
       "game_clock": null
     }
