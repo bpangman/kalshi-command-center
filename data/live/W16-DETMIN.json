@@ -1,6 +1,6 @@
 {
   "key": "W16-DETMIN",
-  "generated_at": "2026-12-21T00:50:20.808129Z",
+  "generated_at": "2026-12-21T00:51:32.135221Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -15,7 +15,7 @@
         "exposure": -152.63,
         "exposure_text": "-$153",
         "move": "Holding",
-        "when": "no move planned until the even-done check at 6:50pm CT",
+        "when": "no move planned until paid balancing starts at 7:00pm CT",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-21T00:15:53Z"
@@ -106,7 +106,6 @@
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
           "Paid balancing starts 7:00pm CT: worst line to -$150 by 7:15pm CT, up to $100.",
-          "At 6:50pm CT, if worst line is -$150 or better, paid balancing stops.",
           "Kickoff 7:20pm CT: the in-game engine takes over."
         ]
       },
@@ -118,11 +117,6 @@
       }
     ],
     "next_steps": [
-      {
-        "at": "2026-12-21T00:50:00Z",
-        "label": "Even-done check",
-        "detail": "Paid balancing stops if worst line is -$150 or better."
-      },
       {
         "at": "2026-12-21T01:00:00Z",
         "label": "Paid balancing starts",
@@ -185,38 +179,9 @@
       }
     ],
     "book": "W16-DETMIN",
-    "ts": "2026-12-21T00:49:23Z"
+    "ts": "2026-12-21T00:51:24Z"
   },
   "posts": [
-    {
-      "id": "1797645386882-2f07b8",
-      "ts": "2026-12-19T01:56:26Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,258 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797645928837-392580",
-      "ts": "2026-12-19T02:05:28Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nMIN 1-6: +51 (+0.2% of bankroll)\nMIN 7-14: +15 (+0.1% of bankroll)\nMIN 15+: +51 (+0.2% of bankroll)\nDET 1-6: +51 (+0.2% of bankroll)\nDET 7-14: -306 (-1.4% of bankroll)\nDET 15+: +51 (+0.2% of bankroll)\nCollected $51 premium ($0 fees) | Paper margin over fair $3 (not realized until settlement)\nheld / resting\nMIN 1-6: 0 / 601\nMIN 7-14: 36 / 605\nMIN 15+: 0 / 900\nDET 1-6: 0 / 609\nDET 7-14: 357 / 543\nDET 15+: 0 / 1000\nPosted book 1.10 | Sold avg 1.091 | Worst now -197 | Cash free $2500\nAnchor age 0s | Last fill 7221s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1797646289538-47e713",
-      "ts": "2026-12-19T02:11:29Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,258 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797647192548-333635",
       "ts": "2026-12-19T02:26:32Z",
@@ -3507,6 +3472,45 @@
         "contracts": 91.0,
         "rows": 2
       }
+    },
+    {
+      "id": "1797814223652-6afd74",
+      "ts": "2026-12-21T00:48:22Z",
+      "book": "W16-DETMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 5: MIN by 15+ x5 at 20c. Worst line -$153.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 5.0,
+        "fills": [
+          {
+            "side": "MIN by 15+",
+            "price": 0.2,
+            "qty": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1797814284034-392c07",
+      "ts": "2026-12-21T00:51:24Z",
+      "book": "W16-DETMIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$153, goal -$150. Next: Paid balancing starts, 7:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1797814290569-6795e2",
+      "ts": "2026-12-21T00:51:30Z",
+      "book": "W16-DETMIN",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nMIN 1-6: -87 (-0.4% of bankroll)\nMIN 7-14: -122 (-0.6% of bankroll)\nMIN 15+: +503 (+2.3% of bankroll)\nDET 1-6: -64 (-0.3% of bankroll)\nDET 7-14: -124 (-0.6% of bankroll)\nDET 15+: -141 (-0.6% of bankroll)\nCollected $507 premium ($0 fees) | Paper margin over fair $24 (not realized until settlement)\nEvent: MIN 7-14: MIN 0-0, Q0 0:00; DET 7-14: DET 0-0, Q0 0:00\nheld / resting\nMIN 1-6: 594 / 51\nMIN 7-14: 630 / 2\nMIN 15+: 5 / 804\nDET 1-6: 572 / 76\nDET 7-14: 631 / 3\nDET 15+: 648 / 2\nPosted book 1.10 | Sold avg 1.039 | Worst now -107 | Cash free $2500\nAnchor age 0s | Last fill 21s ago",
+      "severity": "info"
     }
   ],
   "audits": [
