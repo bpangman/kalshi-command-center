@@ -1,128 +1,47 @@
 {
   "key": "W16-DETMIN",
-  "generated_at": "2026-12-21T01:16:45.762263Z",
+  "generated_at": "2026-12-21T01:17:56.311526Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:20pm CT. Worst line -$53.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$53.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "DET by 15+",
-        "resting": "2 @ 9c",
-        "exposure": -52.9,
-        "exposure_text": "-$53",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:20pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-21T00:15:53Z"
-      },
-      {
-        "side": "DET by 7-14",
-        "resting": "66 @ 12-15c",
-        "exposure": -50.9,
-        "exposure_text": "-$51",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-21T01:00:02Z"
-      },
-      {
-        "side": "MIN by 1-6",
-        "resting": "2 @ 25-26c",
-        "exposure": -48.28,
-        "exposure_text": "-$48",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-21T01:05:33Z"
-      },
-      {
-        "side": "MIN by 7-14",
-        "resting": "18 @ 22-24c",
-        "exposure": -34.75,
-        "exposure_text": "-$35",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-21T00:28:22Z"
-      },
-      {
-        "side": "DET by 1-6",
-        "resting": "51 @ 19-20c",
-        "exposure": -1.8,
-        "exposure_text": "-$2",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-21T00:59:18Z"
-      },
-      {
-        "side": "MIN by 15+",
-        "resting": "474 @ 21-22c",
-        "exposure": 246.17,
-        "exposure_text": "+$246",
-        "move": "Step price down 1c (21c to 20c)",
-        "when": "if no fill by 7:23pm CT (FILLFAIR: 10 min with no fill)",
-        "at": "2026-12-21T01:23:26Z",
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-21T01:13:26Z",
-        "lag_note": "Steps to 20c if no fill by 7:23pm CT."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:20pm CT. Sold 3,513, 613 resting. Worst line -$53 (goal -$150)."
+          "In game (Ingame). Sold 3,513, 613 resting. Worst line -$53. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): MIN by 15+.",
-          "MIN by 15+: 299 behind. Steps to 20c if no fill by 7:23pm CT.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$53 is better than -$150.",
-          "Batches used: 5 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$53; spent $0 of $100.",
-          "Kickoff 7:20pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-21T01:20:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "DET by 1-6",
@@ -130,7 +49,7 @@
         "resting": 51.0,
         "target": null,
         "status": "even",
-        "price": 0.19
+        "price": null
       },
       {
         "label": "DET by 7-14",
@@ -138,7 +57,7 @@
         "resting": 66.0,
         "target": null,
         "status": "even",
-        "price": 0.12
+        "price": null
       },
       {
         "label": "DET by 15+",
@@ -146,7 +65,7 @@
         "resting": 2.0,
         "target": null,
         "status": "even",
-        "price": 0.09
+        "price": null
       },
       {
         "label": "MIN by 1-6",
@@ -154,7 +73,7 @@
         "resting": 2.0,
         "target": null,
         "status": "even",
-        "price": 0.25
+        "price": null
       },
       {
         "label": "MIN by 7-14",
@@ -162,70 +81,29 @@
         "resting": 18.0,
         "target": null,
         "status": "even",
-        "price": 0.22
+        "price": null
       },
       {
         "label": "MIN by 15+",
         "held": 348.9,
         "resting": 474.1,
         "target": null,
-        "status": "lagging",
-        "price": 0.21
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W16-DETMIN",
-    "ts": "2026-12-21T01:16:29Z"
+    "ts": "2026-12-21T01:17:29Z"
   },
   "posts": [
-    {
-      "id": "1797664078397-329b51",
-      "ts": "2026-12-19T07:07:58Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nMIN 1-6: +51 (+0.2% of bankroll)\nMIN 7-14: +15 (+0.1% of bankroll)\nMIN 15+: +51 (+0.2% of bankroll)\nDET 1-6: +51 (+0.2% of bankroll)\nDET 7-14: -306 (-1.4% of bankroll)\nDET 15+: +51 (+0.2% of bankroll)\nCollected $51 premium ($0 fees) | Paper margin over fair $7 (not realized until settlement)\nheld / resting\nMIN 1-6: 0 / 601\nMIN 7-14: 36 / 605\nMIN 15+: 0 / 900\nDET 1-6: 0 / 609\nDET 7-14: 357 / 543\nDET 15+: 0 / 1000\nPosted book 1.10 | Sold avg 1.091 | Worst now -197 | Cash free $2500\nAnchor age 0s | Last fill 25369s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1797664378702-998995",
-      "ts": "2026-12-19T07:12:58Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,258 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797665284079-8930a6",
-      "ts": "2026-12-19T07:28:04Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,258 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797666189797-fb7a8e",
-      "ts": "2026-12-19T07:43:09Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,258 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797667094748-a959d7",
-      "ts": "2026-12-19T07:58:14Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,258 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797667739935-1e0319",
       "ts": "2026-12-19T08:08:59Z",
@@ -3592,18 +3470,58 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797815849945-8bc672",
+      "ts": "2026-12-21T01:17:10Z",
+      "book": "W16-DETMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -52.90, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1797815849948-67aa0c",
+      "ts": "2026-12-21T01:17:29Z",
+      "book": "W16-DETMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1797815849948-ded865",
+      "ts": "2026-12-21T01:17:29Z",
+      "book": "W16-DETMIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$53.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
+    },
+    {
+      "id": "1797815869981-df6cf4",
+      "ts": "2026-12-21T01:17:33Z",
+      "book": "W16-DETMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: floor-only trim KXNFLWINMARGIN-26DEC20DETMIN-MIN15PLUS: held floor -103, resting 474 -> cap 441, trimmed 33 hi",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1797815874792-e9589a",
+      "ts": "2026-12-21T01:17:54Z",
+      "book": "W16-DETMIN",
+      "kind": "text",
+      "source": "bot",
+      "text": "Comeback mode: DET now 41%",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1797739099262-eb7318",
-      "ts": "2026-12-20T03:58:19Z",
-      "book": "W16-DETMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W16-DETMIN): held worst -300.21 (backstop -300) or lagging gap 357 (batch-ahead cap None) for 60+ min. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1797740923215-c1022e",
       "ts": "2026-12-20T04:28:43Z",
@@ -4493,6 +4411,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+158 on MIN 15+ @ 0.21 (maker)\nworst outcome now -106\nheld 643/630/349/597/646/648\nIf the game ends... you make\nMIN 1-6: -48 (-0.2% of bankroll)\nMIN 7-14: -35 (-0.2% of bankroll)\nMIN 15+: +246 (+1.1% of bankroll)\nDET 1-6: -2 (-0.0% of bankroll)\nDET 7-14: -51 (-0.2% of bankroll)\nDET 15+: -53 (-0.2% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797815830800-447e14",
+      "ts": "2026-12-21T01:17:10Z",
+      "book": "W16-DETMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nMIN 1-6: -48 (-0.2% of bankroll)\nMIN 7-14: -35 (-0.2% of bankroll)\nMIN 15+: +246 (+1.1% of bankroll)\nDET 1-6: -2 (-0.0% of bankroll)\nDET 7-14: -51 (-0.2% of bankroll)\nDET 15+: -53 (-0.2% of bankroll)",
       "severity": "warn"
     }
   ]
