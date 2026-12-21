@@ -1,6 +1,6 @@
 {
   "key": "W16-DETMIN",
-  "generated_at": "2026-12-21T02:44:15.337268Z",
+  "generated_at": "2026-12-21T02:45:28.286655Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,146, 520 resting. Worst line -$31. Game 50% done."
+          "In game (Ingame). Sold 5,146, 522 resting. Worst line -$31. Game 50% done."
         ]
       },
       {
@@ -46,7 +46,7 @@
       {
         "label": "DET by 1-6",
         "held": 927.1,
-        "resting": 13.0,
+        "resting": 49.0,
         "target": null,
         "status": "even",
         "price": null
@@ -70,7 +70,7 @@
       {
         "label": "MIN by 1-6",
         "held": 976.4,
-        "resting": 8.0,
+        "resting": 0.0,
         "target": null,
         "status": "even",
         "price": null
@@ -78,7 +78,7 @@
       {
         "label": "MIN by 7-14",
         "held": 946.1,
-        "resting": 66.0,
+        "resting": 40.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W16-DETMIN",
-    "ts": "2026-12-21T02:43:48Z"
+    "ts": "2026-12-21T02:44:48Z"
   },
   "posts": [
-    {
-      "id": "1797693594151-d24141",
-      "ts": "2026-12-19T15:19:54Z",
-      "book": "W16-DETMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,226 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797694497836-03784b",
       "ts": "2026-12-19T15:34:57Z",
@@ -3979,18 +3969,29 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797821088218-087f12",
+      "ts": "2026-12-21T02:42:35Z",
+      "book": "W16-DETMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 5: MIN by 7-14 x5 at 22c. Worst line -$31.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 5.0,
+        "fills": [
+          {
+            "side": "MIN by 7-14",
+            "price": 0.22,
+            "qty": 5.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797748224105-fa7270",
-      "ts": "2026-12-20T06:30:24Z",
-      "book": "W16-DETMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W16-DETMIN): held worst -531.43 (backstop -300) or lagging gap 630 (batch-ahead cap None) for 60+ min. Check the command center.",
-      "severity": "warn"
-    },
     {
       "id": "1797749498550-6d6360",
       "ts": "2026-12-20T06:51:38Z",
@@ -4880,6 +4881,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+8 on MIN 1-6 @ 0.28 (maker)\n+13 on MIN 7-14 @ 0.20 (maker)\nworst outcome now -0\nheld 969/937/852/902/796/648\nIf the game ends... you make\nMIN 1-6: -35 (-0.2% of bankroll)\nMIN 7-14: -2 (-0.0% of bankroll)\nMIN 15+: +82 (+0.4% of bankroll)\nDET 1-6: +32 (+0.1% of bankroll)\nDET 7-14: +138 (+0.6% of bankroll)\nDET 15+: +286 (+1.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797821084400-7b71f9",
+      "ts": "2026-12-21T02:44:44Z",
+      "book": "W16-DETMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+11 on DET 1-6 @ 0.27 (maker)\n+5 on MIN 7-14 @ 0.22 (maker)\nworst outcome now +49\nheld 976/946/852/927/796/648\nIf the game ends... you make\nMIN 1-6: -31 (-0.1% of bankroll)\nMIN 7-14: -1 (-0.0% of bankroll)\nMIN 15+: +93 (+0.4% of bankroll)\nDET 1-6: +18 (+0.1% of bankroll)\nDET 7-14: +149 (+0.7% of bankroll)\nDET 15+: +297 (+1.4% of bankroll)",
       "severity": "warn"
     }
   ]
