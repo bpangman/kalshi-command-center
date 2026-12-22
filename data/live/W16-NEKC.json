@@ -1,6 +1,6 @@
 {
   "key": "W16-NEKC",
-  "generated_at": "2026-12-22T00:27:35.131117Z",
+  "generated_at": "2026-12-22T00:28:42.295336Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -47,11 +47,13 @@
         "resting": "328 @ 41-42c",
         "exposure": 90.86,
         "exposure_text": "+$91",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-22T00:55:00Z",
+        "move": "Step price down 1c (41c to 40c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-22T00:28:17Z",
         "stuck": false,
-        "last_fill": "2026-12-21T22:47:02Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-21T22:47:02Z",
+        "lag_note": "Steps to 40c at the next check."
       },
       {
         "side": "NE by 15+",
@@ -62,18 +64,22 @@
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-22T00:55:00Z",
         "stuck": false,
-        "last_fill": "2026-12-21T23:14:00Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-21T23:14:00Z",
+        "lag_note": "Price 3c matches the crowd."
       },
       {
         "side": "KC by 1-6",
-        "resting": "430 @ 21-23c",
+        "resting": "455 @ 20-23c",
         "exposure": 215.56,
         "exposure_text": "+$216",
         "move": "Paid balancing (trickle)",
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2026-12-22T00:55:00Z",
         "stuck": false,
-        "last_fill": "2026-12-21T22:39:38Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-21T22:39:38Z",
+        "lag_note": "Price 20c matches the crowd."
       }
     ],
     "sections": [
@@ -86,7 +92,10 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): KC by 1-6, KC by 15+, NE by 15+.",
+          "KC by 1-6: 393 behind. Price 20c matches the crowd.",
+          "NE by 15+: 334 behind. Price 3c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -136,7 +145,7 @@
         "held": 447.3,
         "resting": 430.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.21
       },
       {
@@ -152,7 +161,7 @@
         "held": 572.0,
         "resting": 328.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.41
       },
       {
@@ -176,24 +185,14 @@
         "held": 506.0,
         "resting": 304.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.03
       }
     ],
     "book": "W16-NEKC",
-    "ts": "2026-12-22T00:27:16Z"
+    "ts": "2026-12-22T00:28:17Z"
   },
   "posts": [
-    {
-      "id": "1797761621445-32012f",
-      "ts": "2026-12-20T10:13:41Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,723 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797762526520-49b17d",
       "ts": "2026-12-20T10:28:46Z",
@@ -3904,6 +3903,16 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797899297114-003c74",
+      "ts": "2026-12-22T00:28:17Z",
+      "book": "W16-NEKC",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$177, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
