@@ -1,10 +1,10 @@
 {
   "key": "W16-NEKC",
-  "generated_at": "2026-12-22T02:35:40.424013Z",
+  "generated_at": "2026-12-22T02:36:53.465807Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$36.",
+    "headline": "In game (Ingame). Worst line -$30.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 6,743, 737 resting. Worst line -$36. Game 49% done."
+          "In game (Ingame). Sold 6,794, 728 resting. Worst line -$30. Game 50% done."
         ]
       },
       {
@@ -46,7 +46,7 @@
       {
         "label": "KC by 1-6",
         "held": 1265.3,
-        "resting": 0.0,
+        "resting": 13.0,
         "target": null,
         "status": "even",
         "price": null
@@ -54,7 +54,7 @@
       {
         "label": "KC by 7-14",
         "held": 1255.0,
-        "resting": 0.0,
+        "resting": 17.0,
         "target": null,
         "status": "even",
         "price": null
@@ -69,16 +69,16 @@
       },
       {
         "label": "NE by 1-6",
-        "held": 1245.5,
-        "resting": 71.5,
+        "held": 1259.9,
+        "resting": 69.1,
         "target": null,
         "status": "even",
         "price": null
       },
       {
         "label": "NE by 7-14",
-        "held": 844.3,
-        "resting": 414.5,
+        "held": 880.8,
+        "resting": 378.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,23 +101,9 @@
       }
     ],
     "book": "W16-NEKC",
-    "ts": "2026-12-22T02:34:41Z"
+    "ts": "2026-12-22T02:36:41Z"
   },
   "posts": [
-    {
-      "id": "1797804404206-58b705",
-      "ts": "2026-12-20T22:04:36Z",
-      "book": "W16-NEKC",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Posted 219 (FIELD far-bucket row (all-fill): NE by 15+ x219 at 4c.",
-      "severity": "info",
-      "title": "Orders posted",
-      "data": {
-        "contracts": 219.0,
-        "rows": 1
-      }
-    },
     {
       "id": "1797804858621-baf955",
       "ts": "2026-12-20T22:14:18Z",
@@ -4248,18 +4234,39 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797906941550-6f6a52",
+      "ts": "2026-12-22T02:34:39Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 71: NE by 1-6 x26 at 18c, NE by 7-14 x23 at 8c, NE by 1-6 x22 at 16c. Worst line -$36.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 71.0,
+        "fills": [
+          {
+            "side": "NE by 1-6",
+            "price": 0.18,
+            "qty": 26.0
+          },
+          {
+            "side": "NE by 7-14",
+            "price": 0.08,
+            "qty": 23.0
+          },
+          {
+            "side": "NE by 1-6",
+            "price": 0.16,
+            "qty": 22.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797799678469-eb8cec",
-      "ts": "2026-12-20T20:47:58Z",
-      "book": "W16-NEKC",
-      "kind": "audit",
-      "source": "bot",
-      "text": "+3 on KC 7-14 @ 0.26 (maker)\nworst outcome now -124\nheld 0/52/0/415/6/0\nIf the game ends... you make\nKC 1-6: +48 (+0.2% of bankroll)\nKC 7-14: -3 (-0.0% of bankroll)\nKC 15+: +48 (+0.2% of bankroll)\nNE 1-6: -367 (-1.5% of bankroll)\nNE 7-14: +42 (+0.2% of bankroll)\nNE 15+: +48 (+0.2% of bankroll)",
-      "severity": "warn"
-    },
     {
       "id": "1797799725751-7e20ad",
       "ts": "2026-12-20T20:48:45Z",
@@ -5149,6 +5156,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+3 on NE 1-6 @ 0.14 (maker)\n+83 on NE 1-6 @ 0.16 (maker)\n+23 on NE 7-14 @ 0.08 (maker)\nworst outcome now +41\nheld 1265/1255/1323/1219/844/810\nIf the game ends... you make\nKC 1-6: +17 (+0.1% of bankroll)\nKC 7-14: +27 (+0.1% of bankroll)\nKC 15+: -41 (-0.2% of bankroll)\nNE 1-6: +63 (+0.3% of bankroll)\nNE 7-14: +438 (+1.8% of bankroll)\nNE 15+: +472 (+2.0% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1797906970793-1f6846",
+      "ts": "2026-12-22T02:36:10Z",
+      "book": "W16-NEKC",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Back: W16-NEKC - Kansas City by 1 to 6 is posting again.",
       "severity": "warn"
     }
   ]
