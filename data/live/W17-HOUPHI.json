@@ -1,72 +1,73 @@
 {
   "key": "W17-HOUPHI",
-  "generated_at": "2026-12-22T03:19:48.008964Z",
+  "generated_at": "2026-12-22T03:20:58.286428Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Thu 7:15pm CT. Worst line $0, goal -$150.",
+    "headline": "Building toward kickoff Thu 7:15pm CT. Worst line -$5, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
     "moves": [
       {
-        "side": "HOU by 1-6",
-        "resting": "618 @ 24-38c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
+        "side": "PHI by 1-6",
+        "resting": "553 @ 15-33c",
+        "exposure": -4.81,
+        "exposure_text": "-$5",
         "move": "Holding",
         "when": "no move planned until the even-done check at Thu 6:45pm CT",
         "at": null,
+        "stuck": false,
+        "last_fill": "2026-12-22T03:18:36Z"
+      },
+      {
+        "side": "HOU by 1-6",
+        "resting": "618 @ 24-38c",
+        "exposure": 0.85,
+        "exposure_text": "+$1",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-25T00:55:00Z",
         "stuck": false
       },
       {
         "side": "HOU by 15+",
         "resting": "900 @ 29-30c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "exposure": 0.85,
+        "exposure_text": "+$1",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-25T00:55:00Z",
         "stuck": false
       },
       {
         "side": "HOU by 7-14",
         "resting": "635 @ 27-36c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
-        "stuck": false
-      },
-      {
-        "side": "PHI by 1-6",
-        "resting": "559 @ 15-33c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "exposure": 0.85,
+        "exposure_text": "+$1",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-25T00:55:00Z",
         "stuck": false
       },
       {
         "side": "PHI by 15+",
         "resting": "650 @ 5-6c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "exposure": 0.85,
+        "exposure_text": "+$1",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-25T00:55:00Z",
         "stuck": false
       },
       {
         "side": "PHI by 7-14",
         "resting": "900 @ 8-9c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Thu 6:45pm CT",
-        "at": null,
+        "exposure": 0.85,
+        "exposure_text": "+$1",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Thu 6:55pm CT, up to $100 in all",
+        "at": "2026-12-25T00:55:00Z",
         "stuck": false
       }
     ],
@@ -74,7 +75,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Thu 7:15pm CT. Sold 0, 4,262 resting. Worst line $0 (goal -$150)."
+          "Pregame build, kickoff Thu 7:15pm CT. Sold 6, 4,256 resting. Worst line -$5 (goal -$150)."
         ]
       },
       {
@@ -87,7 +88,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line $0 is better than -$200.",
+          "Gate open: worst line -$5 is better than -$200.",
           "Batches used: 3 (max 3 per side)."
         ]
       },
@@ -151,8 +152,8 @@
       },
       {
         "label": "PHI by 1-6",
-        "held": 0.0,
-        "resting": 559.0,
+        "held": 5.7,
+        "resting": 553.3,
         "target": null,
         "status": "even",
         "price": 0.15
@@ -175,7 +176,7 @@
       }
     ],
     "book": "W17-HOUPHI",
-    "ts": "2026-12-22T03:18:49Z"
+    "ts": "2026-12-22T03:20:49Z"
   },
   "posts": [
     {
@@ -307,6 +308,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1797909632427-c90f88",
+      "ts": "2026-12-22T03:20:32Z",
+      "book": "W17-HOUPHI",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+6 on PHI 1-6 @ 0.15 (maker)\nworst outcome now -65\nheld 6/0/0/0/0/0\nIf the game ends... you make\nPHI 1-6: -5 (-0.0% of bankroll)\nPHI 7-14: +1 (+0.0% of bankroll)\nPHI 15+: +1 (+0.0% of bankroll)\nHOU 1-6: +1 (+0.0% of bankroll)\nHOU 7-14: +1 (+0.0% of bankroll)\nHOU 15+: +1 (+0.0% of bankroll)",
       "severity": "warn"
     }
   ]
