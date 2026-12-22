@@ -1,12 +1,12 @@
 {
   "key": "W16-NEKC",
-  "generated_at": "2026-12-22T00:54:47.688784Z",
+  "generated_at": "2026-12-22T00:55:56.652876Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:15pm CT. Worst line -$166, goal -$150.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "Final tightening",
+    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$166.",
+    "confidence": "medium",
+    "confidence_note": "Timers are set, but reaching -$150 depends on the crowd.",
     "checks_every_s": 20,
     "moves": [
       {
@@ -15,7 +15,7 @@
         "exposure": -166.03,
         "exposure_text": "-$166",
         "move": "Holding",
-        "when": "no move planned until paid balancing starts at 6:55pm CT",
+        "when": "no move planned until kickoff at 7:15pm CT",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-22T00:42:56Z"
@@ -26,7 +26,7 @@
         "exposure": -166.03,
         "exposure_text": "-$166",
         "move": "Holding",
-        "when": "no move planned until paid balancing starts at 6:55pm CT",
+        "when": "no move planned until kickoff at 7:15pm CT",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-21T22:16:26Z"
@@ -36,11 +36,13 @@
         "resting": "122 @ 6-8c",
         "exposure": -44.03,
         "exposure_text": "-$44",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-22T00:55:00Z",
+        "move": "Hold price at 6c",
+        "when": "crowd pays 6c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-21T23:08:29Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-21T23:08:29Z",
+        "lag_note": "Price 6c matches the crowd."
       },
       {
         "side": "KC by 15+",
@@ -49,9 +51,9 @@
         "exposure_text": "+$102",
         "move": "Step price down 1c (41c to 40c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-22T00:54:21Z",
+        "at": "2026-12-22T00:55:21Z",
         "stuck": false,
-        "also": "Also: paid balancing starts at the next check",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-21T22:47:02Z",
         "lag_note": "Steps to 40c at the next check."
       },
@@ -60,11 +62,11 @@
         "resting": "304 @ 3-4c",
         "exposure": 167.97,
         "exposure_text": "+$168",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-22T00:55:00Z",
+        "move": "Hold price at 3c",
+        "when": "crowd pays 3c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-21T23:14:00Z",
         "lag_note": "Price 3c matches the crowd."
       },
@@ -73,11 +75,11 @@
         "resting": "392 @ 20-23c",
         "exposure": 226.67,
         "exposure_text": "+$227",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-22T00:55:00Z",
+        "move": "Hold price at 20c",
+        "when": "crowd pays 20c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-21T22:39:38Z",
         "lag_note": "Price 20c matches the crowd."
       }
@@ -86,13 +88,13 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 3,923, 1,086 resting. Worst line -$166 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 3,923, 1,086 resting. Worst line -$166 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): KC by 1-6, KC by 15+, NE by 15+.",
+          "Lagging (150+ behind the leader): KC by 1-6, KC by 15+, NE by 7-14, NE by 15+.",
           "KC by 1-6: 393 behind. Price 20c matches the crowd.",
           "NE by 15+: 334 behind. Price 3c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
@@ -102,7 +104,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$166 is better than -$200.",
+          "Gate closed: batches wait for the worst line to reach -$166 (now -$166).",
           "Batches used: 21 (max 3 per side)."
         ]
       },
@@ -110,7 +112,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing starts 6:55pm CT: worst line to -$150 by 7:10pm CT, up to $100.",
+          "Paid balancing is running: plan -$166, worst line -$166; spent $5 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -171,7 +173,7 @@
         "held": 718.0,
         "resting": 122.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.06
       },
       {
@@ -184,108 +186,9 @@
       }
     ],
     "book": "W16-NEKC",
-    "ts": "2026-12-22T00:54:21Z"
+    "ts": "2026-12-22T00:55:21Z"
   },
   "posts": [
-    {
-      "id": "1797769758377-1e711b",
-      "ts": "2026-12-20T12:29:18Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,717 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797769878851-d88be4",
-      "ts": "2026-12-20T12:29:02Z",
-      "book": "W16-NEKC",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 6: KC by 7-14 x6 at 27c. Worst line -$370.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 6.0,
-        "fills": [
-          {
-            "side": "KC by 7-14",
-            "price": 0.27,
-            "qty": 6.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1797770662478-ed28a6",
-      "ts": "2026-12-20T12:44:22Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,717 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797771568013-274d04",
-      "ts": "2026-12-20T12:59:28Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,717 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797772216090-ff241d",
-      "ts": "2026-12-20T13:10:16Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nKC 1-6: +45 (+0.2% of bankroll)\nKC 7-14: +4 (+0.0% of bankroll)\nKC 15+: +45 (+0.2% of bankroll)\nNE 1-6: -370 (-1.5% of bankroll)\nNE 7-14: +45 (+0.2% of bankroll)\nNE 15+: +45 (+0.2% of bankroll)\nCollected $45 premium ($0 fees) | Paper margin over fair $1 (not realized until settlement)\nheld / resting\nKC 1-6: 0 / 571\nKC 7-14: 42 / 621\nKC 15+: 0 / 900\nNE 1-6: 415 / 75\nNE 7-14: 0 / 900\nNE 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.074 | Worst now -102 | Cash free $2500\nAnchor age 0s | Last fill 2477s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1797772472309-53ade1",
-      "ts": "2026-12-20T13:14:32Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,717 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797773356249-169e04",
-      "ts": "2026-12-20T13:27:04Z",
-      "book": "W16-NEKC",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 6: NE by 7-14 x6 at 6c. Worst line -$370.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 6.0,
-        "fills": [
-          {
-            "side": "NE by 7-14",
-            "price": 0.06,
-            "qty": 6.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "1797774141764-8b6087",
-      "ts": "2026-12-20T13:42:21Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,711 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797775045498-98091b",
       "ts": "2026-12-20T13:57:25Z",
@@ -3931,18 +3834,87 @@
       "source": "bot",
       "text": "Inactivity on W16-NEKC: 0 orders posted in 10 min while the market traded 10870 contracts. Cause: no specific cause could be identified.",
       "severity": "info"
+    },
+    {
+      "id": "1797900916967-8e70ea",
+      "ts": "2026-12-22T00:55:16Z",
+      "book": "W16-NEKC",
+      "kind": "text",
+      "source": "bot",
+      "text": "Entering the game -166 on any KC win; NE buckets -166; no buyback by rule",
+      "severity": "info"
+    },
+    {
+      "id": "1797900916972-381906",
+      "ts": "2026-12-22T00:55:16Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "trickle",
+      "text": "W16-NEKC: selling 182 KC 15+ at 37c + 58 NE 7-14 at 5c into the crowd's bid (about $5) to cut the worst case from -$166 to -$99, a paid sale under fair value. Reply in Claude if you want it stopped.",
+      "severity": "critical"
+    },
+    {
+      "id": "1797900921841-772c03",
+      "ts": "2026-12-22T00:55:16Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Paid balancing started. Worst line -$166; goal -$150 by 7:10pm CT.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1797900921842-090655",
+      "ts": "2026-12-22T00:55:17Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balancing: sold 182 KC by 15+ at the bid 37c. Worst line -$166. Cost $5.13.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1797900921842-de505f",
+      "ts": "2026-12-22T00:55:17Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balancing: sold 58 NE by 7-14 at the bid 5c. Worst line -$166. Cost $0.20.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1797900921849-3258bf",
+      "ts": "2026-12-22T00:55:21Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Pregame build to Final tightening.",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1797900921849-8a2f60",
+      "ts": "2026-12-22T00:55:21Z",
+      "book": "W16-NEKC",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:15pm CT. Worst line -$166. Next: Paid balancing starts, 6:55pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1797900941875-a0f3db",
+      "ts": "2026-12-22T00:55:37Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balanced enough: worst line -$99 beats the -$150 goal. Paid balancing is off.",
+      "severity": "info",
+      "title": "Even"
     }
   ],
   "audits": [
-    {
-      "id": "1797777813266-cce731",
-      "ts": "2026-12-20T14:43:33Z",
-      "book": "W16-NEKC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W16-NEKC): worst -369.51 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1797779637248-4b16a4",
       "ts": "2026-12-20T15:13:57Z",
@@ -4832,6 +4804,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W16-NEKC - Kansas City by 7 to 14 has had no resting orders for at least 10 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1797900937804-fef6e3",
+      "ts": "2026-12-22T00:55:37Z",
+      "book": "W16-NEKC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Lopsided: KC 7-14 worst outcome -71\nIf the game ends... you make\nKC 1-6: +294 (+1.2% of bankroll)\nKC 7-14: -99 (-0.4% of bankroll)\nKC 15+: -13 (-0.1% of bankroll)\nNE 1-6: -99 (-0.4% of bankroll)\nNE 7-14: -35 (-0.1% of bankroll)\nNE 15+: +235 (+1.0% of bankroll)",
       "severity": "warn"
     }
   ]
