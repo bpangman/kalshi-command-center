@@ -1,10 +1,10 @@
 {
   "key": "W16-NEKC",
-  "generated_at": "2026-12-22T02:45:16.032477Z",
+  "generated_at": "2026-12-22T02:46:27.228141Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$23.",
+    "headline": "In game (Ingame). Worst line -$20.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 6,862, 1,062 resting. Worst line -$23. Game 50% done."
+          "In game (Ingame). Sold 6,877, 639 resting. Worst line -$20. Game 50% done."
         ]
       },
       {
@@ -54,7 +54,7 @@
       {
         "label": "KC by 7-14",
         "held": 1270.0,
-        "resting": 53.0,
+        "resting": 2.0,
         "target": null,
         "status": "even",
         "price": null
@@ -69,8 +69,8 @@
       },
       {
         "label": "NE by 1-6",
-        "held": 1259.9,
-        "resting": 63.0,
+        "held": 1274.9,
+        "resting": 48.0,
         "target": null,
         "status": "even",
         "price": null
@@ -78,7 +78,7 @@
       {
         "label": "NE by 7-14",
         "held": 934.0,
-        "resting": 389.0,
+        "resting": 19.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "NE by 15+",
         "held": 810.0,
-        "resting": 500.0,
+        "resting": 513.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W16-NEKC",
-    "ts": "2026-12-22T02:44:42Z"
+    "ts": "2026-12-22T02:45:43Z"
   },
   "posts": [
-    {
-      "id": "1797806090983-2f9e70",
-      "ts": "2026-12-20T22:34:50Z",
-      "book": "W16-NEKC",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 2,105 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797806994115-8497a4",
       "ts": "2026-12-20T22:49:54Z",
@@ -4310,18 +4300,34 @@
           }
         ]
       }
+    },
+    {
+      "id": "1797907523037-92b287",
+      "ts": "2026-12-22T02:44:54Z",
+      "book": "W16-NEKC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 53: NE by 7-14 x38 at 5c, NE by 1-6 x15 at 17c. Worst line -$20.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 53.0,
+        "fills": [
+          {
+            "side": "NE by 7-14",
+            "price": 0.05,
+            "qty": 38.0
+          },
+          {
+            "side": "NE by 1-6",
+            "price": 0.17,
+            "qty": 15.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797801553825-b84073",
-      "ts": "2026-12-20T21:19:13Z",
-      "book": "W16-NEKC",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W16-NEKC): worst -366.91 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1797802242295-6e33b4",
       "ts": "2026-12-20T21:30:42Z",
@@ -5211,6 +5217,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1797907557972-d355f2",
+      "ts": "2026-12-22T02:45:57Z",
+      "book": "W16-NEKC",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+9 on KC 7-14 @ 0.32 (maker)\n+16 on NE 7-14 @ 0.06 (maker)\n+38 on NE 7-14 @ 0.05 (maker)\n+15 on NE 1-6 @ 0.17 (maker)\nworst outcome now +52\nheld 1265/1270/1323/1275/934/810\nIf the game ends... you make\nKC 1-6: +37 (+0.2% of bankroll)\nKC 7-14: +33 (+0.1% of bankroll)\nKC 15+: -20 (-0.1% of bankroll)\nNE 1-6: +28 (+0.1% of bankroll)\nNE 7-14: +369 (+1.5% of bankroll)\nNE 15+: +493 (+2.1% of bankroll)",
       "severity": "warn"
     }
   ]
