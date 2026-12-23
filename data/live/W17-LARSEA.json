@@ -1,72 +1,73 @@
 {
   "key": "W17-LARSEA",
-  "generated_at": "2026-12-23T15:36:20.896145Z",
+  "generated_at": "2026-12-23T15:37:39.677905Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Fri 7:15pm CT. Worst line $0, goal -$150.",
+    "headline": "Building toward kickoff Fri 7:15pm CT. Worst line -$58, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
     "moves": [
       {
         "side": "LAR by 1-6",
-        "resting": "557 @ 19-20c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
+        "resting": "485 @ 19-20c",
+        "exposure": -58.32,
+        "exposure_text": "-$58",
         "move": "Holding",
         "when": "no move planned until the even-done check at Fri 6:45pm CT",
         "at": null,
-        "stuck": false
+        "stuck": false,
+        "last_fill": "2026-12-23T15:35:22Z"
       },
       {
         "side": "LAR by 15+",
         "resting": "650 @ 7-8c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Fri 6:45pm CT",
-        "at": null,
+        "exposure": 13.68,
+        "exposure_text": "+$14",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Fri 6:55pm CT, up to $100 in all",
+        "at": "2026-12-26T00:55:00Z",
         "stuck": false
       },
       {
         "side": "LAR by 7-14",
         "resting": "900 @ 13-14c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Fri 6:45pm CT",
-        "at": null,
+        "exposure": 13.68,
+        "exposure_text": "+$14",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Fri 6:55pm CT, up to $100 in all",
+        "at": "2026-12-26T00:55:00Z",
         "stuck": false
       },
       {
         "side": "SEA by 1-6",
         "resting": "610 @ 26-27c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Fri 6:45pm CT",
-        "at": null,
+        "exposure": 13.68,
+        "exposure_text": "+$14",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Fri 6:55pm CT, up to $100 in all",
+        "at": "2026-12-26T00:55:00Z",
         "stuck": false
       },
       {
         "side": "SEA by 15+",
         "resting": "900 @ 19-20c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Fri 6:45pm CT",
-        "at": null,
+        "exposure": 13.68,
+        "exposure_text": "+$14",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Fri 6:55pm CT, up to $100 in all",
+        "at": "2026-12-26T00:55:00Z",
         "stuck": false
       },
       {
         "side": "SEA by 7-14",
         "resting": "586 @ 23-24c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Fri 6:45pm CT",
-        "at": null,
+        "exposure": 13.68,
+        "exposure_text": "+$14",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Fri 6:55pm CT, up to $100 in all",
+        "at": "2026-12-26T00:55:00Z",
         "stuck": false
       }
     ],
@@ -74,7 +75,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Fri 7:15pm CT. Sold 0, 4,203 resting. Worst line $0 (goal -$150)."
+          "Pregame build, kickoff Fri 7:15pm CT. Sold 72, 4,131 resting. Worst line -$58 (goal -$150)."
         ]
       },
       {
@@ -87,7 +88,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line $0 is better than -$200.",
+          "Gate open: worst line -$58 is better than -$200.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -127,8 +128,8 @@
     "sides": [
       {
         "label": "LAR by 1-6",
-        "held": 0.0,
-        "resting": 557.0,
+        "held": 72.0,
+        "resting": 485.0,
         "target": null,
         "status": "even",
         "price": 0.19
@@ -175,7 +176,7 @@
       }
     ],
     "book": "W17-LARSEA",
-    "ts": "2026-12-23T15:35:32Z"
+    "ts": "2026-12-23T15:37:33Z"
   },
   "posts": [
     {
@@ -954,6 +955,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1798040246758-b47f8e",
+      "ts": "2026-12-23T15:37:26Z",
+      "book": "W17-LARSEA",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+72 on LAR 1-6 @ 0.19 (maker)\nworst outcome now -155\nheld 0/0/0/72/0/0\nIf the game ends... you make\nSEA 1-6: +14 (+0.1% of bankroll)\nSEA 7-14: +14 (+0.1% of bankroll)\nSEA 15+: +14 (+0.1% of bankroll)\nLAR 1-6: -58 (-0.3% of bankroll)\nLAR 7-14: +14 (+0.1% of bankroll)\nLAR 15+: +14 (+0.1% of bankroll)",
       "severity": "warn"
     }
   ]
