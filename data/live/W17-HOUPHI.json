@@ -1,13 +1,13 @@
 {
   "key": "W17-HOUPHI",
-  "generated_at": "2026-12-24T22:15:29.532490Z",
+  "generated_at": "2026-12-24T22:16:55.944781Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
     "headline": "Building toward kickoff 7:15pm CT. Worst line -$227, goal -$150.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
-    "checks_every_s": 60,
+    "confidence": "medium",
+    "confidence_note": "The bot is up, but something needs a look.",
+    "checks_every_s": 63,
     "moves": [
       {
         "side": "HOU by 7-14",
@@ -69,24 +69,28 @@
         "resting": "880 @ 28-30c",
         "exposure": 575.49,
         "exposure_text": "+$575",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-25T00:55:00Z",
+        "move": "Step price down 1c (28c to 27c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-24T22:16:00Z",
         "stuck": false,
-        "last_fill": "2026-12-24T13:35:08Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-24T13:35:08Z",
+        "lag_note": "Steps to 27c at the next check."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 3,575, 1,575 resting. Worst line -$227 (goal -$150)."
+          "Pregame build, kickoff 7:15pm CT. Sold 3,575, 1,575 resting. Worst line -$227 (goal -$150). Bot is slow (checks every 1m, set for 20s)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): HOU by 15+.",
+          "HOU by 15+: 803 behind. Steps to 27c at the next check.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -152,7 +156,7 @@
         "held": 20.2,
         "resting": 879.8,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.28
       },
       {
@@ -181,39 +185,9 @@
       }
     ],
     "book": "W17-HOUPHI",
-    "ts": "2026-12-24T22:14:59Z"
+    "ts": "2026-12-24T22:16:00Z"
   },
   "posts": [
-    {
-      "id": "1797987978896-867ed8",
-      "ts": "2026-12-23T01:06:18Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,703 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797988881670-1b6672",
-      "ts": "2026-12-23T01:21:21Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,703 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1797989785083-54f76b",
-      "ts": "2026-12-23T01:36:25Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,703 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1797990688115-6207f1",
       "ts": "2026-12-23T01:51:28Z",
@@ -3757,6 +3731,35 @@
         "contracts": 193.0,
         "rows": 1
       }
+    },
+    {
+      "id": "1798150535145-223b08",
+      "ts": "2026-12-24T22:15:35Z",
+      "book": "W17-HOUPHI",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nPHI 1-6: -175 (-1.1% of bankroll)\nPHI 7-14: -34 (-0.2% of bankroll)\nPHI 15+: +25 (+0.2% of bankroll)\nHOU 1-6: -165 (-1.0% of bankroll)\nHOU 7-14: -227 (-1.4% of bankroll)\nHOU 15+: +575 (+3.6% of bankroll)\nCollected $596 premium ($0 fees) | Paper margin over fair $32 (not realized until settlement)\nEvent: PHI 7-14: PHI 0-0, Q0 0:00; HOU 7-14: HOU 0-0, Q0 0:00\nheld / resting\nPHI 1-6: 771 / 52\nPHI 7-14: 630 / 270\nPHI 15+: 571 / 239\nHOU 1-6: 761 / 62\nHOU 7-14: 823 / 72\nHOU 15+: 20 / 880\nPosted book 1.31 | Sold avg 1.058 | Worst now +40 | Cash free $2500\nAnchor age 0s | Last fill 714s ago",
+      "severity": "info"
+    },
+    {
+      "id": "1798150540029-d68478",
+      "ts": "2026-12-24T22:15:35Z",
+      "book": "W17-HOUPHI",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Checkpoint: worst line -$227. Lagging: HOU by 15+.",
+      "severity": "info",
+      "title": "Checkpoint"
+    },
+    {
+      "id": "1798150560076-300494",
+      "ts": "2026-12-24T22:16:00Z",
+      "book": "W17-HOUPHI",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$227, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
