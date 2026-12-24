@@ -1,72 +1,73 @@
 {
   "key": "W17-CININD",
-  "generated_at": "2026-12-24T18:11:39.543504Z",
+  "generated_at": "2026-12-24T18:13:05.991450Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff Sat 3:30pm CT. Worst line $0, goal -$150.",
+    "headline": "Building toward kickoff Sat 3:30pm CT. Worst line -$6, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 60,
     "moves": [
       {
-        "side": "CIN by 1-6",
-        "resting": "578 @ 22-23c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
+        "side": "CIN by 15+",
+        "resting": "653 @ 32-33c",
+        "exposure": -5.52,
+        "exposure_text": "-$6",
         "move": "Holding",
         "when": "no move planned until the even-done check at Sat 3:00pm CT",
         "at": null,
-        "stuck": false
+        "stuck": false,
+        "last_fill": "2026-12-24T18:11:39Z"
       },
       {
-        "side": "CIN by 15+",
-        "resting": "661 @ 31-32c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Sat 3:00pm CT",
-        "at": null,
+        "side": "CIN by 1-6",
+        "resting": "578 @ 22-23c",
+        "exposure": 2.48,
+        "exposure_text": "+$2",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Sat 3:10pm CT, up to $100 in all",
+        "at": "2026-12-26T21:10:00Z",
         "stuck": false
       },
       {
         "side": "CIN by 7-14",
         "resting": "618 @ 27-28c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Sat 3:00pm CT",
-        "at": null,
+        "exposure": 2.48,
+        "exposure_text": "+$2",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Sat 3:10pm CT, up to $100 in all",
+        "at": "2026-12-26T21:10:00Z",
         "stuck": false
       },
       {
         "side": "IND by 1-6",
         "resting": "518 @ 13-14c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Sat 3:00pm CT",
-        "at": null,
+        "exposure": 2.48,
+        "exposure_text": "+$2",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Sat 3:10pm CT, up to $100 in all",
+        "at": "2026-12-26T21:10:00Z",
         "stuck": false
       },
       {
         "side": "IND by 15+",
         "resting": "478 @ 6-7c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Sat 3:00pm CT",
-        "at": null,
+        "exposure": 2.48,
+        "exposure_text": "+$2",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Sat 3:10pm CT, up to $100 in all",
+        "at": "2026-12-26T21:10:00Z",
         "stuck": false
       },
       {
         "side": "IND by 7-14",
         "resting": "489 @ 8c",
-        "exposure": 0.0,
-        "exposure_text": "$0",
-        "move": "Holding",
-        "when": "no move planned until the even-done check at Sat 3:00pm CT",
-        "at": null,
+        "exposure": 2.48,
+        "exposure_text": "+$2",
+        "move": "Paid balancing (trickle)",
+        "when": "starts Sat 3:10pm CT, up to $100 in all",
+        "at": "2026-12-26T21:10:00Z",
         "stuck": false
       }
     ],
@@ -74,7 +75,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff Sat 3:30pm CT. Sold 0, 3,342 resting. Worst line $0 (goal -$150)."
+          "Pregame build, kickoff Sat 3:30pm CT. Sold 8, 3,334 resting. Worst line -$6 (goal -$150)."
         ]
       },
       {
@@ -87,7 +88,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line $0 is better than -$200.",
+          "Gate open: worst line -$6 is better than -$200.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -143,8 +144,8 @@
       },
       {
         "label": "CIN by 15+",
-        "held": 0.0,
-        "resting": 661.0,
+        "held": 8.0,
+        "resting": 653.0,
         "target": null,
         "status": "even",
         "price": 0.31
@@ -175,7 +176,7 @@
       }
     ],
     "book": "W17-CININD",
-    "ts": "2026-12-24T18:11:06Z"
+    "ts": "2026-12-24T18:12:07Z"
   },
   "posts": [
     {
@@ -1272,6 +1273,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1798135909444-9d6021",
+      "ts": "2026-12-24T18:11:49Z",
+      "book": "W17-CININD",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: RISK-BREACH (repairs blocked) - repair ledger spent 0.05 over banked margin 0.00",
+      "severity": "warn"
+    },
+    {
+      "id": "1798135972719-eee072",
+      "ts": "2026-12-24T18:12:52Z",
+      "book": "W17-CININD",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+8 on CIN 15+ @ 0.31 (maker)\nworst outcome now -15\nheld 0/0/0/0/0/8\nIf the game ends... you make\nIND 1-6: +2 (+0.0% of bankroll)\nIND 7-14: +2 (+0.0% of bankroll)\nIND 15+: +2 (+0.0% of bankroll)\nCIN 1-6: +2 (+0.0% of bankroll)\nCIN 7-14: +2 (+0.0% of bankroll)\nCIN 15+: -6 (-0.0% of bankroll)",
       "severity": "warn"
     }
   ]
