@@ -1,6 +1,6 @@
 {
   "key": "W17-BUFDEN",
-  "generated_at": "2026-12-25T21:11:38.743761Z",
+  "generated_at": "2026-12-25T21:13:25.506717Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -73,7 +73,7 @@
         "exposure_text": "+$520",
         "move": "Step price down 1c (8c to 7c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-25T21:10:46Z",
+        "at": "2026-12-25T21:12:46Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "lag_note": "Steps to 7c at the next check."
@@ -83,7 +83,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 3:30pm CT. Sold 2,728, 1,631 resting. Worst line -$99 (goal -$150)."
+          "Final tightening, kickoff 3:30pm CT. Sold 2,728, 1,493 resting. Worst line -$99 (goal -$150)."
         ]
       },
       {
@@ -145,7 +145,7 @@
       {
         "label": "BUF by 15+",
         "held": 275.0,
-        "resting": 663.0,
+        "resting": 525.0,
         "target": null,
         "status": "lagging",
         "price": 0.17
@@ -176,19 +176,9 @@
       }
     ],
     "book": "W17-BUFDEN",
-    "ts": "2026-12-25T21:10:46Z"
+    "ts": "2026-12-25T21:12:46Z"
   },
   "posts": [
-    {
-      "id": "1798070708478-9b1d50",
-      "ts": "2026-12-24T00:05:08Z",
-      "book": "W17-BUFDEN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 2,950 resting. Next: Even-done check, Fri 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798070924391-7af624",
       "ts": "2026-12-24T00:08:44Z",
@@ -3535,18 +3525,44 @@
       "text": "Bot note: COVERAGE-CAP blocked DEN7TO14 32@0.15 (REPLENISH batch #1): held 619 is at the cap 740 (premium 520) [tighten ",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1798233166729-2d034f",
+      "ts": "2026-12-25T21:10:38Z",
+      "book": "W17-BUFDEN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 176: BUF by 15+ x138 at 16c, DEN by 7-14 x25 at 13c, BUF by 1-6 x10 at 25c, +1 more. Worst line -$99.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 176.0,
+        "fills": [
+          {
+            "side": "BUF by 15+",
+            "price": 0.16,
+            "qty": 138.0
+          },
+          {
+            "side": "DEN by 7-14",
+            "price": 0.13,
+            "qty": 25.0
+          },
+          {
+            "side": "BUF by 1-6",
+            "price": 0.25,
+            "qty": 10.0
+          },
+          {
+            "side": "BUF by 7-14",
+            "price": 0.2,
+            "qty": 3.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1797976814254-f4faf1",
-      "ts": "2026-12-22T22:00:14Z",
-      "book": "W17-BUFDEN",
-      "kind": "audit",
-      "source": "sentinel",
-      "text": "Empty side watch: 1 unexplained\n- W17-BUFDEN - Buffalo by 7 to 14 has had no resting orders for at least 10 min (reason unknown: no reason logged).",
-      "severity": "warn"
-    },
     {
       "id": "1797977116355-ce9887",
       "ts": "2026-12-22T22:05:16Z",
@@ -4436,6 +4452,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Lopsided: DEN 1-6 worst outcome -74\nIf the game ends... you make\nDEN 1-6: -126 (-0.5% of bankroll)\nDEN 7-14: -101 (-0.4% of bankroll)\nDEN 15+: +493 (+1.9% of bankroll)\nBUF 1-6: -116 (-0.5% of bankroll)\nBUF 7-14: -99 (-0.4% of bankroll)\nBUF 15+: +356 (+1.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798233102394-a6fb2f",
+      "ts": "2026-12-25T21:11:42Z",
+      "book": "W17-BUFDEN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+138 on BUF 15+ @ 0.16 (taker)\n+3 on BUF 7-14 @ 0.20 (taker)\n+25 on DEN 7-14 @ 0.13 (taker)\n+10 on BUF 1-6 @ 0.25 (taker)\nworst outcome now -73\nheld 619/619/0/619/596/275\nIf the game ends... you make\nDEN 1-6: -99 (-0.4% of bankroll)\nDEN 7-14: -99 (-0.4% of bankroll)\nDEN 15+: +520 (+2.0% of bankroll)\nBUF 1-6: -99 (-0.4% of bankroll)\nBUF 7-14: -75 (-0.3% of bankroll)\nBUF 15+: +245 (+1.0% of bankroll)",
       "severity": "warn"
     }
   ]
