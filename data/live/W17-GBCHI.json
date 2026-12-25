@@ -1,6 +1,6 @@
 {
   "key": "W17-GBCHI",
-  "generated_at": "2026-12-25T15:38:06.893289Z",
+  "generated_at": "2026-12-25T15:39:41.065779Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -47,33 +47,39 @@
         "resting": "472 @ 9-10c",
         "exposure": 228.92,
         "exposure_text": "+$229",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 11:40am CT, up to $100 in all",
-        "at": "2026-12-25T17:40:00Z",
+        "move": "Hold price at 9c",
+        "when": "no crowd trade data yet",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T15:19:31Z"
+        "also": "Also: paid balancing starts 11:40am CT",
+        "last_fill": "2026-12-25T15:19:31Z",
+        "lag_note": "No crowd trade data yet."
       },
       {
         "side": "GB by 7-14",
         "resting": "736 @ 11-13c",
         "exposure": 251.29,
         "exposure_text": "+$251",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 11:40am CT, up to $100 in all",
-        "at": "2026-12-25T17:40:00Z",
+        "move": "Hold price at 11c",
+        "when": "crowd pays 11c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T15:22:14Z"
+        "also": "Also: paid balancing starts 11:40am CT",
+        "last_fill": "2026-12-25T15:22:14Z",
+        "lag_note": "Price 11c matches the crowd."
       },
       {
         "side": "CHI by 15+",
         "resting": "790 @ 18-22c",
         "exposure": 296.47,
         "exposure_text": "+$296",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 11:40am CT, up to $100 in all",
-        "at": "2026-12-25T17:40:00Z",
+        "move": "Hold price at 18c",
+        "when": "crowd pays 18c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T15:32:34Z"
+        "also": "Also: paid balancing starts 11:40am CT",
+        "last_fill": "2026-12-25T15:32:34Z",
+        "lag_note": "Price 18c matches the crowd."
       }
     ],
     "sections": [
@@ -86,7 +92,10 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): CHI by 15+, GB by 7-14, GB by 15+.",
+          "CHI by 15+: 506 behind. Price 18c matches the crowd.",
+          "GB by 7-14: 461 behind. Price 11c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -152,7 +161,7 @@
         "held": 109.5,
         "resting": 790.5,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.18
       },
       {
@@ -168,7 +177,7 @@
         "held": 154.7,
         "resting": 736.3,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.11
       },
       {
@@ -176,24 +185,14 @@
         "held": 177.1,
         "resting": 472.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.09
       }
     ],
     "book": "W17-GBCHI",
-    "ts": "2026-12-25T15:37:07Z"
+    "ts": "2026-12-25T15:39:08Z"
   },
   "posts": [
-    {
-      "id": "1798046271653-aa03b3",
-      "ts": "2026-12-23T17:17:51Z",
-      "book": "W17-GBCHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,271 resting. Next: Even-done check, Fri 11:30am CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798047177276-65098e",
       "ts": "2026-12-23T17:32:57Z",
@@ -3584,6 +3583,16 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798213148416-a5d1bb",
+      "ts": "2026-12-25T15:39:08Z",
+      "book": "W17-GBCHI",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 12:00pm CT. Worst line -$210, goal -$150. Next: Even-done check, 11:30am CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
