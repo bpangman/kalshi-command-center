@@ -1,10 +1,10 @@
 {
   "key": "W17-HOUPHI",
-  "generated_at": "2026-12-25T00:53:45.243294Z",
+  "generated_at": "2026-12-25T00:55:11.620282Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:15pm CT. Worst line -$100, goal -$150.",
+    "phase": "Final tightening",
+    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$100.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -15,7 +15,7 @@
         "exposure": -100.04,
         "exposure_text": "-$100",
         "move": "Holding",
-        "when": "no move planned until paid balancing starts at 6:55pm CT",
+        "when": "no move planned until kickoff at 7:15pm CT",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-24T23:34:49Z"
@@ -26,9 +26,9 @@
         "exposure": -70.04,
         "exposure_text": "-$70",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-25T00:55:00Z",
-        "stuck": false,
+        "when": "every 5 min if worst loss is $25+ behind plan (plan unknown); up to $100 in all",
+        "at": null,
+        "stuck": true,
         "last_fill": "2026-12-24T23:13:54Z"
       },
       {
@@ -37,9 +37,9 @@
         "exposure": -62.24,
         "exposure_text": "-$62",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-25T00:55:00Z",
-        "stuck": false,
+        "when": "every 5 min if worst loss is $25+ behind plan (plan unknown); up to $100 in all",
+        "at": null,
+        "stuck": true,
         "last_fill": "2026-12-24T23:17:09Z"
       },
       {
@@ -48,8 +48,8 @@
         "exposure": 14.19,
         "exposure_text": "+$14",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-25T00:55:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (plan unknown); up to $100 in all",
+        "at": null,
         "stuck": false,
         "last_fill": "2026-12-24T22:44:12Z"
       },
@@ -60,9 +60,9 @@
         "exposure_text": "+$131",
         "move": "Step price down 1c (5c to 4c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-25T00:52:59Z",
+        "at": "2026-12-25T00:55:00Z",
         "stuck": false,
-        "also": "Also: paid balancing starts 6:55pm CT",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-24T23:19:17Z",
         "lag_note": "Steps to 4c at the next check."
       },
@@ -71,11 +71,11 @@
         "resting": "312 @ 26-30c",
         "exposure": 213.97,
         "exposure_text": "+$214",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-25T00:55:00Z",
+        "move": "Hold price at 26c",
+        "when": "next cent is under the crowd price (25.3c)",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-25T00:48:28Z",
         "lag_note": "Price 26c is at its floor."
       }
@@ -84,7 +84,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 4,673, 743 resting. Worst line -$100 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 4,673, 743 resting. Worst line -$100 (goal -$150)."
         ]
       },
       {
@@ -108,7 +108,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing starts 6:55pm CT: worst line to -$150 by 7:10pm CT, up to $100.",
+          "Paid balancing is running: plan unknown, worst line -$100; spent $0 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -182,28 +182,9 @@
       }
     ],
     "book": "W17-HOUPHI",
-    "ts": "2026-12-25T00:52:59Z"
+    "ts": "2026-12-25T00:55:00Z"
   },
   "posts": [
-    {
-      "id": "1798031607313-701e25",
-      "ts": "2026-12-23T13:13:27Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,628 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798031613819-049013",
-      "ts": "2026-12-23T13:13:33Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nPHI 1-6: +155 (+1.0% of bankroll)\nPHI 7-14: +161 (+1.0% of bankroll)\nPHI 15+: +161 (+1.0% of bankroll)\nHOU 1-6: -148 (-0.9% of bankroll)\nHOU 7-14: -158 (-1.0% of bankroll)\nHOU 15+: +161 (+1.0% of bankroll)\nCollected $161 premium ($0 fees) | Paper margin over fair $10 (not realized until settlement)\nheld / resting\nPHI 1-6: 6 / 553\nPHI 7-14: 0 / 900\nPHI 15+: 0 / 650\nHOU 1-6: 309 / 309\nHOU 7-14: 319 / 316\nHOU 15+: 0 / 900\nPosted book 1.20 | Sold avg 1.089 | Worst now -86 | Cash free $2500\nAnchor age 0s | Last fill 16378s ago",
-      "severity": "info"
-    },
     {
       "id": "1798032514583-1803a3",
       "ts": "2026-12-23T13:28:34Z",
@@ -3997,6 +3978,26 @@
       "text": "Building toward kickoff 7:15pm CT. Worst line -$100, goal -$150. Next: Paid balancing starts, 6:55pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1798160100014-80ec11",
+      "ts": "2026-12-25T00:55:00Z",
+      "book": "W17-HOUPHI",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Pregame build to Final tightening.",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798160100015-1c0b4d",
+      "ts": "2026-12-25T00:55:00Z",
+      "book": "W17-HOUPHI",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:15pm CT. Worst line -$100. Next: Paid balancing starts, 6:55pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
