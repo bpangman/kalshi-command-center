@@ -1,10 +1,10 @@
 {
   "key": "W17-BUFDEN",
-  "generated_at": "2026-12-25T18:45:37.719025Z",
+  "generated_at": "2026-12-25T18:47:12.289533Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 3:30pm CT. Worst line -$220, goal -$150.",
+    "headline": "Building toward kickoff 3:30pm CT. Worst line -$216, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "BUF by 1-6",
         "resting": "none",
-        "exposure": -220.47,
-        "exposure_text": "-$220",
+        "exposure": -215.73,
+        "exposure_text": "-$216",
         "move": "Holding",
         "when": "no move planned until the even-done check at 3:00pm CT",
         "at": null,
@@ -23,8 +23,8 @@
       {
         "side": "DEN by 1-6",
         "resting": "12 @ 21c",
-        "exposure": -208.47,
-        "exposure_text": "-$208",
+        "exposure": -203.73,
+        "exposure_text": "-$204",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-25T21:10:00Z",
@@ -33,20 +33,20 @@
       },
       {
         "side": "BUF by 7-14",
-        "resting": "513 @ 20-23c",
-        "exposure": -4.68,
-        "exposure_text": "-$5",
+        "resting": "490 @ 20-23c",
+        "exposure": -23.61,
+        "exposure_text": "-$24",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-25T21:10:00Z",
         "stuck": false,
-        "last_fill": "2026-12-25T18:26:47Z"
+        "last_fill": "2026-12-25T18:45:26Z"
       },
       {
         "side": "BUF by 15+",
         "resting": "782 @ 17-19c",
-        "exposure": 255.53,
-        "exposure_text": "+$256",
+        "exposure": 260.27,
+        "exposure_text": "+$260",
         "move": "Hold price at 17c",
         "when": "crowd pays 17c; steps down 1c only if it trades lower",
         "at": null,
@@ -58,8 +58,8 @@
       {
         "side": "DEN by 7-14",
         "resting": "726 @ 13-14c",
-        "exposure": 268.03,
-        "exposure_text": "+$268",
+        "exposure": 272.77,
+        "exposure_text": "+$273",
         "move": "Hold price at 13c",
         "when": "no crowd trade data yet",
         "at": null,
@@ -71,11 +71,11 @@
       {
         "side": "DEN by 15+",
         "resting": "646 @ 8-9c",
-        "exposure": 373.53,
-        "exposure_text": "+$374",
+        "exposure": 378.27,
+        "exposure_text": "+$378",
         "move": "Step price down 1c (8c to 7c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-25T18:45:09Z",
+        "at": "2026-12-25T18:47:10Z",
         "stuck": false,
         "also": "Also: paid balancing starts 3:10pm CT",
         "lag_note": "Steps to 7c at the next check."
@@ -85,7 +85,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 3:30pm CT. Sold 1,778, 2,679 resting. Worst line -$220 (goal -$150)."
+          "Pregame build, kickoff 3:30pm CT. Sold 1,801, 2,655 resting. Worst line -$216 (goal -$150)."
         ]
       },
       {
@@ -101,7 +101,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$220).",
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$216).",
           "Batches used: 2 (max 3 per side)."
         ]
       },
@@ -149,8 +149,8 @@
       },
       {
         "label": "BUF by 7-14",
-        "held": 378.2,
-        "resting": 513.4,
+        "held": 401.9,
+        "resting": 489.7,
         "target": null,
         "status": "even",
         "price": 0.2
@@ -189,7 +189,7 @@
       }
     ],
     "book": "W17-BUFDEN",
-    "ts": "2026-12-25T18:45:09Z"
+    "ts": "2026-12-25T18:47:10Z"
   },
   "posts": [
     {
@@ -4245,6 +4245,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W17-BUFDEN - Buffalo by 1 to 6 has had no resting orders for at least 1522 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1798224400429-e12099",
+      "ts": "2026-12-25T18:46:40Z",
+      "book": "W17-BUFDEN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+24 on BUF 7-14 @ 0.20 (maker)\nworst outcome now -118\nheld 582/106/0/594/402/118\nIf the game ends... you make\nDEN 1-6: -204 (-0.8% of bankroll)\nDEN 7-14: +273 (+1.1% of bankroll)\nDEN 15+: +378 (+1.5% of bankroll)\nBUF 1-6: -216 (-0.8% of bankroll)\nBUF 7-14: -24 (-0.1% of bankroll)\nBUF 15+: +260 (+1.0% of bankroll)",
       "severity": "warn"
     }
   ]
