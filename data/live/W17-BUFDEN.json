@@ -1,63 +1,67 @@
 {
   "key": "W17-BUFDEN",
-  "generated_at": "2026-12-25T21:13:25.506717Z",
+  "generated_at": "2026-12-25T21:14:51.579051Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 3:30pm CT. Worst line -$99.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "headline": "Final tightening before kickoff 3:30pm CT. Worst line -$172.",
+    "confidence": "medium",
+    "confidence_note": "Timers are set, but reaching -$150 depends on the crowd.",
     "checks_every_s": 20,
     "moves": [
       {
-        "side": "BUF by 1-6",
+        "side": "DEN by 7-14",
         "resting": "none",
-        "exposure": -98.86,
-        "exposure_text": "-$99",
+        "exposure": -171.74,
+        "exposure_text": "-$172",
         "move": "Holding",
         "when": "no move planned until kickoff at 3:30pm CT",
         "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T21:10:17Z"
+        "last_fill": "2026-12-25T21:13:58Z"
       },
       {
         "side": "DEN by 1-6",
         "resting": "12 @ 21c",
-        "exposure": -98.86,
-        "exposure_text": "-$99",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 3:30pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-25T20:27:53Z"
-      },
-      {
-        "side": "DEN by 7-14",
-        "resting": "155 @ 14c",
-        "exposure": -98.86,
-        "exposure_text": "-$99",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 3:30pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-25T21:10:17Z"
-      },
-      {
-        "side": "BUF by 7-14",
-        "resting": "155 @ 22-23c",
-        "exposure": -75.42,
-        "exposure_text": "-$75",
+        "exposure": -159.74,
+        "exposure_text": "-$160",
         "move": "Paid balancing (trickle)",
         "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
         "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T21:10:17Z"
+        "last_fill": "2026-12-25T21:14:09Z"
+      },
+      {
+        "side": "BUF by 1-6",
+        "resting": "120 @ 26-29c",
+        "exposure": -67.74,
+        "exposure_text": "-$68",
+        "move": "Hold price at 26c",
+        "when": "crowd pays 26c; steps down 1c only if it trades lower",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-25T21:10:17Z",
+        "lag_note": "Price 26c matches the crowd."
+      },
+      {
+        "side": "BUF by 7-14",
+        "resting": "155 @ 22-23c",
+        "exposure": -44.3,
+        "exposure_text": "-$44",
+        "move": "Step price down 1c (22c to 21c)",
+        "when": "if no fill by 3:20pm CT (FILLFAIR: 10 min with no fill)",
+        "at": "2026-12-25T21:20:17Z",
+        "stuck": false,
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-25T21:10:17Z",
+        "lag_note": "Steps to 21c if no fill by 3:20pm CT."
       },
       {
         "side": "BUF by 15+",
         "resting": "525 @ 17-19c",
-        "exposure": 245.17,
-        "exposure_text": "+$245",
+        "exposure": 276.29,
+        "exposure_text": "+$276",
         "move": "Hold price at 17c",
         "when": "crowd pays 17c; steps down 1c only if it trades lower",
         "at": null,
@@ -68,30 +72,30 @@
       },
       {
         "side": "DEN by 15+",
-        "resting": "646 @ 8-9c",
-        "exposure": 520.14,
-        "exposure_text": "+$520",
-        "move": "Step price down 1c (8c to 7c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-25T21:12:46Z",
+        "resting": "723 @ 6-9c",
+        "exposure": 551.26,
+        "exposure_text": "+$551",
+        "move": "Hold price at 6c",
+        "when": "crowd pays 6c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
         "also": "Also: paid balancing",
-        "lag_note": "Steps to 7c at the next check."
+        "lag_note": "Price 6c matches the crowd."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 3:30pm CT. Sold 2,728, 1,493 resting. Worst line -$99 (goal -$150)."
+          "Final tightening, kickoff 3:30pm CT. Sold 2,924, 1,519 resting. Worst line -$172 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): BUF by 15+, DEN by 15+.",
-          "DEN by 15+: 619 behind. Steps to 7c at the next check.",
-          "BUF by 15+: 344 behind. Price 17c matches the crowd.",
+          "Lagging (150+ behind the leader): BUF by 1-6, BUF by 7-14, BUF by 15+, DEN by 15+.",
+          "DEN by 15+: 723 behind. Price 6c matches the crowd.",
+          "BUF by 15+: 448 behind. Price 17c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -99,15 +103,15 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$150.",
-          "Batches used: 3 (max 3 per side)."
+          "Gate closed: batches wait for the worst line to reach -$150 (now -$172).",
+          "Batches used: 4 (max 3 per side)."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$99; spent $3 of $100.",
+          "Paid balancing is running: plan -$150, worst line -$172; spent $3 of $100.",
           "Kickoff 3:30pm CT: the in-game engine takes over."
         ]
       },
@@ -129,17 +133,17 @@
       {
         "label": "BUF by 1-6",
         "held": 619.0,
-        "resting": 0.0,
+        "resting": 104.0,
         "target": null,
-        "status": "even",
-        "price": null
+        "status": "lagging",
+        "price": 0.27
       },
       {
         "label": "BUF by 7-14",
         "held": 595.6,
         "resting": 155.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.22
       },
       {
@@ -152,7 +156,7 @@
       },
       {
         "label": "DEN by 1-6",
-        "held": 619.0,
+        "held": 711.0,
         "resting": 12.0,
         "target": null,
         "status": "even",
@@ -160,64 +164,25 @@
       },
       {
         "label": "DEN by 7-14",
-        "held": 619.0,
-        "resting": 155.0,
+        "held": 723.0,
+        "resting": 0.0,
         "target": null,
         "status": "even",
-        "price": 0.14
+        "price": null
       },
       {
         "label": "DEN by 15+",
         "held": 0.0,
-        "resting": 646.0,
+        "resting": 723.0,
         "target": null,
         "status": "lagging",
-        "price": 0.08
+        "price": 0.06
       }
     ],
     "book": "W17-BUFDEN",
-    "ts": "2026-12-25T21:12:46Z"
+    "ts": "2026-12-25T21:14:47Z"
   },
   "posts": [
-    {
-      "id": "1798070924391-7af624",
-      "ts": "2026-12-24T00:08:44Z",
-      "book": "W17-BUFDEN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nDEN 1-6: -195 (-0.8% of bankroll)\nDEN 7-14: +200 (+0.8% of bankroll)\nDEN 15+: +200 (+0.8% of bankroll)\nBUF 1-6: -216 (-0.8% of bankroll)\nBUF 7-14: +200 (+0.8% of bankroll)\nBUF 15+: +82 (+0.3% of bankroll)\nCollected $200 premium ($0 fees) | Paper margin over fair $9 (not realized until settlement)\nheld / resting\nDEN 1-6: 395 / 169\nDEN 7-14: 0 / 726\nDEN 15+: 0 / 646\nBUF 1-6: 416 / 178\nBUF 7-14: 0 / 578\nBUF 15+: 118 / 653\nPosted book 1.09 | Sold avg 1.063 | Worst now -85 | Cash free $2500\nAnchor age 0s | Last fill 18346s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1798071612291-88c9df",
-      "ts": "2026-12-24T00:20:12Z",
-      "book": "W17-BUFDEN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 2,950 resting. Next: Even-done check, Fri 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798072515393-fd791d",
-      "ts": "2026-12-24T00:35:15Z",
-      "book": "W17-BUFDEN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 2,950 resting. Next: Even-done check, Fri 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798073418353-cbb890",
-      "ts": "2026-12-24T00:50:18Z",
-      "book": "W17-BUFDEN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 2,950 resting. Next: Even-done check, Fri 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798074321018-a7ec4a",
       "ts": "2026-12-24T01:05:21Z",
@@ -3560,6 +3525,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798233226979-5ce9a4",
+      "ts": "2026-12-25T21:13:42Z",
+      "book": "W17-BUFDEN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP decrease DEN7TO14: resting 155 -> 104 (held 619 + resting was over the cap 724 = 1.18x; tighten p",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1798233247031-9ea313",
+      "ts": "2026-12-25T21:14:03Z",
+      "book": "W17-BUFDEN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: DEN by 7-14 at 14c (104 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1798233267073-17c123",
+      "ts": "2026-12-25T21:14:25Z",
+      "book": "W17-BUFDEN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: DEN by 1-6 at 18c (92 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1798233287133-041980",
+      "ts": "2026-12-25T21:14:47Z",
+      "book": "W17-BUFDEN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 3:30pm CT. Worst line -$172. Next: Kickoff, 3:30pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
