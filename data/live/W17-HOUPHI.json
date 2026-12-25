@@ -1,6 +1,6 @@
 {
   "key": "W17-HOUPHI",
-  "generated_at": "2026-12-25T04:11:01.705383Z",
+  "generated_at": "2026-12-25T04:12:36.119453Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W17-HOUPHI",
-    "ts": "2026-12-25T04:10:02Z"
+    "ts": "2026-12-25T04:12:02Z"
   },
   "posts": [
-    {
-      "id": "1798069520993-21af51",
-      "ts": "2026-12-23T23:45:20Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,336 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798070426787-cfab89",
       "ts": "2026-12-24T00:00:26Z",
@@ -4336,18 +4326,18 @@
       "source": "resistance_monitor",
       "text": "W17-HOUPHI book is balanced: every outcome now makes money (worst case +17 dollars). It has stopped trading because its job is done, so you will not get 'not trading' texts for it. It is not expected to trade again unless you step in.",
       "severity": "info"
+    },
+    {
+      "id": "1798171877558-d0409b",
+      "ts": "2026-12-25T04:11:17Z",
+      "book": "W17-HOUPHI",
+      "kind": "text",
+      "source": "bot",
+      "text": "Inactivity on W17-HOUPHI: 0 orders posted in 10 min while the market traded 61622 contracts. Cause: our prices had no room to sell on most buckets. Remedy: raised the room slack on tied buckets for 15 min.",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1797904469106-9ba1d8",
-      "ts": "2026-12-22T01:54:29Z",
-      "book": "W17-HOUPHI",
-      "kind": "audit",
-      "source": "bot",
-      "text": "Anomaly: websocket feed recovered, back off REST",
-      "severity": "warn"
-    },
     {
       "id": "1797909632427-c90f88",
       "ts": "2026-12-22T03:20:32Z",
@@ -5237,6 +5227,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1798171896899-a56a60",
+      "ts": "2026-12-25T04:11:36Z",
+      "book": "W17-HOUPHI",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W17-HOUPHI): inactive, cause=room_zero, remedy=raise_slack, posts_last_10m=0, market_volume_last_30m=61622. Check the command center.",
       "severity": "warn"
     }
   ]
