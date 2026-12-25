@@ -1,6 +1,6 @@
 {
   "key": "W17-GBCHI",
-  "generated_at": "2026-12-25T17:41:12.224406Z",
+  "generated_at": "2026-12-25T17:42:37.968174Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -17,7 +17,7 @@
         "move": "Holding",
         "when": "no move planned until kickoff at 12:00pm CT",
         "at": null,
-        "stuck": false,
+        "stuck": true,
         "last_fill": "2026-12-25T16:11:28Z"
       },
       {
@@ -26,7 +26,7 @@
         "exposure": -89.56,
         "exposure_text": "-$90",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$176); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$175); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-25T17:40:09Z"
@@ -104,7 +104,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$176.",
+          "Gate open: worst line -$99 is better than -$175.",
           "Batches used: 4 (max 3 per side)."
         ]
       },
@@ -112,7 +112,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$176, worst line -$99; spent $11 of $100.",
+          "Paid balancing is running: plan -$175, worst line -$99; spent $11 of $100.",
           "Kickoff 12:00pm CT: the in-game engine takes over."
         ]
       },
@@ -181,19 +181,9 @@
       }
     ],
     "book": "W17-GBCHI",
-    "ts": "2026-12-25T17:40:52Z"
+    "ts": "2026-12-25T17:41:52Z"
   },
   "posts": [
-    {
-      "id": "1798078835215-e64032",
-      "ts": "2026-12-24T02:20:35Z",
-      "book": "W17-GBCHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,271 resting. Next: Even-done check, Fri 11:30am CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798079737914-2c9b23",
       "ts": "2026-12-24T02:35:37Z",
@@ -3714,6 +3704,41 @@
       "text": "Final tightening before kickoff 12:00pm CT. Worst line -$99. Next: Kickoff, 12:00pm CT.",
       "severity": "info",
       "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1798220552478-297e14",
+      "ts": "2026-12-25T17:40:29Z",
+      "book": "W17-GBCHI",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 485: CHI by 15+ x425 at 17c, CHI by 7-14 x30 at 20c, CHI by 7-14 x23 at 19c, +1 more. Worst line -$99.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 485.0,
+        "fills": [
+          {
+            "side": "CHI by 15+",
+            "price": 0.17,
+            "qty": 425.0
+          },
+          {
+            "side": "CHI by 7-14",
+            "price": 0.2,
+            "qty": 30.0
+          },
+          {
+            "side": "CHI by 7-14",
+            "price": 0.19,
+            "qty": 23.0
+          },
+          {
+            "side": "CHI by 1-6",
+            "price": 0.25,
+            "qty": 7.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
