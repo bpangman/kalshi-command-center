@@ -1,30 +1,41 @@
 {
   "key": "W17-BUFDEN",
-  "generated_at": "2026-12-25T20:27:54.601789Z",
+  "generated_at": "2026-12-25T20:29:27.535065Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 3:30pm CT. Worst line -$143, goal -$150.",
+    "headline": "Building toward kickoff 3:30pm CT. Worst line -$161, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
     "moves": [
       {
-        "side": "BUF by 1-6",
-        "resting": "none",
-        "exposure": -142.99,
-        "exposure_text": "-$143",
+        "side": "DEN by 1-6",
+        "resting": "12 @ 21c",
+        "exposure": -160.96,
+        "exposure_text": "-$161",
         "move": "Holding",
         "when": "no move planned until the even-done check at 3:00pm CT",
         "at": null,
-        "stuck": true,
+        "stuck": false,
+        "last_fill": "2026-12-25T20:27:53Z"
+      },
+      {
+        "side": "BUF by 1-6",
+        "resting": "15 @ 26c",
+        "exposure": -135.96,
+        "exposure_text": "-$136",
+        "move": "Paid balancing (trickle)",
+        "when": "starts 3:10pm CT, up to $100 in all",
+        "at": "2026-12-25T21:10:00Z",
+        "stuck": false,
         "last_fill": "2026-12-24T17:22:10Z"
       },
       {
         "side": "BUF by 7-14",
         "resting": "285 @ 22-23c",
-        "exposure": -141.55,
-        "exposure_text": "-$142",
+        "exposure": -134.52,
+        "exposure_text": "-$135",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-25T21:10:00Z",
@@ -32,21 +43,10 @@
         "last_fill": "2026-12-25T19:51:26Z"
       },
       {
-        "side": "DEN by 1-6",
-        "resting": "49 @ 19-21c",
-        "exposure": -130.99,
-        "exposure_text": "-$131",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 3:10pm CT, up to $100 in all",
-        "at": "2026-12-25T21:10:00Z",
-        "stuck": false,
-        "last_fill": "2026-12-25T06:49:03Z"
-      },
-      {
         "side": "DEN by 7-14",
         "resting": "523 @ 13-14c",
-        "exposure": 74.01,
-        "exposure_text": "+$74",
+        "exposure": 81.04,
+        "exposure_text": "+$81",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-25T21:10:00Z",
@@ -56,19 +56,21 @@
       {
         "side": "BUF by 15+",
         "resting": "782 @ 17-19c",
-        "exposure": 333.01,
-        "exposure_text": "+$333",
+        "exposure": 340.04,
+        "exposure_text": "+$340",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-25T21:10:00Z",
         "stuck": false,
-        "last_fill": "2026-12-23T19:02:37Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-23T19:02:37Z",
+        "lag_note": "Price 17c matches the crowd."
       },
       {
         "side": "DEN by 15+",
         "resting": "646 @ 8-9c",
-        "exposure": 451.01,
-        "exposure_text": "+$451",
+        "exposure": 458.04,
+        "exposure_text": "+$458",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-25T21:10:00Z",
@@ -81,14 +83,15 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 3:30pm CT. Sold 2,264, 2,285 resting. Worst line -$143 (goal -$150)."
+          "Pregame build, kickoff 3:30pm CT. Sold 2,301, 2,263 resting. Worst line -$161 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): DEN by 15+.",
-          "DEN by 15+: 594 behind. No crowd trade data yet.",
+          "Lagging (150+ behind the leader): BUF by 15+, DEN by 15+.",
+          "DEN by 15+: 619 behind. No crowd trade data yet.",
+          "BUF by 15+: 501 behind. Price 17c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -96,8 +99,8 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$143 is better than -$200.",
-          "Batches used: 2 (max 3 per side)."
+          "Gate open: worst line -$161 is better than -$200.",
+          "Batches used: 3 (max 3 per side)."
         ]
       },
       {
@@ -137,10 +140,10 @@
       {
         "label": "BUF by 1-6",
         "held": 594.0,
-        "resting": 0.0,
+        "resting": 15.0,
         "target": null,
         "status": "even",
-        "price": null
+        "price": 0.26
       },
       {
         "label": "BUF by 7-14",
@@ -155,16 +158,16 @@
         "held": 118.0,
         "resting": 782.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.17
       },
       {
         "label": "DEN by 1-6",
-        "held": 582.0,
-        "resting": 49.0,
+        "held": 619.0,
+        "resting": 12.0,
         "target": null,
         "status": "even",
-        "price": 0.19
+        "price": 0.21
       },
       {
         "label": "DEN by 7-14",
@@ -184,29 +187,9 @@
       }
     ],
     "book": "W17-BUFDEN",
-    "ts": "2026-12-25T20:27:35Z"
+    "ts": "2026-12-25T20:28:35Z"
   },
   "posts": [
-    {
-      "id": "1798052513565-146eac",
-      "ts": "2026-12-23T19:01:35Z",
-      "book": "W17-BUFDEN",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Bot restarted. It adopts the orders already resting.",
-      "severity": "warn",
-      "title": "Bot restarted"
-    },
-    {
-      "id": "1798052594305-611480",
-      "ts": "2026-12-23T19:02:55Z",
-      "book": "W17-BUFDEN",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Row sold out: BUF by 15+ at 18c (118 contracts).",
-      "severity": "info",
-      "title": "Row sold out"
-    },
     {
       "id": "1798052695121-f0240d",
       "ts": "2026-12-23T19:02:54Z",
@@ -3512,6 +3495,26 @@
         "contracts": 37.0,
         "rows": 1
       }
+    },
+    {
+      "id": "1798230495686-3a352f",
+      "ts": "2026-12-25T20:28:04Z",
+      "book": "W17-BUFDEN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: DEN by 1-6 at 19c (37 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1798230515740-dfae70",
+      "ts": "2026-12-25T20:28:35Z",
+      "book": "W17-BUFDEN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 3:30pm CT. Worst line -$161, goal -$150. Next: Even-done check, 3:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
