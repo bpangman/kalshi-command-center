@@ -1,6 +1,6 @@
 {
   "key": "W17-BUFDEN",
-  "generated_at": "2026-12-25T20:29:27.535065Z",
+  "generated_at": "2026-12-25T20:30:52.599251Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -71,12 +71,12 @@
         "resting": "646 @ 8-9c",
         "exposure": 458.04,
         "exposure_text": "+$458",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 3:10pm CT, up to $100 in all",
-        "at": "2026-12-25T21:10:00Z",
+        "move": "Step price down 1c (8c to 7c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-25T20:30:36Z",
         "stuck": false,
-        "also": "Also: price step",
-        "lag_note": "No crowd trade data yet."
+        "also": "Also: paid balancing starts 3:10pm CT",
+        "lag_note": "Steps to 7c at the next check."
       }
     ],
     "sections": [
@@ -90,7 +90,7 @@
         "title": "Lagging sides",
         "lines": [
           "Lagging (150+ behind the leader): BUF by 15+, DEN by 15+.",
-          "DEN by 15+: 619 behind. No crowd trade data yet.",
+          "DEN by 15+: 619 behind. Steps to 7c at the next check.",
           "BUF by 15+: 501 behind. Price 17c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
@@ -187,29 +187,9 @@
       }
     ],
     "book": "W17-BUFDEN",
-    "ts": "2026-12-25T20:28:35Z"
+    "ts": "2026-12-25T20:30:36Z"
   },
   "posts": [
-    {
-      "id": "1798052695121-f0240d",
-      "ts": "2026-12-23T19:02:54Z",
-      "book": "W17-BUFDEN",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 118: BUF by 15+ x118 at 18c. Worst line -$216.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 118.0,
-        "fills": [
-          {
-            "side": "BUF by 15+",
-            "price": 0.18,
-            "qty": 118.0
-          }
-        ]
-      }
-    },
     {
       "id": "1798052763033-0ab089",
       "ts": "2026-12-23T19:06:03Z",
@@ -3515,6 +3495,26 @@
       "text": "Building toward kickoff 3:30pm CT. Worst line -$161, goal -$150. Next: Even-done check, 3:00pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1798230616153-7055c4",
+      "ts": "2026-12-25T20:28:04Z",
+      "book": "W17-BUFDEN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 37: DEN by 1-6 x37 at 19c. Worst line -$161.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 37.0,
+        "fills": [
+          {
+            "side": "DEN by 1-6",
+            "price": 0.19,
+            "qty": 37.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
@@ -4353,6 +4353,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "+202 on DEN 7-14 @ 0.13 (maker)\nworst outcome now -115\nheld 582/377/0/594/593/118\nIf the game ends... you make\nDEN 1-6: -131 (-0.5% of bankroll)\nDEN 7-14: +74 (+0.3% of bankroll)\nDEN 15+: +451 (+1.8% of bankroll)\nBUF 1-6: -143 (-0.6% of bankroll)\nBUF 7-14: -142 (-0.6% of bankroll)\nBUF 15+: +333 (+1.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798230580798-48b5b1",
+      "ts": "2026-12-25T20:29:40Z",
+      "book": "W17-BUFDEN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+37 on DEN 1-6 @ 0.19 (maker)\nworst outcome now -104\nheld 619/377/0/594/593/118\nIf the game ends... you make\nDEN 1-6: -161 (-0.6% of bankroll)\nDEN 7-14: +81 (+0.3% of bankroll)\nDEN 15+: +458 (+1.8% of bankroll)\nBUF 1-6: -136 (-0.5% of bankroll)\nBUF 7-14: -135 (-0.5% of bankroll)\nBUF 15+: +340 (+1.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798230603140-68d153",
+      "ts": "2026-12-25T20:30:03Z",
+      "book": "W17-BUFDEN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 T-60 table\nIf the game ends... you make\nDEN 1-6: -161 (-0.6% of bankroll)\nDEN 7-14: +81 (+0.3% of bankroll)\nDEN 15+: +458 (+1.8% of bankroll)\nBUF 1-6: -136 (-0.5% of bankroll)\nBUF 7-14: -135 (-0.5% of bankroll)\nBUF 15+: +340 (+1.3% of bankroll)",
       "severity": "warn"
     }
   ]
