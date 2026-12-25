@@ -1,141 +1,55 @@
 {
   "key": "W17-HOUPHI",
-  "generated_at": "2026-12-25T01:11:28.007139Z",
+  "generated_at": "2026-12-25T01:12:54.955187Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$97.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$97.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "PHI by 7-14",
-        "resting": "none",
-        "exposure": -97.26,
-        "exposure_text": "-$97",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-24T23:34:49Z"
-      },
-      {
-        "side": "HOU by 7-14",
-        "resting": "25 @ 36c",
-        "exposure": -78.26,
-        "exposure_text": "-$78",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-25T00:55:13Z"
-      },
-      {
-        "side": "PHI by 1-6",
-        "resting": "37 @ 16-33c",
-        "exposure": -59.46,
-        "exposure_text": "-$59",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-24T23:17:09Z"
-      },
-      {
-        "side": "HOU by 1-6",
-        "resting": "114 @ 23-38c",
-        "exposure": 16.97,
-        "exposure_text": "+$17",
-        "move": "Hold price at 23c",
-        "when": "crowd pays 23c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-24T22:44:12Z",
-        "lag_note": "Price 23c matches the crowd."
-      },
-      {
-        "side": "PHI by 15+",
-        "resting": "231 @ 4-6c",
-        "exposure": 133.74,
-        "exposure_text": "+$134",
-        "move": "Hold price at 4c",
-        "when": "crowd pays 4c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-24T23:19:17Z",
-        "lag_note": "Price 4c matches the crowd."
-      },
-      {
-        "side": "HOU by 15+",
-        "resting": "313 @ 25-30c",
-        "exposure": 216.48,
-        "exposure_text": "+$216",
-        "move": "Hold price at 25c",
-        "when": "crowd pays 25c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-25T00:57:47Z",
-        "lag_note": "Price 25c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,684, 720 resting. Worst line -$97 (goal -$150)."
+          "In game (Ingame). Sold 4,684, 720 resting. Worst line -$97. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): HOU by 1-6, HOU by 15+, PHI by 15+.",
-          "HOU by 15+: 314 behind. Price 25c matches the crowd.",
-          "PHI by 15+: 231 behind. Price 4c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$97 is better than -$150.",
-          "Batches used: 7 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$97; spent $0 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-25T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "HOU by 1-6",
         "held": 785.8,
         "resting": 114.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.23
+        "status": "even",
+        "price": null
       },
       {
         "label": "HOU by 7-14",
@@ -143,15 +57,15 @@
         "resting": 25.0,
         "target": null,
         "status": "even",
-        "price": 0.36
+        "price": null
       },
       {
         "label": "HOU by 15+",
         "held": 586.3,
         "resting": 313.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.25
+        "status": "even",
+        "price": null
       },
       {
         "label": "PHI by 1-6",
@@ -159,7 +73,7 @@
         "resting": 37.0,
         "target": null,
         "status": "even",
-        "price": 0.16
+        "price": null
       },
       {
         "label": "PHI by 7-14",
@@ -174,58 +88,22 @@
         "held": 669.0,
         "resting": 231.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.04
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W17-HOUPHI",
-    "ts": "2026-12-25T01:11:05Z"
+    "ts": "2026-12-25T01:12:05Z"
   },
   "posts": [
-    {
-      "id": "1798038863496-08be7c",
-      "ts": "2026-12-23T15:14:23Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,628 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798038911128-2b4623",
-      "ts": "2026-12-23T15:15:11Z",
-      "book": "W17-HOUPHI",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nPHI 1-6: +155 (+1.0% of bankroll)\nPHI 7-14: +161 (+1.0% of bankroll)\nPHI 15+: +161 (+1.0% of bankroll)\nHOU 1-6: -148 (-0.9% of bankroll)\nHOU 7-14: -158 (-1.0% of bankroll)\nHOU 15+: +161 (+1.0% of bankroll)\nCollected $161 premium ($0 fees) | Paper margin over fair $12 (not realized until settlement)\nheld / resting\nPHI 1-6: 6 / 553\nPHI 7-14: 0 / 900\nPHI 15+: 0 / 650\nHOU 1-6: 309 / 309\nHOU 7-14: 319 / 316\nHOU 15+: 0 / 900\nPosted book 1.20 | Sold avg 1.089 | Worst now -86 | Cash free $2500\nAnchor age 0s | Last fill 23675s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1798039750172-23d416",
-      "ts": "2026-12-23T15:28:01Z",
-      "book": "W17-HOUPHI",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 80: PHI by 1-6 x62 at 14c, HOU by 1-6 x18 at 25c. Worst line -$152.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 80.0,
-        "fills": [
-          {
-            "side": "PHI by 1-6",
-            "price": 0.14,
-            "qty": 62.0
-          },
-          {
-            "side": "HOU by 1-6",
-            "price": 0.25,
-            "qty": 18.0
-          }
-        ]
-      }
-    },
     {
       "id": "1798040595644-8aeaa8",
       "ts": "2026-12-23T15:43:15Z",
@@ -4014,6 +3892,36 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798161125688-f2622c",
+      "ts": "2026-12-25T01:12:05Z",
+      "book": "W17-HOUPHI",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -97.26, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798161125691-297c4d",
+      "ts": "2026-12-25T01:12:05Z",
+      "book": "W17-HOUPHI",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798161125691-6d393a",
+      "ts": "2026-12-25T01:12:05Z",
+      "book": "W17-HOUPHI",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$97.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
     }
   ],
   "audits": [
@@ -4681,6 +4589,24 @@
       "kind": "audit",
       "source": "bot",
       "text": "+11 on HOU 7-14 @ 0.26 (taker)\nworst outcome now +18\nheld 862/900/669/786/881/586\nIf the game ends... you make\nPHI 1-6: -60 (-0.4% of bankroll)\nPHI 7-14: -97 (-0.6% of bankroll)\nPHI 15+: +134 (+0.8% of bankroll)\nHOU 1-6: +17 (+0.1% of bankroll)\nHOU 7-14: -78 (-0.5% of bankroll)\nHOU 15+: +217 (+1.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798161125419-b43c73",
+      "ts": "2026-12-25T01:12:05Z",
+      "book": "W17-HOUPHI",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nPHI 1-6: -59 (-0.4% of bankroll)\nPHI 7-14: -97 (-0.6% of bankroll)\nPHI 15+: +134 (+0.8% of bankroll)\nHOU 1-6: +17 (+0.1% of bankroll)\nHOU 7-14: -78 (-0.5% of bankroll)\nHOU 15+: +216 (+1.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798161148672-199817",
+      "ts": "2026-12-25T01:12:28Z",
+      "book": "W17-HOUPHI",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Back: W17-HOUPHI - Philadelphia by 7 to 14 is posting again.",
       "severity": "warn"
     }
   ]
