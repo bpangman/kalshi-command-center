@@ -1,13 +1,13 @@
 {
   "key": "W17-LARSEA",
-  "generated_at": "2026-12-25T22:15:58.656824Z",
+  "generated_at": "2026-12-25T22:17:20.624613Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
     "headline": "Building toward kickoff 7:15pm CT. Worst line -$240, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
-    "checks_every_s": 60,
+    "checks_every_s": 20,
     "moves": [
       {
         "side": "LAR by 1-6",
@@ -36,44 +36,52 @@
         "resting": "425 @ 22-24c",
         "exposure": -10.37,
         "exposure_text": "-$10",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-26T00:55:00Z",
+        "move": "Hold price at 22c",
+        "when": "crowd pays 22c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T22:03:03Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-25T22:03:03Z",
+        "lag_note": "Price 22c matches the crowd."
       },
       {
         "side": "SEA by 15+",
         "resting": "825 @ 19-20c",
         "exposure": 75.2,
         "exposure_text": "+$75",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-26T00:55:00Z",
+        "move": "Hold price at 19c",
+        "when": "no crowd trade data yet",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T18:19:51Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-25T18:19:51Z",
+        "lag_note": "No crowd trade data yet."
       },
       {
         "side": "SEA by 1-6",
         "resting": "580 @ 24-27c",
         "exposure": 119.81,
         "exposure_text": "+$120",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-26T00:55:00Z",
+        "move": "Hold price at 24c",
+        "when": "crowd pays 24.3c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-25T21:56:05Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-25T21:56:05Z",
+        "lag_note": "Price 24c matches the crowd."
       },
       {
         "side": "LAR by 7-14",
         "resting": "894 @ 13-14c",
         "exposure": 143.91,
         "exposure_text": "+$144",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-26T00:55:00Z",
+        "move": "Hold price at 13c",
+        "when": "needs 50+ crowd trades under 13c (now 10)",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-24T00:41:22Z"
+        "also": "Also: paid balancing starts 6:55pm CT",
+        "last_fill": "2026-12-24T00:41:22Z",
+        "lag_note": "Crowd is quiet here (10 traded)."
       }
     ],
     "sections": [
@@ -86,7 +94,10 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): LAR by 7-14, SEA by 1-6, SEA by 7-14, SEA by 15+.",
+          "LAR by 7-14: 384 behind. Crowd is quiet here (10 traded).",
+          "SEA by 1-6: 360 behind. Price 24c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -144,7 +155,7 @@
         "held": 6.0,
         "resting": 894.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.13
       },
       {
@@ -160,7 +171,7 @@
         "held": 30.1,
         "resting": 579.9,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.24
       },
       {
@@ -168,7 +179,7 @@
         "held": 160.3,
         "resting": 424.9,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.22
       },
       {
@@ -176,44 +187,14 @@
         "held": 74.7,
         "resting": 825.3,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.19
       }
     ],
     "book": "W17-LARSEA",
-    "ts": "2026-12-25T22:15:03Z"
+    "ts": "2026-12-25T22:17:03Z"
   },
   "posts": [
-    {
-      "id": "1798039407650-e34afa",
-      "ts": "2026-12-23T15:23:27Z",
-      "book": "W17-LARSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,203 resting. Next: Even-done check, Fri 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798040313806-b59bdc",
-      "ts": "2026-12-23T15:36:23Z",
-      "book": "W17-LARSEA",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 72: LAR by 1-6 x72 at 19c. Worst line -$58.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 72.0,
-        "fills": [
-          {
-            "side": "LAR by 1-6",
-            "price": 0.19,
-            "qty": 72.0
-          }
-        ]
-      }
-    },
     {
       "id": "1798040596290-0c20ad",
       "ts": "2026-12-23T15:43:16Z",
@@ -3325,6 +3306,26 @@
       "text": "Checkpoint: worst line -$240. Lagging: SEA by 1-6, SEA by 7-14, SEA by 15+ +more.",
       "severity": "info",
       "title": "Checkpoint"
+    },
+    {
+      "id": "1798236963294-163d07",
+      "ts": "2026-12-25T22:16:03Z",
+      "book": "W17-LARSEA",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$240, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1798237023568-e05762",
+      "ts": "2026-12-25T22:17:03Z",
+      "book": "W17-LARSEA",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$240, goal -$150. Next: Even-done check, 6:45pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
