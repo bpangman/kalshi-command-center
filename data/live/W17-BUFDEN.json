@@ -1,6 +1,6 @@
 {
   "key": "W17-BUFDEN",
-  "generated_at": "2026-12-25T21:20:24.498862Z",
+  "generated_at": "2026-12-25T21:21:46.427398Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -173,34 +173,9 @@
       }
     ],
     "book": "W17-BUFDEN",
-    "ts": "2026-12-25T21:19:48Z"
+    "ts": "2026-12-25T21:20:48Z"
   },
   "posts": [
-    {
-      "id": "1798081704290-b4febc",
-      "ts": "2026-12-24T03:06:21Z",
-      "book": "W17-BUFDEN",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Sold 4: BUF by 1-6 x2 at 25c, DEN by 1-6 x2 at 21c. Worst line -$243.",
-      "severity": "info",
-      "title": "Fills",
-      "data": {
-        "total": 4.0,
-        "fills": [
-          {
-            "side": "BUF by 1-6",
-            "price": 0.25,
-            "qty": 2.0
-          },
-          {
-            "side": "DEN by 1-6",
-            "price": 0.21,
-            "qty": 2.0
-          }
-        ]
-      }
-    },
     {
       "id": "1798081833702-24af28",
       "ts": "2026-12-24T03:10:33Z",
@@ -3594,18 +3569,19 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798233628329-5a08dd",
+      "ts": "2026-12-25T21:20:26Z",
+      "book": "W17-BUFDEN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP clipped DEN7TO14 177 -> 64@0.14 (REPLENISH batch #1): held 723, cap 788 [tighten 1.11x]",
+      "severity": "info",
+      "title": "Bot note"
     }
   ],
   "audits": [
-    {
-      "id": "1798000920130-6019ae",
-      "ts": "2026-12-23T04:42:00Z",
-      "book": "W17-BUFDEN",
-      "kind": "audit",
-      "source": "bot",
-      "text": "+395 on DEN 1-6 @ 0.20 (maker)\n+385 on BUF 1-6 @ 0.24 (maker)\nworst outcome now +12\nheld 395/0/0/385/0/0\nIf the game ends... you make\nDEN 1-6: -224 (-0.9% of bankroll)\nDEN 7-14: +171 (+0.7% of bankroll)\nDEN 15+: +171 (+0.7% of bankroll)\nBUF 1-6: -214 (-0.8% of bankroll)\nBUF 7-14: +171 (+0.7% of bankroll)\nBUF 15+: +171 (+0.7% of bankroll)",
-      "severity": "warn"
-    },
     {
       "id": "1798002382825-dcba09",
       "ts": "2026-12-23T05:06:22Z",
@@ -4496,6 +4472,15 @@
       "source": "auditor",
       "text": "Kalshi AUDITOR (W17-BUFDEN): 1 order(s) with an unsafe price. Check the command center.",
       "severity": "critical"
+    },
+    {
+      "id": "1798233626500-4918ca",
+      "ts": "2026-12-25T21:20:26Z",
+      "book": "W17-BUFDEN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Lopsided: DEN 7-14 worst outcome -19\nIf the game ends... you make\nDEN 1-6: -68 (-0.3% of bankroll)\nDEN 7-14: -80 (-0.3% of bankroll)\nDEN 15+: +643 (+2.5% of bankroll)\nBUF 1-6: -18 (-0.1% of bankroll)\nBUF 7-14: -33 (-0.1% of bankroll)\nBUF 15+: -59 (-0.2% of bankroll)",
+      "severity": "warn"
     }
   ]
 }
