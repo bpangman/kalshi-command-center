@@ -1,6 +1,6 @@
 {
   "key": "W17-GBCHI",
-  "generated_at": "2026-12-25T17:51:47.826198Z",
+  "generated_at": "2026-12-25T17:53:13.861534Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -26,7 +26,7 @@
         "exposure": -76.71,
         "exposure_text": "-$77",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$158); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$154); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-25T17:40:09Z"
@@ -37,7 +37,7 @@
         "exposure": -28.78,
         "exposure_text": "-$29",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$158); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$154); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-25T17:48:40Z"
@@ -57,16 +57,16 @@
       },
       {
         "side": "CHI by 7-14",
-        "resting": "241 @ 21-23c",
+        "resting": "189 @ 22-23c",
         "exposure": 102.29,
         "exposure_text": "+$102",
-        "move": "Hold price at 21c",
-        "when": "crowd pays 21c; steps down 1c only if it trades lower",
-        "at": null,
+        "move": "Step price down 1c (22c to 21c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-25T17:52:55Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-25T17:40:09Z",
-        "lag_note": "Price 21c matches the crowd."
+        "lag_note": "Steps to 21c at the next check."
       },
       {
         "side": "GB by 15+",
@@ -94,7 +94,7 @@
         "lines": [
           "Lagging (150+ behind the leader): CHI by 1-6, CHI by 7-14, GB by 15+.",
           "GB by 15+: 213 behind. Price 8c is at its floor.",
-          "CHI by 7-14: 188 behind. Price 21c matches the crowd.",
+          "CHI by 7-14: 188 behind. Steps to 21c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -102,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$86 is better than -$158.",
+          "Gate open: worst line -$86 is better than -$154.",
           "Batches used: 4 (max 3 per side)."
         ]
       },
@@ -110,7 +110,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$158, worst line -$86; spent $11 of $100.",
+          "Paid balancing is running: plan -$154, worst line -$86; spent $11 of $100.",
           "Kickoff 12:00pm CT: the in-game engine takes over."
         ]
       },
@@ -143,7 +143,7 @@
         "resting": 241.0,
         "target": null,
         "status": "lagging",
-        "price": 0.21
+        "price": 0.22
       },
       {
         "label": "CHI by 15+",
@@ -179,29 +179,9 @@
       }
     ],
     "book": "W17-GBCHI",
-    "ts": "2026-12-25T17:50:55Z"
+    "ts": "2026-12-25T17:52:55Z"
   },
   "posts": [
-    {
-      "id": "1798082787883-0632fc",
-      "ts": "2026-12-24T03:26:27Z",
-      "book": "W17-GBCHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,258 resting. Next: Even-done check, Fri 11:30am CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798083691115-422553",
-      "ts": "2026-12-24T03:41:31Z",
-      "book": "W17-GBCHI",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,258 resting. Next: Even-done check, Fri 11:30am CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798084594680-89ef11",
       "ts": "2026-12-24T03:56:34Z",
@@ -3738,6 +3718,26 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798221175828-36712c",
+      "ts": "2026-12-25T17:52:46Z",
+      "book": "W17-GBCHI",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP decrease CHI7TO14: resting 241 -> 189 (held 512 + resting was over the cap 702 = 1.08x; tighten p",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1798221175829-9d65a2",
+      "ts": "2026-12-25T17:52:46Z",
+      "book": "W17-GBCHI",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Kalshi refused a post on CHI by 7-14 (47 at 21c): [{'code': 'same_price_repost_blocked', 'message': 'same-pric.",
+      "severity": "warn",
+      "title": "Post refused"
     }
   ],
   "audits": [
