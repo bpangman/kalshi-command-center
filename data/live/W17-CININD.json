@@ -1,6 +1,6 @@
 {
   "key": "W17-CININD",
-  "generated_at": "2026-12-26T18:30:27.135603Z",
+  "generated_at": "2026-12-26T18:31:46.433094Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -36,42 +36,50 @@
         "resting": "578 @ 21-23c",
         "exposure": 370.62,
         "exposure_text": "+$371",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 3:10pm CT, up to $100 in all",
-        "at": "2026-12-26T21:10:00Z",
+        "move": "Hold price at 21c",
+        "when": "crowd pays 21c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-26T16:16:50Z"
+        "also": "Also: paid balancing starts 3:10pm CT",
+        "last_fill": "2026-12-26T16:16:50Z",
+        "lag_note": "Price 21c matches the crowd."
       },
       {
         "side": "IND by 1-6",
-        "resting": "577 @ 12-14c",
+        "resting": "899 @ 11-14c",
         "exposure": 392.57,
         "exposure_text": "+$393",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 3:10pm CT, up to $100 in all",
-        "at": "2026-12-26T21:10:00Z",
+        "move": "Hold price at 11c",
+        "when": "next cent is under the crowd price (10.2c)",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-26T18:10:16Z"
+        "also": "Also: paid balancing starts 3:10pm CT",
+        "last_fill": "2026-12-26T18:10:16Z",
+        "lag_note": "Price 11c is at its floor."
       },
       {
         "side": "IND by 15+",
-        "resting": "650 @ 5-7c",
+        "resting": "760 @ 3-7c",
         "exposure": 450.62,
         "exposure_text": "+$451",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 3:10pm CT, up to $100 in all",
-        "at": "2026-12-26T21:10:00Z",
-        "stuck": false
+        "move": "Hold price at 3c",
+        "when": "crowd pays 3.7c; steps down 1c only if it trades lower",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing starts 3:10pm CT",
+        "lag_note": "Price 3c matches the crowd."
       },
       {
         "side": "IND by 7-14",
-        "resting": "632 @ 7-8c",
+        "resting": "900 @ 6-8c",
         "exposure": 450.62,
         "exposure_text": "+$451",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 3:10pm CT, up to $100 in all",
-        "at": "2026-12-26T21:10:00Z",
-        "stuck": false
+        "move": "Hold price at 6c",
+        "when": "crowd pays 6c; steps down 1c only if it trades lower",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing starts 3:10pm CT",
+        "lag_note": "Price 6c matches the crowd."
       }
     ],
     "sections": [
@@ -84,7 +92,10 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): CIN by 1-6, IND by 1-6, IND by 7-14, IND by 15+.",
+          "IND by 7-14: 760 behind. Price 6c matches the crowd.",
+          "IND by 15+: 760 behind. Price 3c matches the crowd.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -134,7 +145,7 @@
         "held": 80.0,
         "resting": 578.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.21
       },
       {
@@ -158,7 +169,7 @@
         "held": 58.0,
         "resting": 577.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.12
       },
       {
@@ -166,7 +177,7 @@
         "held": 0.0,
         "resting": 632.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.07
       },
       {
@@ -174,44 +185,14 @@
         "held": 0.0,
         "resting": 650.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.05
       }
     ],
     "book": "W17-CININD",
-    "ts": "2026-12-26T18:30:02Z"
+    "ts": "2026-12-26T18:31:02Z"
   },
   "posts": [
-    {
-      "id": "1798120952583-df268b",
-      "ts": "2026-12-24T14:02:32Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,342 resting. Next: Even-done check, Sat 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798121858481-e5dd64",
-      "ts": "2026-12-24T14:17:38Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,342 resting. Next: Even-done check, Sat 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798122764060-0e5f78",
-      "ts": "2026-12-24T14:32:44Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,342 resting. Next: Even-done check, Sat 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798123669870-a80e97",
       "ts": "2026-12-24T14:47:49Z",
@@ -3457,6 +3438,35 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798309860083-65061c",
+      "ts": "2026-12-26T18:31:00Z",
+      "book": "W17-CININD",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nIND 1-6: +393 (+1.6% of bankroll)\nIND 7-14: +451 (+1.8% of bankroll)\nIND 15+: +451 (+1.8% of bankroll)\nCIN 1-6: +371 (+1.5% of bankroll)\nCIN 7-14: -167 (-0.7% of bankroll)\nCIN 15+: -309 (-1.3% of bankroll)\nCollected $451 premium ($0 fees) | Paper margin over fair $20 (not realized until settlement)\nEvent: IND 7-14: IND 0-0, Q0 0:00; CIN 7-14: CIN 0-0, Q0 0:00\nheld / resting\nIND 1-6: 58 / 577\nIND 7-14: 0 / 632\nIND 15+: 0 / 650\nCIN 1-6: 80 / 578\nCIN 7-14: 618 / 142\nCIN 15+: 760 / 140\nPosted book 1.14 | Sold avg 1.078 | Worst now -72 | Cash free $2500\nAnchor age 0s | Last fill 500s ago",
+      "severity": "info"
+    },
+    {
+      "id": "1798309862456-e6d0a4",
+      "ts": "2026-12-26T18:31:01Z",
+      "book": "W17-CININD",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Checkpoint: worst line -$309. Lagging: IND by 1-6, IND by 7-14, IND by 15+ +more.",
+      "severity": "info",
+      "title": "Checkpoint"
+    },
+    {
+      "id": "1798309862466-134a49",
+      "ts": "2026-12-26T18:31:02Z",
+      "book": "W17-CININD",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 3:30pm CT. Worst line -$309, goal -$150. Next: Even-done check, 3:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
