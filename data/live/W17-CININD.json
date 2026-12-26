@@ -1,10 +1,10 @@
 {
   "key": "W17-CININD",
-  "generated_at": "2026-12-26T20:38:10.782551Z",
+  "generated_at": "2026-12-26T20:39:28.712913Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 3:30pm CT. Worst line -$259, goal -$150.",
+    "headline": "Building toward kickoff 3:30pm CT. Worst line -$250, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "CIN by 15+",
         "resting": "140 @ 36-37c",
-        "exposure": -259.25,
-        "exposure_text": "-$259",
+        "exposure": -249.87,
+        "exposure_text": "-$250",
         "move": "Holding",
         "when": "no move planned until the even-done check at 3:00pm CT",
         "at": null,
@@ -23,8 +23,8 @@
       {
         "side": "CIN by 7-14",
         "resting": "142 @ 29c",
-        "exposure": -117.25,
-        "exposure_text": "-$117",
+        "exposure": -107.87,
+        "exposure_text": "-$108",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
@@ -33,9 +33,9 @@
       },
       {
         "side": "IND by 1-6",
-        "resting": "388 @ 13-14c",
-        "exposure": 8.89,
-        "exposure_text": "+$9",
+        "resting": "388 @ 12-14c",
+        "exposure": 18.27,
+        "exposure_text": "+$18",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
@@ -43,10 +43,23 @@
         "last_fill": "2026-12-26T20:22:29Z"
       },
       {
+        "side": "IND by 7-14",
+        "resting": "715 @ 6-8c",
+        "exposure": 325.13,
+        "exposure_text": "+$325",
+        "move": "Step price down 1c (6c to 5c)",
+        "when": "if no fill by 2:47pm CT (FILLFAIR: 10 min with no fill)",
+        "at": "2026-12-26T20:47:37Z",
+        "stuck": false,
+        "also": "Also: paid balancing starts 3:10pm CT",
+        "last_fill": "2026-12-26T20:37:37Z",
+        "lag_note": "Steps to 5c if no fill by 2:47pm CT."
+      },
+      {
         "side": "CIN by 1-6",
         "resting": "578 @ 21-23c",
-        "exposure": 420.75,
-        "exposure_text": "+$421",
+        "exposure": 430.13,
+        "exposure_text": "+$430",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
@@ -56,23 +69,10 @@
         "lag_note": "Price 21c matches the crowd."
       },
       {
-        "side": "IND by 7-14",
-        "resting": "871 @ 6-8c",
-        "exposure": 472.12,
-        "exposure_text": "+$472",
-        "move": "Step price down 1c (6c to 5c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-26T20:37:39Z",
-        "stuck": false,
-        "also": "Also: paid balancing starts 3:10pm CT",
-        "last_fill": "2026-12-26T20:21:07Z",
-        "lag_note": "Steps to 5c at the next check."
-      },
-      {
         "side": "IND by 15+",
         "resting": "760 @ 3-7c",
-        "exposure": 500.75,
-        "exposure_text": "+$501",
+        "exposure": 510.13,
+        "exposure_text": "+$510",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
@@ -85,7 +85,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 3:30pm CT. Sold 1,978, 2,880 resting. Worst line -$259 (goal -$150)."
+          "Pregame build, kickoff 3:30pm CT. Sold 2,135, 2,723 resting. Worst line -$250 (goal -$150)."
         ]
       },
       {
@@ -93,7 +93,7 @@
         "lines": [
           "Lagging (150+ behind the leader): CIN by 1-6, IND by 7-14, IND by 15+.",
           "IND by 15+: 760 behind. No crowd trade data yet.",
-          "IND by 7-14: 731 behind. Steps to 5c at the next check.",
+          "CIN by 1-6: 680 behind. Price 21c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -101,7 +101,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$259).",
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$250).",
           "Batches used: 2 (max 3 per side)."
         ]
       },
@@ -166,15 +166,15 @@
       {
         "label": "IND by 1-6",
         "held": 491.9,
-        "resting": 388.1,
+        "resting": 388.0,
         "target": null,
         "status": "even",
-        "price": 0.13
+        "price": 0.12
       },
       {
         "label": "IND by 7-14",
-        "held": 28.6,
-        "resting": 871.4,
+        "held": 185.0,
+        "resting": 715.0,
         "target": null,
         "status": "lagging",
         "price": 0.06
@@ -189,7 +189,7 @@
       }
     ],
     "book": "W17-CININD",
-    "ts": "2026-12-26T20:37:39Z"
+    "ts": "2026-12-26T20:38:40Z"
   },
   "posts": [
     {
@@ -3931,6 +3931,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "House v2 T-60 table\nIf the game ends... you make\nIND 1-6: +9 (+0.0% of bankroll)\nIND 7-14: +472 (+1.9% of bankroll)\nIND 15+: +501 (+2.0% of bankroll)\nCIN 1-6: +421 (+1.7% of bankroll)\nCIN 7-14: -117 (-0.5% of bankroll)\nCIN 15+: -259 (-1.1% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798317537604-16c55b",
+      "ts": "2026-12-26T20:38:57Z",
+      "book": "W17-CININD",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+156 on IND 7-14 @ 0.06 (maker)\nworst outcome now -32\nheld 492/185/0/80/618/760\nIf the game ends... you make\nIND 1-6: +18 (+0.1% of bankroll)\nIND 7-14: +325 (+1.3% of bankroll)\nIND 15+: +510 (+2.1% of bankroll)\nCIN 1-6: +430 (+1.8% of bankroll)\nCIN 7-14: -108 (-0.4% of bankroll)\nCIN 15+: -250 (-1.0% of bankroll)",
       "severity": "warn"
     }
   ]
