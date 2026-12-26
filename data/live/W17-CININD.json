@@ -1,6 +1,6 @@
 {
   "key": "W17-CININD",
-  "generated_at": "2026-12-26T21:02:27.115573Z",
+  "generated_at": "2026-12-26T21:03:45.663371Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -51,7 +51,9 @@
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
         "stuck": false,
-        "last_fill": "2026-12-26T20:22:29Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-26T20:22:29Z",
+        "lag_note": "Price 12c is at its floor."
       },
       {
         "side": "IND by 7-14",
@@ -60,7 +62,7 @@
         "exposure_text": "+$390",
         "move": "Step price down 1c (7c to 6c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-26T21:01:46Z",
+        "at": "2026-12-26T21:02:46Z",
         "stuck": false,
         "also": "Also: paid balancing starts 3:10pm CT",
         "last_fill": "2026-12-26T20:49:59Z",
@@ -89,7 +91,7 @@
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): IND by 7-14, IND by 15+.",
+          "Lagging (150+ behind the leader): IND by 1-6, IND by 7-14, IND by 15+.",
           "IND by 15+: 760 behind. No crowd trade data yet.",
           "IND by 7-14: 492 behind. Steps to 6c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
@@ -160,7 +162,7 @@
         "held": 491.9,
         "resting": 308.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.12
       },
       {
@@ -181,28 +183,9 @@
       }
     ],
     "book": "W17-CININD",
-    "ts": "2026-12-26T21:01:46Z"
+    "ts": "2026-12-26T21:02:46Z"
   },
   "posts": [
-    {
-      "id": "1798153524923-70e8d5",
-      "ts": "2026-12-24T23:05:24Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nIND 1-6: +2 (+0.0% of bankroll)\nIND 7-14: +2 (+0.0% of bankroll)\nIND 15+: +2 (+0.0% of bankroll)\nCIN 1-6: +2 (+0.0% of bankroll)\nCIN 7-14: +2 (+0.0% of bankroll)\nCIN 15+: -6 (-0.0% of bankroll)\nCollected $2 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nIND 1-6: 0 / 518\nIND 7-14: 0 / 489\nIND 15+: 0 / 478\nCIN 1-6: 0 / 578\nCIN 7-14: 0 / 618\nCIN 15+: 8 / 653\nPosted book 1.09 | Sold avg 1.079 | Worst now -15 | Cash free $2500\nAnchor age 0s | Last fill 17624s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1798154022236-9ef902",
-      "ts": "2026-12-24T23:13:42Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,334 resting. Next: Even-done check, Sat 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798154927975-575cc7",
       "ts": "2026-12-24T23:28:47Z",
@@ -3567,6 +3550,36 @@
       "source": "bot",
       "text": "If the game ends... you make\nIND 1-6: +166 (+0.7% of bankroll)\nIND 7-14: +390 (+1.6% of bankroll)\nIND 15+: +658 (+2.7% of bankroll)\nCIN 1-6: +50 (+0.2% of bankroll)\nCIN 7-14: -77 (-0.3% of bankroll)\nCIN 15+: -102 (-0.4% of bankroll)\nCollected $658 premium ($0 fees) | Paper margin over fair $36 (not realized until settlement)\nEvent: IND 7-14: IND 0-0, Q0 0:00; CIN 7-14: CIN 0-0, Q0 0:00\nheld / resting\nIND 1-6: 492 / 308\nIND 7-14: 268 / 532\nIND 15+: 0 / 760\nCIN 1-6: 608 / 152\nCIN 7-14: 735 / 25\nCIN 15+: 760 / 40\nPosted book 1.13 | Sold avg 1.048 | Worst now +32 | Cash free $2500\nAnchor age 21s | Last fill 45s ago",
       "severity": "info"
+    },
+    {
+      "id": "1798318966472-02700d",
+      "ts": "2026-12-26T21:02:46Z",
+      "book": "W17-CININD",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 3:30pm CT. Worst line -$102, goal -$150. Next: Paid balancing starts, 3:10pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1798319006691-83a04a",
+      "ts": "2026-12-26T21:01:14Z",
+      "book": "W17-CININD",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 77: CIN by 7-14 x77 at 27c. Worst line -$102.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 77.0,
+        "fills": [
+          {
+            "side": "CIN by 7-14",
+            "price": 0.27,
+            "qty": 77.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
