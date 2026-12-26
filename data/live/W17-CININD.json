@@ -1,19 +1,19 @@
 {
   "key": "W17-CININD",
-  "generated_at": "2026-12-26T20:43:24.950440Z",
+  "generated_at": "2026-12-26T20:44:46.187524Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 3:30pm CT. Worst line -$250, goal -$150.",
+    "headline": "Building toward kickoff 3:30pm CT. Worst line -$139, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
     "moves": [
       {
         "side": "CIN by 15+",
-        "resting": "140 @ 36-37c",
-        "exposure": -249.87,
-        "exposure_text": "-$250",
+        "resting": "140 @ 37c",
+        "exposure": -138.99,
+        "exposure_text": "-$139",
         "move": "Holding",
         "when": "no move planned until the even-done check at 3:00pm CT",
         "at": null,
@@ -22,9 +22,9 @@
       },
       {
         "side": "CIN by 7-14",
-        "resting": "142 @ 29c",
-        "exposure": -107.87,
-        "exposure_text": "-$108",
+        "resting": "142 @ 27-29c",
+        "exposure": 3.01,
+        "exposure_text": "+$3",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
@@ -32,23 +32,32 @@
         "last_fill": "2026-12-26T14:51:08Z"
       },
       {
-        "side": "IND by 1-6",
-        "resting": "388 @ 12-14c",
-        "exposure": 18.27,
-        "exposure_text": "+$18",
+        "side": "CIN by 1-6",
+        "resting": "152 @ 21-23c",
+        "exposure": 13.01,
+        "exposure_text": "+$13",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
         "stuck": false,
-        "also": "Also: price step",
-        "last_fill": "2026-12-26T20:22:29Z",
-        "lag_note": "Price 12c is at its floor."
+        "last_fill": "2026-12-26T20:43:54Z"
+      },
+      {
+        "side": "IND by 1-6",
+        "resting": "388 @ 12-14c",
+        "exposure": 129.15,
+        "exposure_text": "+$129",
+        "move": "Paid balancing (trickle)",
+        "when": "starts 3:10pm CT, up to $100 in all",
+        "at": "2026-12-26T21:10:00Z",
+        "stuck": false,
+        "last_fill": "2026-12-26T20:22:29Z"
       },
       {
         "side": "IND by 7-14",
         "resting": "715 @ 6-8c",
-        "exposure": 325.13,
-        "exposure_text": "+$325",
+        "exposure": 436.01,
+        "exposure_text": "+$436",
         "move": "Step price down 1c (6c to 5c)",
         "when": "if no fill by 2:47pm CT (FILLFAIR: 10 min with no fill)",
         "at": "2026-12-26T20:47:37Z",
@@ -58,23 +67,10 @@
         "lag_note": "Steps to 5c if no fill by 2:47pm CT."
       },
       {
-        "side": "CIN by 1-6",
-        "resting": "578 @ 21-23c",
-        "exposure": 430.13,
-        "exposure_text": "+$430",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 3:10pm CT, up to $100 in all",
-        "at": "2026-12-26T21:10:00Z",
-        "stuck": false,
-        "also": "Also: price step",
-        "last_fill": "2026-12-26T16:16:50Z",
-        "lag_note": "Price 21c matches the crowd."
-      },
-      {
         "side": "IND by 15+",
         "resting": "760 @ 3-7c",
-        "exposure": 510.13,
-        "exposure_text": "+$510",
+        "exposure": 621.01,
+        "exposure_text": "+$621",
         "move": "Paid balancing (trickle)",
         "when": "starts 3:10pm CT, up to $100 in all",
         "at": "2026-12-26T21:10:00Z",
@@ -87,15 +83,15 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 3:30pm CT. Sold 2,135, 2,723 resting. Worst line -$250 (goal -$150)."
+          "Pregame build, kickoff 3:30pm CT. Sold 2,663, 2,297 resting. Worst line -$139 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): CIN by 1-6, IND by 1-6, IND by 7-14, IND by 15+.",
+          "Lagging (150+ behind the leader): IND by 7-14, IND by 15+.",
           "IND by 15+: 760 behind. No crowd trade data yet.",
-          "CIN by 1-6: 680 behind. Price 21c matches the crowd.",
+          "IND by 7-14: 575 behind. Steps to 5c if no fill by 2:47pm CT.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -103,8 +99,8 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$250).",
-          "Batches used: 2 (max 3 per side)."
+          "Gate open: worst line -$139 is better than -$200.",
+          "Batches used: 3 (max 3 per side)."
         ]
       },
       {
@@ -143,10 +139,10 @@
     "sides": [
       {
         "label": "CIN by 1-6",
-        "held": 80.0,
-        "resting": 578.0,
+        "held": 608.0,
+        "resting": 152.0,
         "target": null,
-        "status": "lagging",
+        "status": "even",
         "price": 0.21
       },
       {
@@ -155,7 +151,7 @@
         "resting": 142.0,
         "target": null,
         "status": "even",
-        "price": 0.29
+        "price": 0.27
       },
       {
         "label": "CIN by 15+",
@@ -163,14 +159,14 @@
         "resting": 140.0,
         "target": null,
         "status": "even",
-        "price": 0.36
+        "price": 0.37
       },
       {
         "label": "IND by 1-6",
         "held": 491.9,
         "resting": 388.0,
         "target": null,
-        "status": "lagging",
+        "status": "even",
         "price": 0.12
       },
       {
@@ -191,29 +187,9 @@
       }
     ],
     "book": "W17-CININD",
-    "ts": "2026-12-26T20:42:41Z"
+    "ts": "2026-12-26T20:44:41Z"
   },
   "posts": [
-    {
-      "id": "1798144058477-9091b5",
-      "ts": "2026-12-24T20:27:38Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,334 resting. Next: Even-done check, Sat 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798144964315-813729",
-      "ts": "2026-12-24T20:42:44Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,334 resting. Next: Even-done check, Sat 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798145870212-0d1699",
       "ts": "2026-12-24T20:57:50Z",
@@ -3542,6 +3518,26 @@
         "contracts": 267.0,
         "rows": 1
       }
+    },
+    {
+      "id": "1798317861561-aaa4bf",
+      "ts": "2026-12-26T20:44:16Z",
+      "book": "W17-CININD",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: CIN by 1-6 at 21c (528 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1798317881616-ab525f",
+      "ts": "2026-12-26T20:44:41Z",
+      "book": "W17-CININD",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 3:30pm CT. Worst line -$139, goal -$150. Next: Even-done check, 3:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
