@@ -1,10 +1,10 @@
 {
   "key": "W17-CININD",
-  "generated_at": "2026-12-26T23:13:47.440058Z",
+  "generated_at": "2026-12-26T23:15:05.399822Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$12.",
+    "headline": "In game (Ingame). Worst line -$7.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 3,903, 1,063 resting. Worst line -$12. Game 51% done."
+          "In game (Ingame). Sold 3,962, 1,191 resting. Worst line -$7. Game 52% done."
         ]
       },
       {
@@ -69,8 +69,8 @@
       },
       {
         "label": "IND by 1-6",
-        "held": 783.9,
-        "resting": 75.0,
+        "held": 842.6,
+        "resting": 16.3,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "IND by 15+",
         "held": 0.0,
-        "resting": 672.0,
+        "resting": 859.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W17-CININD",
-    "ts": "2026-12-26T23:13:17Z"
+    "ts": "2026-12-26T23:14:17Z"
   },
   "posts": [
-    {
-      "id": "1798181188418-727e42",
-      "ts": "2026-12-25T06:46:28Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,334 resting. Next: Even-done check, Sat 3:00pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798182094184-a12834",
       "ts": "2026-12-25T07:01:34Z",
@@ -3723,6 +3713,31 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798326897637-4adb48",
+      "ts": "2026-12-26T23:14:14Z",
+      "book": "W17-CININD",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 60: IND by 1-6 x59 at 8c, CIN by 7-14 x1 at 34c. Worst line -$7.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 60.0,
+        "fills": [
+          {
+            "side": "IND by 1-6",
+            "price": 0.08,
+            "qty": 59.0
+          },
+          {
+            "side": "CIN by 7-14",
+            "price": 0.34,
+            "qty": 1.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
@@ -4336,6 +4351,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1798326895835-96e214",
+      "ts": "2026-12-26T23:14:55Z",
+      "book": "W17-CININD",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+54 on IND 1-6 @ 0.15 (maker)\n+1 on CIN 7-14 @ 0.34 (maker)\n+59 on IND 1-6 @ 0.08 (maker)\nworst outcome now +19\nheld 843/543/0/859/859/859\nIf the game ends... you make\nIND 1-6: +9 (+0.0% of bankroll)\nIND 7-14: +309 (+1.3% of bankroll)\nIND 15+: +852 (+3.5% of bankroll)\nCIN 1-6: -7 (-0.0% of bankroll)\nCIN 7-14: -7 (-0.0% of bankroll)\nCIN 15+: -7 (-0.0% of bankroll)",
       "severity": "warn"
     }
   ]
