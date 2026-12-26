@@ -1,10 +1,10 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-26T22:04:58.025895Z",
+  "generated_at": "2026-12-26T22:06:17.233129Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:00pm CT. Worst line -$270, goal -$150.",
+    "headline": "Building toward kickoff 7:00pm CT. Worst line -$261, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,8 +12,8 @@
       {
         "side": "MIN by 7-14",
         "resting": "183 @ 27c",
-        "exposure": -270.14,
-        "exposure_text": "-$270",
+        "exposure": -261.12,
+        "exposure_text": "-$261",
         "move": "Holding",
         "when": "no move planned until the even-done check at 6:30pm CT",
         "at": null,
@@ -23,8 +23,8 @@
       {
         "side": "WAS by 1-6",
         "resting": "265 @ 14-16c",
-        "exposure": -153.82,
-        "exposure_text": "-$154",
+        "exposure": -144.8,
+        "exposure_text": "-$145",
         "move": "Paid balancing (trickle)",
         "when": "starts 6:40pm CT, up to $100 in all",
         "at": "2026-12-27T00:40:00Z",
@@ -32,10 +32,23 @@
         "last_fill": "2026-12-26T21:04:49Z"
       },
       {
+        "side": "MIN by 1-6",
+        "resting": "739 @ 21-24c",
+        "exposure": 124.88,
+        "exposure_text": "+$125",
+        "move": "Hold price at 21c",
+        "when": "crowd pays 22c; steps down 1c only if it trades lower",
+        "at": null,
+        "stuck": false,
+        "also": "Also: paid balancing starts 6:40pm CT",
+        "last_fill": "2026-12-26T22:04:49Z",
+        "lag_note": "Price 21c matches the crowd."
+      },
+      {
         "side": "WAS by 15+",
         "resting": "627 @ 5-6c",
-        "exposure": 133.43,
-        "exposure_text": "+$133",
+        "exposure": 142.45,
+        "exposure_text": "+$142",
         "move": "Hold price at 5c",
         "when": "needs 50+ crowd trades under 5c (now 1)",
         "at": null,
@@ -45,22 +58,10 @@
         "lag_note": "Crowd is quiet here (1 traded)."
       },
       {
-        "side": "MIN by 1-6",
-        "resting": "586 @ 22-24c",
-        "exposure": 156.86,
-        "exposure_text": "+$157",
-        "move": "Hold price at 22c",
-        "when": "crowd pays 22c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing starts 6:40pm CT",
-        "lag_note": "Price 22c matches the crowd."
-      },
-      {
         "side": "MIN by 15+",
         "resting": "900 @ 29-31c",
-        "exposure": 156.86,
-        "exposure_text": "+$157",
+        "exposure": 165.88,
+        "exposure_text": "+$166",
         "move": "Hold price at 29c",
         "when": "crowd pays 29c; steps down 1c only if it trades lower",
         "at": null,
@@ -71,8 +72,8 @@
       {
         "side": "WAS by 7-14",
         "resting": "900 @ 8-9c",
-        "exposure": 156.86,
-        "exposure_text": "+$157",
+        "exposure": 165.88,
+        "exposure_text": "+$166",
         "move": "Hold price at 8c",
         "when": "no crowd trade data yet",
         "at": null,
@@ -85,15 +86,15 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:00pm CT. Sold 761, 3,461 resting. Worst line -$270 (goal -$150)."
+          "Pregame build, kickoff 7:00pm CT. Sold 802, 3,420 resting. Worst line -$261 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
           "Lagging (150+ behind the leader): MIN by 1-6, MIN by 15+, WAS by 7-14, WAS by 15+.",
-          "MIN by 1-6: 427 behind. Price 22c matches the crowd.",
           "MIN by 15+: 427 behind. Price 29c matches the crowd.",
+          "WAS by 7-14: 427 behind. No crowd trade data yet.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -101,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$270).",
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$261).",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -141,8 +142,8 @@
     "sides": [
       {
         "label": "MIN by 1-6",
-        "held": 0.0,
-        "resting": 586.0,
+        "held": 41.0,
+        "resting": 545.0,
         "target": null,
         "status": "lagging",
         "price": 0.22
@@ -189,7 +190,7 @@
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-26T22:04:22Z"
+    "ts": "2026-12-26T22:05:22Z"
   },
   "posts": [
     {
@@ -3328,15 +3329,6 @@
   ],
   "audits": [
     {
-      "id": "1798150204958-c73943",
-      "ts": "2026-12-24T22:10:04Z",
-      "book": "W17-WASMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-WASMIN): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
-    {
       "id": "1798152023570-36cff0",
       "ts": "2026-12-24T22:40:23Z",
       "book": "W17-WASMIN",
@@ -4225,6 +4217,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+84 on WAS 1-6 @ 0.14 (maker)\nworst outcome now -146\nheld 0/427/0/311/0/23\nIf the game ends... you make\nMIN 1-6: +157 (+0.8% of bankroll)\nMIN 7-14: -270 (-1.4% of bankroll)\nMIN 15+: +157 (+0.8% of bankroll)\nWAS 1-6: -154 (-0.8% of bankroll)\nWAS 7-14: +157 (+0.8% of bankroll)\nWAS 15+: +133 (+0.7% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798322755719-c43b72",
+      "ts": "2026-12-26T22:05:55Z",
+      "book": "W17-WASMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+41 on MIN 1-6 @ 0.22 (maker)\n+32 on MIN 15+ @ 0.29 (maker)\nworst outcome now -105\nheld 41/427/32/311/0/23\nIf the game ends... you make\nMIN 1-6: +134 (+0.7% of bankroll)\nMIN 7-14: -252 (-1.3% of bankroll)\nMIN 15+: +143 (+0.7% of bankroll)\nWAS 1-6: -136 (-0.7% of bankroll)\nWAS 7-14: +175 (+0.9% of bankroll)\nWAS 15+: +152 (+0.8% of bankroll)",
       "severity": "warn"
     }
   ]
