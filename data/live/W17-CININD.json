@@ -1,6 +1,6 @@
 {
   "key": "W17-CININD",
-  "generated_at": "2026-12-26T20:46:05.129671Z",
+  "generated_at": "2026-12-26T20:47:29.703764Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -59,12 +59,12 @@
         "exposure": 436.01,
         "exposure_text": "+$436",
         "move": "Step price down 1c (6c to 5c)",
-        "when": "if no fill by 2:47pm CT (FILLFAIR: 10 min with no fill)",
+        "when": "next bot check (no fill for 10+ min)",
         "at": "2026-12-26T20:47:37Z",
         "stuck": false,
         "also": "Also: paid balancing starts 3:10pm CT",
         "last_fill": "2026-12-26T20:37:37Z",
-        "lag_note": "Steps to 5c if no fill by 2:47pm CT."
+        "lag_note": "Steps to 5c at the next check."
       },
       {
         "side": "IND by 15+",
@@ -83,7 +83,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 3:30pm CT. Sold 2,663, 2,297 resting. Worst line -$139 (goal -$150)."
+          "Pregame build, kickoff 3:30pm CT. Sold 2,663, 2,017 resting. Worst line -$139 (goal -$150)."
         ]
       },
       {
@@ -91,7 +91,7 @@
         "lines": [
           "Lagging (150+ behind the leader): IND by 7-14, IND by 15+.",
           "IND by 15+: 760 behind. No crowd trade data yet.",
-          "IND by 7-14: 575 behind. Steps to 5c if no fill by 2:47pm CT.",
+          "IND by 7-14: 575 behind. Steps to 5c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -156,7 +156,7 @@
       {
         "label": "CIN by 15+",
         "held": 760.0,
-        "resting": 140.0,
+        "resting": 40.0,
         "target": null,
         "status": "even",
         "price": 0.37
@@ -164,7 +164,7 @@
       {
         "label": "IND by 1-6",
         "held": 491.9,
-        "resting": 388.0,
+        "resting": 308.0,
         "target": null,
         "status": "even",
         "price": 0.12
@@ -172,7 +172,7 @@
       {
         "label": "IND by 7-14",
         "held": 185.0,
-        "resting": 715.0,
+        "resting": 615.0,
         "target": null,
         "status": "lagging",
         "price": 0.06
@@ -187,18 +187,9 @@
       }
     ],
     "book": "W17-CININD",
-    "ts": "2026-12-26T20:45:41Z"
+    "ts": "2026-12-26T20:46:41Z"
   },
   "posts": [
-    {
-      "id": "1798146280839-e73c2b",
-      "ts": "2026-12-24T21:04:40Z",
-      "book": "W17-CININD",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nIND 1-6: +2 (+0.0% of bankroll)\nIND 7-14: +2 (+0.0% of bankroll)\nIND 15+: +2 (+0.0% of bankroll)\nCIN 1-6: +2 (+0.0% of bankroll)\nCIN 7-14: +2 (+0.0% of bankroll)\nCIN 15+: -6 (-0.0% of bankroll)\nCollected $2 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nIND 1-6: 0 / 518\nIND 7-14: 0 / 489\nIND 15+: 0 / 478\nCIN 1-6: 0 / 578\nCIN 7-14: 0 / 618\nCIN 15+: 8 / 653\nPosted book 1.09 | Sold avg 1.079 | Worst now -15 | Cash free $2500\nAnchor age 0s | Last fill 10380s ago",
-      "severity": "info"
-    },
     {
       "id": "1798146775580-90220f",
       "ts": "2026-12-24T21:12:55Z",
@@ -3547,6 +3538,20 @@
             "qty": 528.0
           }
         ]
+      }
+    },
+    {
+      "id": "1798317981887-79a5ea",
+      "ts": "2026-12-26T20:44:17Z",
+      "book": "W17-CININD",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 153 (TRIM-KEEP row (public bought 1): CIN by 7-14 x117 at 27c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 153.0,
+        "rows": 2
       }
     }
   ],
