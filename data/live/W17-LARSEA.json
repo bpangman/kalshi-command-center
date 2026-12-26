@@ -1,6 +1,6 @@
 {
   "key": "W17-LARSEA",
-  "generated_at": "2026-12-26T01:04:01.816419Z",
+  "generated_at": "2026-12-26T01:05:20.235212Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -26,7 +26,7 @@
         "exposure": -95.06,
         "exposure_text": "-$95",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$181); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$176); up to $100 in all",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-25T23:09:57Z"
@@ -37,18 +37,18 @@
         "exposure": -71.88,
         "exposure_text": "-$72",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$181); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$176); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-26T00:53:01Z"
       },
       {
         "side": "LAR by 1-6",
-        "resting": "147 @ 19-20c",
+        "resting": "95 @ 19-20c",
         "exposure": -52.88,
         "exposure_text": "-$53",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$181); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$176); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-26T00:55:02Z"
@@ -100,7 +100,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$181.",
+          "Gate open: worst line -$99 is better than -$176.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -108,7 +108,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$181, worst line -$99; spent $14 of $100.",
+          "Paid balancing is running: plan -$176, worst line -$99; spent $14 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -177,19 +177,9 @@
       }
     ],
     "book": "W17-LARSEA",
-    "ts": "2026-12-26T01:03:46Z"
+    "ts": "2026-12-26T01:04:47Z"
   },
   "posts": [
-    {
-      "id": "1798081925014-9e3ba6",
-      "ts": "2026-12-24T03:12:05Z",
-      "book": "W17-LARSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,125 resting. Next: Even-done check, Fri 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798082828036-fda555",
       "ts": "2026-12-24T03:27:08Z",
@@ -3514,6 +3504,16 @@
         "contracts": 16.0,
         "rows": 1
       }
+    },
+    {
+      "id": "1798247087305-2c8c6b",
+      "ts": "2026-12-26T01:04:33Z",
+      "book": "W17-LARSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP decrease LAR1TO6: resting 147 -> 95 (held 497 + resting was over the cap 593 = 1.12x; tighten pha",
+      "severity": "info",
+      "title": "Bot note"
     }
   ],
   "audits": [
@@ -3902,6 +3902,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: RISK-BREACH (repairs blocked) - repair ledger spent 7.31 over banked margin 6.71",
+      "severity": "warn"
+    },
+    {
+      "id": "1798247114876-660501",
+      "ts": "2026-12-26T01:05:14Z",
+      "book": "W17-LARSEA",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Lopsided: SEA 15+ worst outcome -170\nIf the game ends... you make\nSEA 1-6: +189 (+0.8% of bankroll)\nSEA 7-14: -95 (-0.4% of bankroll)\nSEA 15+: -99 (-0.4% of bankroll)\nLAR 1-6: -53 (-0.2% of bankroll)\nLAR 7-14: -17 (-0.1% of bankroll)\nLAR 15+: -72 (-0.3% of bankroll)",
       "severity": "warn"
     }
   ]
