@@ -1,32 +1,32 @@
 {
   "key": "W17-LARSEA",
-  "generated_at": "2026-12-26T01:06:38.501765Z",
+  "generated_at": "2026-12-26T01:07:56.601559Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$99.",
+    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$114.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
     "moves": [
       {
         "side": "SEA by 15+",
-        "resting": "256 @ 19-20c",
-        "exposure": -99.37,
-        "exposure_text": "-$99",
+        "resting": "233 @ 19-20c",
+        "exposure": -114.0,
+        "exposure_text": "-$114",
         "move": "Holding",
         "when": "no move planned until kickoff at 7:15pm CT",
         "at": null,
         "stuck": false,
-        "last_fill": "2026-12-26T00:57:52Z"
+        "last_fill": "2026-12-26T01:07:19Z"
       },
       {
         "side": "SEA by 7-14",
         "resting": "46 @ 24c",
-        "exposure": -95.06,
-        "exposure_text": "-$95",
+        "exposure": -86.89,
+        "exposure_text": "-$87",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$171); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$161); up to $100 in all",
         "at": null,
         "stuck": true,
         "last_fill": "2026-12-25T23:09:57Z"
@@ -34,10 +34,10 @@
       {
         "side": "LAR by 15+",
         "resting": "134 @ 8c",
-        "exposure": -71.88,
-        "exposure_text": "-$72",
+        "exposure": -63.71,
+        "exposure_text": "-$64",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$171); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$161); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-26T00:53:01Z"
@@ -45,22 +45,24 @@
       {
         "side": "LAR by 1-6",
         "resting": "95 @ 19-20c",
-        "exposure": -52.88,
-        "exposure_text": "-$53",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$171); up to $100 in all",
+        "exposure": -44.71,
+        "exposure_text": "-$45",
+        "move": "Hold price at 19c",
+        "when": "next cent is under the crowd price (18c)",
         "at": null,
         "stuck": false,
-        "last_fill": "2026-12-26T00:55:02Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-26T00:55:02Z",
+        "lag_note": "Price 19c is at its floor."
       },
       {
         "side": "LAR by 7-14",
-        "resting": "126 @ 13c",
-        "exposure": -16.88,
-        "exposure_text": "-$17",
+        "resting": "116 @ 13c",
+        "exposure": -8.71,
+        "exposure_text": "-$9",
         "move": "Step price down 1c (13c to 12c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-26T01:05:47Z",
+        "at": "2026-12-26T01:07:48Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-26T00:55:02Z",
@@ -68,31 +70,31 @@
       },
       {
         "side": "SEA by 1-6",
-        "resting": "313 @ 24-27c",
-        "exposure": 188.81,
-        "exposure_text": "+$189",
-        "move": "Hold price at 24c",
-        "when": "next cent is under the crowd price (23.3c)",
-        "at": null,
+        "resting": "297 @ 25-27c",
+        "exposure": 180.98,
+        "exposure_text": "+$181",
+        "move": "Step price down 1c (25c to 24c)",
+        "when": "if no fill by 7:15pm CT (FILLFAIR: 10 min with no fill)",
+        "at": "2026-12-26T01:15:59Z",
         "stuck": false,
         "also": "Also: paid balancing",
-        "last_fill": "2026-12-26T00:19:55Z",
-        "lag_note": "Price 24c is at its floor."
+        "last_fill": "2026-12-26T01:05:59Z",
+        "lag_note": "Steps to 24c if no fill by 7:15pm CT."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 2,812, 970 resting. Worst line -$99 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 2,851, 1,063 resting. Worst line -$114 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): LAR by 7-14, SEA by 1-6.",
-          "SEA by 1-6: 288 behind. Price 24c is at its floor.",
-          "LAR by 7-14: 82 behind. Steps to 12c at the next check.",
+          "Lagging (150+ behind the leader): LAR by 1-6, LAR by 7-14, SEA by 1-6.",
+          "SEA by 1-6: 295 behind. Steps to 24c if no fill by 7:15pm CT.",
+          "LAR by 7-14: 105 behind. Steps to 12c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -100,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$171.",
+          "Gate open: worst line -$114 is better than -$161.",
           "Batches used: none (max 3 per side)."
         ]
       },
@@ -108,7 +110,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$171, worst line -$99; spent $14 of $100.",
+          "Paid balancing is running: plan -$161, worst line -$114; spent $14 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -132,13 +134,13 @@
         "held": 497.0,
         "resting": 95.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.19
       },
       {
         "label": "LAR by 7-14",
         "held": 461.0,
-        "resting": 126.0,
+        "resting": 258.0,
         "target": null,
         "status": "lagging",
         "price": 0.13
@@ -153,11 +155,11 @@
       },
       {
         "label": "SEA by 1-6",
-        "held": 255.3,
-        "resting": 313.0,
+        "held": 271.3,
+        "resting": 297.0,
         "target": null,
         "status": "lagging",
-        "price": 0.24
+        "price": 0.25
       },
       {
         "label": "SEA by 7-14",
@@ -169,37 +171,17 @@
       },
       {
         "label": "SEA by 15+",
-        "held": 543.5,
-        "resting": 256.0,
+        "held": 566.3,
+        "resting": 233.2,
         "target": null,
         "status": "even",
         "price": 0.19
       }
     ],
     "book": "W17-LARSEA",
-    "ts": "2026-12-26T01:05:47Z"
+    "ts": "2026-12-26T01:07:48Z"
   },
   "posts": [
-    {
-      "id": "1798083731248-04d5c0",
-      "ts": "2026-12-24T03:42:11Z",
-      "book": "W17-LARSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,125 resting. Next: Even-done check, Fri 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798084634790-c17a23",
-      "ts": "2026-12-24T03:57:14Z",
-      "book": "W17-LARSEA",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,125 resting. Next: Even-done check, Fri 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798084775246-ee7433",
       "ts": "2026-12-24T03:57:25Z",
@@ -3514,6 +3496,26 @@
       "text": "Row sold out: SEA by 1-6 at 24c (16 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1798247248661-85a5aa",
+      "ts": "2026-12-26T01:07:23Z",
+      "book": "W17-LARSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP decrease LAR7TO14: resting 258 -> 116 (held 461 + resting was over the cap 578 = 1.08x; tighten p",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1798247268736-ccd99a",
+      "ts": "2026-12-26T01:07:48Z",
+      "book": "W17-LARSEA",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:15pm CT. Worst line -$114. Next: Kickoff, 7:15pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
@@ -3911,6 +3913,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Lopsided: SEA 15+ worst outcome -170\nIf the game ends... you make\nSEA 1-6: +189 (+0.8% of bankroll)\nSEA 7-14: -95 (-0.4% of bankroll)\nSEA 15+: -99 (-0.4% of bankroll)\nLAR 1-6: -53 (-0.2% of bankroll)\nLAR 7-14: -17 (-0.1% of bankroll)\nLAR 15+: -72 (-0.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798247242762-0c9fbe",
+      "ts": "2026-12-26T01:07:22Z",
+      "book": "W17-LARSEA",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+16 on SEA 1-6 @ 0.24 (maker)\n+23 on SEA 15+ @ 0.19 (maker)\nworst outcome now -156\nheld 271/539/566/497/461/516\nIf the game ends... you make\nSEA 1-6: +181 (+0.8% of bankroll)\nSEA 7-14: -87 (-0.4% of bankroll)\nSEA 15+: -114 (-0.5% of bankroll)\nLAR 1-6: -45 (-0.2% of bankroll)\nLAR 7-14: -9 (-0.0% of bankroll)\nLAR 15+: -64 (-0.3% of bankroll)",
       "severity": "warn"
     }
   ]
