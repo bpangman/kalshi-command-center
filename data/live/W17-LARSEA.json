@@ -1,10 +1,10 @@
 {
   "key": "W17-LARSEA",
-  "generated_at": "2026-12-26T02:24:14.961979Z",
+  "generated_at": "2026-12-26T02:25:39.178359Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$37.",
+    "headline": "In game (Ingame). Worst line -$13.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 4,098, 196 resting. Worst line -$37. Game 47% done."
+          "In game (Ingame). Sold 4,176, 284 resting. Worst line -$13. Game 47% done."
         ]
       },
       {
@@ -46,7 +46,7 @@
       {
         "label": "LAR by 1-6",
         "held": 694.0,
-        "resting": 21.0,
+        "resting": 54.0,
         "target": null,
         "status": "even",
         "price": null
@@ -54,7 +54,7 @@
       {
         "label": "LAR by 7-14",
         "held": 734.5,
-        "resting": 0.0,
+        "resting": 41.0,
         "target": null,
         "status": "even",
         "price": null
@@ -62,15 +62,15 @@
       {
         "label": "LAR by 15+",
         "held": 572.0,
-        "resting": 36.0,
+        "resting": 136.0,
         "target": null,
         "status": "even",
         "price": null
       },
       {
         "label": "SEA by 1-6",
-        "held": 653.7,
-        "resting": 95.6,
+        "held": 732.3,
+        "resting": 17.0,
         "target": null,
         "status": "even",
         "price": null
@@ -78,7 +78,7 @@
       {
         "label": "SEA by 7-14",
         "held": 729.2,
-        "resting": 19.0,
+        "resting": 10.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "SEA by 15+",
         "held": 714.2,
-        "resting": 24.0,
+        "resting": 26.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,18 +101,9 @@
       }
     ],
     "book": "W17-LARSEA",
-    "ts": "2026-12-26T02:24:08Z"
+    "ts": "2026-12-26T02:25:08Z"
   },
   "posts": [
-    {
-      "id": "1798110597080-bd2a69",
-      "ts": "2026-12-24T11:09:57Z",
-      "book": "W17-LARSEA",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nSEA 1-6: +24 (+0.1% of bankroll)\nSEA 7-14: -17 (-0.1% of bankroll)\nSEA 15+: +24 (+0.1% of bankroll)\nLAR 1-6: -48 (-0.2% of bankroll)\nLAR 7-14: +18 (+0.1% of bankroll)\nLAR 15+: +24 (+0.1% of bankroll)\nCollected $24 premium ($0 fees) | Paper margin over fair $1 (not realized until settlement)\nheld / resting\nSEA 1-6: 0 / 610\nSEA 7-14: 41 / 545\nSEA 15+: 0 / 900\nLAR 1-6: 72 / 485\nLAR 7-14: 6 / 894\nLAR 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.079 | Worst now -155 | Cash free $2500\nAnchor age 0s | Last fill 24957s ago",
-      "severity": "info"
-    },
     {
       "id": "1798110989827-efa013",
       "ts": "2026-12-24T11:16:29Z",
@@ -3785,6 +3776,36 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798251908752-8e7c49",
+      "ts": "2026-12-26T02:24:22Z",
+      "book": "W17-LARSEA",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 121: SEA by 1-6 x116 at 31c, SEA by 7-14 x4 at 24c, SEA by 1-6 x1 at 29c. Worst line -$13.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 121.0,
+        "fills": [
+          {
+            "side": "SEA by 1-6",
+            "price": 0.31,
+            "qty": 116.0
+          },
+          {
+            "side": "SEA by 7-14",
+            "price": 0.24,
+            "qty": 4.0
+          },
+          {
+            "side": "SEA by 1-6",
+            "price": 0.29,
+            "qty": 1.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
@@ -4263,6 +4284,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W17-LARSEA - Los Angeles R by 7 to 14 has had no resting orders for at least 10 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1798251878679-c20d45",
+      "ts": "2026-12-26T02:24:38Z",
+      "book": "W17-LARSEA",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Back: W17-LARSEA - Los Angeles R by 1 to 6 is posting again.\nBack: W17-LARSEA - Los Angeles R by 7 to 14 is posting again.",
       "severity": "warn"
     }
   ]
