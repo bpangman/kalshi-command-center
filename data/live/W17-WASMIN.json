@@ -1,6 +1,6 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T02:31:37.882491Z",
+  "generated_at": "2026-12-27T02:32:59.065790Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 4,355, 503 resting. Worst line -$58. Game 50% done."
+          "In game (Ingame). Sold 4,355, 1,397 resting. Worst line -$58. Game 50% done."
         ]
       },
       {
@@ -46,7 +46,7 @@
       {
         "label": "MIN by 1-6",
         "held": 895.4,
-        "resting": 1.0,
+        "resting": 63.0,
         "target": null,
         "status": "even",
         "price": null
@@ -54,7 +54,7 @@
       {
         "label": "MIN by 7-14",
         "held": 911.2,
-        "resting": 1.0,
+        "resting": 47.0,
         "target": null,
         "status": "even",
         "price": null
@@ -70,7 +70,7 @@
       {
         "label": "WAS by 1-6",
         "held": 855.0,
-        "resting": 6.0,
+        "resting": 104.0,
         "target": null,
         "status": "even",
         "price": null
@@ -78,7 +78,7 @@
       {
         "label": "WAS by 7-14",
         "held": 711.0,
-        "resting": 60.0,
+        "resting": 248.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "WAS by 15+",
         "held": 23.4,
-        "resting": 435.0,
+        "resting": 935.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T02:31:15Z"
+    "ts": "2026-12-27T02:32:15Z"
   },
   "posts": [
-    {
-      "id": "1798209767181-be9173",
-      "ts": "2026-12-25T14:42:47Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798210673238-5f5919",
       "ts": "2026-12-25T14:57:53Z",
@@ -3821,18 +3811,18 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798338708620-9ae33f",
+      "ts": "2026-12-27T02:31:48Z",
+      "book": "W17-WASMIN",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nMIN 1-6: +6 (+0.0% of bankroll)\nMIN 7-14: -10 (-0.1% of bankroll)\nMIN 15+: -58 (-0.3% of bankroll)\nWAS 1-6: +47 (+0.2% of bankroll)\nWAS 7-14: +191 (+1.0% of bankroll)\nWAS 15+: +878 (+4.6% of bankroll)\nCollected $905 premium ($3 fees) | Paper margin over fair $68 (not realized until settlement)\nEvent: MIN 7-14: MIN 10-3, Q2 0:00; MIN 15+: MIN 10-3, Q2 0:00\nheld / resting\nMIN 1-6: 895 / 63\nMIN 7-14: 911 / 47\nMIN 15+: 959 / 0\nWAS 1-6: 855 / 104\nWAS 7-14: 711 / 248\nWAS 15+: 23 / 935\nPosted book 1.22 | Sold avg 1.056 | Worst now +31 | Cash free $2500\nAnchor age 4445s | Last fill 316s ago",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1798215946169-9fde7f",
-      "ts": "2026-12-25T16:25:46Z",
-      "book": "W17-WASMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-WASMIN): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798217771087-f93a30",
       "ts": "2026-12-25T16:56:11Z",
@@ -4722,6 +4712,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1798338708618-5fedc5",
+      "ts": "2026-12-27T02:31:48Z",
+      "book": "W17-WASMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+2 on MIN 7-14 @ 0.34 (maker)\nworst outcome now +31\nheld 895/911/959/855/711/23\nIf the game ends... you make\nMIN 1-6: +6 (+0.0% of bankroll)\nMIN 7-14: -10 (-0.1% of bankroll)\nMIN 15+: -58 (-0.3% of bankroll)\nWAS 1-6: +47 (+0.2% of bankroll)\nWAS 7-14: +191 (+1.0% of bankroll)\nWAS 15+: +878 (+4.6% of bankroll)",
       "severity": "warn"
     }
   ]
