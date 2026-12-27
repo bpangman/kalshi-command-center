@@ -1,21 +1,32 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T00:53:44.130814Z",
+  "generated_at": "2026-12-27T00:55:08.103077Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:00pm CT. Worst line -$99.",
+    "headline": "Final tightening before kickoff 7:00pm CT. Worst line -$91.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
     "moves": [
       {
-        "side": "WAS by 1-6",
-        "resting": "33 @ 16c",
-        "exposure": -98.9,
-        "exposure_text": "-$99",
+        "side": "MIN by 15+",
+        "resting": "1 @ 31c",
+        "exposure": -91.03,
+        "exposure_text": "-$91",
         "move": "Holding",
         "when": "no move planned until kickoff at 7:00pm CT",
+        "at": null,
+        "stuck": false,
+        "last_fill": "2026-12-27T00:54:04Z"
+      },
+      {
+        "side": "WAS by 1-6",
+        "resting": "33 @ 16c",
+        "exposure": -59.9,
+        "exposure_text": "-$60",
+        "move": "Paid balancing (trickle)",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-27T00:47:06Z"
@@ -23,8 +34,8 @@
       {
         "side": "MIN by 1-6",
         "resting": "64 @ 23-24c",
-        "exposure": -67.9,
-        "exposure_text": "-$68",
+        "exposure": -28.9,
+        "exposure_text": "-$29",
         "move": "Paid balancing (trickle)",
         "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
         "at": null,
@@ -32,26 +43,13 @@
         "last_fill": "2026-12-27T00:39:31Z"
       },
       {
-        "side": "MIN by 15+",
-        "resting": "131 @ 30-31c",
-        "exposure": -0.03,
-        "exposure_text": "$0",
-        "move": "Step price down 1c (30c to 29c)",
-        "when": "if no fill by 7:00pm CT (FILLFAIR: 10 min with no fill)",
-        "at": "2026-12-27T01:00:36Z",
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-27T00:50:36Z",
-        "lag_note": "Steps to 29c if no fill by 7:00pm CT."
-      },
-      {
         "side": "WAS by 7-14",
         "resting": "170 @ 9c",
-        "exposure": 38.1,
-        "exposure_text": "+$38",
+        "exposure": 77.1,
+        "exposure_text": "+$77",
         "move": "Step price down 1c (9c to 8c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-27T00:52:57Z",
+        "at": "2026-12-27T00:54:57Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-27T00:03:22Z",
@@ -60,8 +58,8 @@
       {
         "side": "MIN by 7-14",
         "resting": "160 @ 25-29c",
-        "exposure": 46.1,
-        "exposure_text": "+$46",
+        "exposure": 85.1,
+        "exposure_text": "+$85",
         "move": "Hold price at 25c",
         "when": "crowd pays 25.5c; steps down 1c only if it trades lower",
         "at": null,
@@ -73,8 +71,8 @@
       {
         "side": "WAS by 15+",
         "resting": "713 @ 4-6c",
-        "exposure": 644.67,
-        "exposure_text": "+$645",
+        "exposure": 683.67,
+        "exposure_text": "+$684",
         "move": "Hold price at 4c",
         "when": "crowd pays 4c; steps down 1c only if it trades lower",
         "at": null,
@@ -88,15 +86,15 @@
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:00pm CT. Sold 3,447, 1,271 resting. Worst line -$99 (goal -$150)."
+          "Final tightening, kickoff 7:00pm CT. Sold 3,577, 1,141 resting. Worst line -$91 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): MIN by 7-14, MIN by 15+, WAS by 7-14, WAS by 15+.",
-          "WAS by 15+: 744 behind. Price 4c matches the crowd.",
-          "MIN by 7-14: 145 behind. Price 25c matches the crowd.",
+          "Lagging (150+ behind the leader): MIN by 7-14, WAS by 7-14, WAS by 15+.",
+          "WAS by 15+: 775 behind. Price 4c matches the crowd.",
+          "MIN by 7-14: 176 behind. Price 25c matches the crowd.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -104,7 +102,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$150.",
+          "Gate open: worst line -$91 is better than -$150.",
           "Batches used: 3 (max 3 per side)."
         ]
       },
@@ -112,7 +110,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$99; spent $4 of $100.",
+          "Paid balancing is running: plan -$150, worst line -$91; spent $4 of $100.",
           "Kickoff 7:00pm CT: the in-game engine takes over."
         ]
       },
@@ -149,11 +147,11 @@
       },
       {
         "label": "MIN by 15+",
-        "held": 668.1,
-        "resting": 131.0,
+        "held": 798.1,
+        "resting": 1.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.3
+        "status": "even",
+        "price": 0.31
       },
       {
         "label": "WAS by 1-6",
@@ -181,38 +179,9 @@
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T00:52:57Z"
+    "ts": "2026-12-27T00:54:57Z"
   },
   "posts": [
-    {
-      "id": "1798182355872-366586",
-      "ts": "2026-12-25T07:05:55Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nMIN 1-6: +43 (+0.2% of bankroll)\nMIN 7-14: -124 (-0.6% of bankroll)\nMIN 15+: +43 (+0.2% of bankroll)\nWAS 1-6: +43 (+0.2% of bankroll)\nWAS 7-14: +43 (+0.2% of bankroll)\nWAS 15+: +43 (+0.2% of bankroll)\nCollected $43 premium ($0 fees) | Paper margin over fair $3 (not realized until settlement)\nheld / resting\nMIN 1-6: 0 / 586\nMIN 7-14: 167 / 443\nMIN 15+: 0 / 900\nWAS 1-6: 0 / 576\nWAS 7-14: 0 / 900\nWAS 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.084 | Worst now -134 | Cash free $2500\nAnchor age 0s | Last fill 4352s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1798182597490-e5ac30",
-      "ts": "2026-12-25T07:09:57Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798183503637-dd4d4f",
-      "ts": "2026-12-25T07:25:03Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798184409331-ac3e6f",
       "ts": "2026-12-25T07:40:09Z",
@@ -3596,6 +3565,36 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798332857577-c610ec",
+      "ts": "2026-12-27T00:54:08Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: MIN by 15+ at 30c (210 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1798332857577-9e4ddb",
+      "ts": "2026-12-27T00:54:08Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP blocked WAS7TO14 100@0.08 (REPLENISH batch #1): held 630 is at the cap 807 (premium 707) [tighten",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1798332897720-4a2734",
+      "ts": "2026-12-27T00:54:57Z",
+      "book": "W17-WASMIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:00pm CT. Worst line -$91. Next: Kickoff, 7:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
