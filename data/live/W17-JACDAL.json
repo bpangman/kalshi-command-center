@@ -1,6 +1,6 @@
 {
   "key": "W17-JACDAL",
-  "generated_at": "2026-12-27T22:46:56.383806Z",
+  "generated_at": "2026-12-27T22:48:07.718782Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -48,12 +48,12 @@
         "exposure": 72.5,
         "exposure_text": "+$72",
         "move": "Step price down 1c (12c to 11c)",
-        "when": "if no fill by 4:47pm CT (FILLFAIR: 10 min with no fill)",
-        "at": "2026-12-27T22:47:44Z",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-27T22:47:57Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "last_fill": "2026-12-27T22:37:44Z",
-        "lag_note": "Steps to 11c if no fill by 4:47pm CT."
+        "lag_note": "Steps to 11c at the next check."
       },
       {
         "side": "DAL by 15+",
@@ -75,7 +75,7 @@
         "exposure_text": "+$339",
         "move": "Step price down 1c (22c to 21c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-27T22:45:57Z",
+        "at": "2026-12-27T22:47:57Z",
         "stuck": false,
         "also": "Also: paid balancing starts 7:00pm CT",
         "lag_note": "Steps to 21c at the next check."
@@ -189,18 +189,9 @@
       }
     ],
     "book": "W17-JACDAL",
-    "ts": "2026-12-27T22:45:57Z"
+    "ts": "2026-12-27T22:47:57Z"
   },
   "posts": [
-    {
-      "id": "1798218068492-d19752",
-      "ts": "2026-12-25T17:01:08Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nDAL 1-6: +0 (+0.0% of bankroll)\nDAL 7-14: +0 (+0.0% of bankroll)\nDAL 15+: +0 (+0.0% of bankroll)\nJAC 1-6: +0 (+0.0% of bankroll)\nJAC 7-14: +0 (+0.0% of bankroll)\nJAC 15+: +0 (+0.0% of bankroll)\nCollected $0 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nDAL 1-6: 0 / 550\nDAL 7-14: 0 / 900\nDAL 15+: 0 / 650\nJAC 1-6: 0 / 601\nJAC 7-14: 0 / 578\nJAC 15+: 0 / 900\nPosted book 1.08 | Sold avg 1.078 | Worst now -160 | Cash free $2500\nAnchor age 0s | Last fill none yet",
-      "severity": "info"
-    },
     {
       "id": "1798218943272-f8b8b8",
       "ts": "2026-12-25T17:15:43Z",
@@ -3383,6 +3374,26 @@
             "side": "DAL by 7-14",
             "price": 0.12,
             "qty": 14.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1798411637816-cfc657",
+      "ts": "2026-12-27T22:45:05Z",
+      "book": "W17-JACDAL",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 19: JAC by 1-6 x19 at 25c. Worst line -$211.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 19.0,
+        "fills": [
+          {
+            "side": "JAC by 1-6",
+            "price": 0.25,
+            "qty": 19.0
           }
         ]
       }
