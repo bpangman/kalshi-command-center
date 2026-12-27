@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:05:41.078141Z",
+  "generated_at": "2026-12-27T04:07:05.972352Z",
   "cash_free": 26317.58,
   "cash_by_shard": {
     "0": 10035.25,
@@ -20,13 +20,13 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-25T01:53:55.366750Z",
-      "start_time": "2026-12-28T01:20:02.806360Z",
+      "start_time": "2026-12-28T01:20:02.185936Z",
       "ends_by_time": "2026-12-28T04:20:00Z",
       "ends_by_time_approx": true,
       "in_play": false,
-      "heartbeat_ts": "2026-12-27T04:04:33Z",
+      "heartbeat_ts": "2026-12-27T04:06:39Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 55.5,
+      "heartbeat_age_s": 17.5,
       "heartbeat_stale_threshold_s": 300.0,
       "anchor_age_s": 0.0,
       "allocation_dollars": 2500.0,
@@ -54,8 +54,8 @@
       "market_implied_outcome_now": 0.67,
       "market_implied_trend_15m": 0.1,
       "break_glass": {
-        "locked_floor": -2697.11,
-        "cost": 951.37
+        "locked_floor": -910.66,
+        "cost": 178.92
       },
       "is_deci_cent": false,
       "outcomes": [
@@ -236,8 +236,8 @@
         "v2": {
           "strategy": "v2",
           "sport": "nfl_primetime",
-          "flow_fraction": 0.061,
-          "glide_floor": 0.57,
+          "flow_fraction": 0.062,
+          "glide_floor": 0.571,
           "sweep_mult": 2.82,
           "coverage": 0.22,
           "max_outcome": "KXNFLWINMARGIN-26DEC27JACDAL-JAC7TO14",
@@ -247,9 +247,9 @@
           "trajectory": "behind"
         }
       },
-      "coverage_glide_floor": 0.57,
+      "coverage_glide_floor": 0.571,
       "coverage_on_glide": false,
-      "coverage_glide_f": 0.061,
+      "coverage_glide_f": 0.062,
       "posted_book_sum": 1.06,
       "posted_book_sum_outcomes": 6,
       "posted_book_sum_resting_outcomes": 6,
@@ -260,7 +260,7 @@
       "my_vig_on_schedule": true,
       "my_vig_scheduled_sum": 1.08,
       "my_vig_scheduled_outcomes": 6,
-      "vig_clock_f": 0.061,
+      "vig_clock_f": 0.062,
       "vig_clock_sport": "nfl_primetime",
       "livefair": {
         "info": {
@@ -268,18 +268,18 @@
             "spread_home": 3.5,
             "total": 54.5,
             "injury_rows": 10,
-            "ts": 1798344018.7143302
+            "ts": 1798344333.5653791
           },
           "bovada": {
             "p_home": 0.3681,
             "spread_home": 3.5,
             "total": 54.5,
-            "ts": 1798344207.331639
+            "ts": 1798344333.5653791
           },
           "stale": {
             "stale": false,
             "was": false,
-            "unchanged_s": 5590,
+            "unchanged_s": 5717,
             "need_s": 900.0,
             "moved": {
               "bovada": 0.0145,
@@ -312,13 +312,13 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-26T01:52:41.989067Z",
-      "start_time": "2026-12-29T01:15:01.804661Z",
+      "start_time": "2026-12-29T01:15:01.635632Z",
       "ends_by_time": "2026-12-29T04:15:00Z",
       "ends_by_time_approx": true,
       "in_play": false,
-      "heartbeat_ts": "2026-12-27T04:04:40Z",
+      "heartbeat_ts": "2026-12-27T04:06:45Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 48.5,
+      "heartbeat_age_s": 11.5,
       "heartbeat_stale_threshold_s": 300.0,
       "anchor_age_s": 0.0,
       "allocation_dollars": 2500.0,
@@ -346,8 +346,8 @@
       "market_implied_outcome_now": 1.29,
       "market_implied_trend_15m": -0.0,
       "break_glass": {
-        "locked_floor": -1254.68,
-        "cost": 552.52
+        "locked_floor": -4959.82,
+        "cost": -213.34
       },
       "is_deci_cent": false,
       "outcomes": [
@@ -566,12 +566,12 @@
             "p_home": 0.7002,
             "spread_home": null,
             "total": 50.0,
-            "ts": 1798344199.993523
+            "ts": 1798344340.910501
           },
           "stale": {
             "stale": false,
             "was": false,
-            "unchanged_s": 94333,
+            "unchanged_s": 94458,
             "need_s": 900.0,
             "moved": {
               "bovada": 0.0,
@@ -592,27 +592,35 @@
         "inactives_checkpoints_done": []
       },
       "game_clock": null
-    },
+    }
+  ],
+  "awaiting": [
     {
       "key": "W17-WASMIN",
       "sport": "NFL",
       "event_ticker": "KXNFLWINMARGIN-26DEC26WASMIN",
       "title": "Washington Commanders at Minnesota Vikings",
       "subtitle": null,
-      "phase": "In play",
-      "liveness": "live",
-      "liveness_reason": "trading",
-      "awaiting_info": null,
+      "phase": "Awaiting settlement",
+      "liveness": "awaiting_settlement",
+      "liveness_reason": "the event is over per the bot's own live feed; waiting for Kalshi to settle",
+      "awaiting_info": {
+        "likely_winner": "Washington Commanders wins by 7-14",
+        "likely_win_pct": 99.5,
+        "result_if_likely_wins": 2.44,
+        "floor": 2.31,
+        "best": 864.43
+      },
       "first_posted_time": "2026-12-24T01:51:40.876577Z",
-      "start_time": "2026-12-27T00:59:59.726604Z",
+      "start_time": "2026-12-27T01:00:00.807390Z",
       "ends_by_time": "2026-12-27T04:00:00Z",
       "ends_by_time_approx": true,
-      "in_play": true,
-      "heartbeat_ts": "2026-12-27T04:05:13Z",
+      "in_play": false,
+      "heartbeat_ts": "2026-12-27T04:06:38Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 15.5,
+      "heartbeat_age_s": 18.5,
       "heartbeat_stale_threshold_s": 300.0,
-      "anchor_age_s": 10050.4,
+      "anchor_age_s": 10134.4,
       "allocation_dollars": 2500.0,
       "allocation_note": "allocator: W17-WASMIN fixed at 2500.00 (ALLOC_FIXED.json), granted c_max $1125.00",
       "starting_bankroll": 19095.46,
@@ -635,12 +643,9 @@
       "worst_now": 2.31,
       "best_now": 864.43,
       "worst_all_resting": 23.06,
-      "market_implied_outcome_now": 2.44,
-      "market_implied_trend_15m": -13.58,
-      "break_glass": {
-        "locked_floor": -18.06,
-        "cost": 20.5
-      },
+      "market_implied_outcome_now": 6.68,
+      "market_implied_trend_15m": -7.38,
+      "break_glass": null,
       "is_deci_cent": false,
       "outcomes": [
         {
@@ -653,13 +658,13 @@
           "implied_prob": 0.0095,
           "outcome_now": 2.31,
           "win_pct": 0.5,
-          "win_src": "bot",
+          "win_src": "mid",
           "settled": null,
           "crowd_ask": 0.01,
           "our_ask": null,
           "our_ask_state": null,
           "our_planned_ask": null,
-          "sportsbook_line": null,
+          "sportsbook_line": 0.01,
           "our_ask_rate_state": null
         },
         {
@@ -672,7 +677,7 @@
           "implied_prob": 0.9524,
           "outcome_now": 2.44,
           "win_pct": 99.5,
-          "win_src": "bot",
+          "win_src": "mid",
           "settled": null,
           "crowd_ask": null,
           "our_ask": null,
@@ -690,14 +695,14 @@
           "market_yes_price": 0.01,
           "implied_prob": 0.0095,
           "outcome_now": 2.45,
-          "win_pct": 1.5,
-          "win_src": "bot",
+          "win_pct": 0.5,
+          "win_src": "mid",
           "settled": null,
           "crowd_ask": 0.01,
           "our_ask": null,
           "our_ask_state": null,
           "our_planned_ask": null,
-          "sportsbook_line": null,
+          "sportsbook_line": 0.01,
           "our_ask_rate_state": null
         },
         {
@@ -709,14 +714,14 @@
           "market_yes_price": 0.01,
           "implied_prob": 0.0095,
           "outcome_now": 3.03,
-          "win_pct": 2.5,
-          "win_src": "bot",
+          "win_pct": 0.5,
+          "win_src": "mid",
           "settled": null,
           "crowd_ask": 0.01,
           "our_ask": null,
           "our_ask_state": null,
           "our_planned_ask": null,
-          "sportsbook_line": null,
+          "sportsbook_line": 0.03,
           "our_ask_rate_state": null
         },
         {
@@ -728,14 +733,14 @@
           "market_yes_price": 0.01,
           "implied_prob": 0.0095,
           "outcome_now": 4.2,
-          "win_pct": 7.0,
-          "win_src": "bot",
+          "win_pct": 0.5,
+          "win_src": "mid",
           "settled": null,
           "crowd_ask": 0.01,
           "our_ask": null,
           "our_ask_state": null,
           "our_planned_ask": null,
-          "sportsbook_line": null,
+          "sportsbook_line": 0.08,
           "our_ask_rate_state": null
         },
         {
@@ -748,14 +753,14 @@
           "implied_prob": 0.0095,
           "outcome_now": 864.43,
           "win_pct": 0.5,
-          "win_src": "bot",
+          "win_src": "mid",
           "settled": null,
           "crowd_ask": 0.01,
           "our_ask": 0.05,
           "our_ask_state": "planned",
           "our_planned_ask": 0.05,
-          "sportsbook_line": null,
-          "our_ask_rate_state": null
+          "sportsbook_line": 0.01,
+          "our_ask_rate_state": "line"
         }
       ],
       "leaders": [
@@ -764,12 +769,12 @@
           "win_pct": 99.5
         },
         {
-          "label": "Minnesota Vikings wins by 7-14",
-          "win_pct": 7.0
+          "label": "Minnesota Vikings wins by 15+",
+          "win_pct": 0.5
         },
         {
-          "label": "Minnesota Vikings wins by 1-6",
-          "win_pct": 2.5
+          "label": "Washington Commanders wins by 1-6",
+          "win_pct": 0.5
         }
       ],
       "last_fill_ts": "2026-12-27T02:46:29.256173Z",
@@ -873,156 +878,6 @@
           "fair": 0.0134,
           "fair_source": "event_state",
           "margin_cents": 0.66
-        },
-        {
-          "ts": "2026-12-27T02:42:50.600816Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 46.0,
-          "price": 0.36,
-          "fair": 0.3006,
-          "fair_source": "event_state",
-          "margin_cents": 5.94
-        },
-        {
-          "ts": "2026-12-27T02:42:50.599999Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "buyback",
-          "count": 46.0,
-          "price": 0.36,
-          "fair": 0.3006,
-          "fair_source": "event_state",
-          "margin_cents": -5.94
-        },
-        {
-          "ts": "2026-12-27T02:40:14.835856Z",
-          "label": "Minnesota Vikings wins by 1-6",
-          "side": "sell",
-          "count": 62.0,
-          "price": 0.24,
-          "fair": 0.2241,
-          "fair_source": "event_state",
-          "margin_cents": 1.59
-        },
-        {
-          "ts": "2026-12-27T02:26:32.15051Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 2.0,
-          "price": 0.34,
-          "fair": 0.2958,
-          "fair_source": "event_state",
-          "margin_cents": 4.42
-        },
-        {
-          "ts": "2026-12-27T02:26:32.150000Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "buyback",
-          "count": 2.0,
-          "price": 0.34,
-          "fair": 0.2938,
-          "fair_source": "event_state",
-          "margin_cents": -4.62
-        },
-        {
-          "ts": "2026-12-27T02:24:02.501329Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 11.24,
-          "price": 0.34,
-          "fair": 0.2931,
-          "fair_source": "event_state",
-          "margin_cents": 4.69
-        },
-        {
-          "ts": "2026-12-27T02:22:14.691506Z",
-          "label": "Minnesota Vikings wins by 1-6",
-          "side": "sell",
-          "count": 5.0,
-          "price": 0.21,
-          "fair": 0.2191,
-          "fair_source": "event_state",
-          "margin_cents": -0.91
-        },
-        {
-          "ts": "2026-12-27T02:22:14.691506Z",
-          "label": "Minnesota Vikings wins by 1-6",
-          "side": "sell",
-          "count": 30.0,
-          "price": 0.21,
-          "fair": 0.2191,
-          "fair_source": "event_state",
-          "margin_cents": -0.91
-        },
-        {
-          "ts": "2026-12-27T02:19:34.0196Z",
-          "label": "Washington Commanders wins by 1-6",
-          "side": "sell",
-          "count": 28.0,
-          "price": 0.12,
-          "fair": 0.1382,
-          "fair_source": "event_state",
-          "margin_cents": -1.82
-        },
-        {
-          "ts": "2026-12-27T02:12:25.797982Z",
-          "label": "Minnesota Vikings wins by 1-6",
-          "side": "sell",
-          "count": 11.0,
-          "price": 0.21,
-          "fair": 0.188,
-          "fair_source": "event_state",
-          "margin_cents": 2.2
-        },
-        {
-          "ts": "2026-12-27T02:12:18.074264Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 5.0,
-          "price": 0.33,
-          "fair": 0.2999,
-          "fair_source": "event_state",
-          "margin_cents": 3.01
-        },
-        {
-          "ts": "2026-12-27T02:05:42.973252Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 1.0,
-          "price": 0.31,
-          "fair": 0.292,
-          "fair_source": "event_state",
-          "margin_cents": 1.8
-        },
-        {
-          "ts": "2026-12-27T02:01:47.917372Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 1.0,
-          "price": 0.31,
-          "fair": 0.2843,
-          "fair_source": "event_state",
-          "margin_cents": 2.57
-        },
-        {
-          "ts": "2026-12-27T01:54:12.332371Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 3.0,
-          "price": 0.3,
-          "fair": 0.2647,
-          "fair_source": "event_state",
-          "margin_cents": 3.53
-        },
-        {
-          "ts": "2026-12-27T01:52:42.439695Z",
-          "label": "Minnesota Vikings wins by 7-14",
-          "side": "sell",
-          "count": 6.0,
-          "price": 0.3,
-          "fair": 0.262,
-          "fair_source": "event_state",
-          "margin_cents": 3.8
         }
       ],
       "fills_summary": {
@@ -1032,7 +887,7 @@
       },
       "activity": {
         "is_live": true,
-        "market_volume_last_30m": 38781.49999999999,
+        "market_volume_last_30m": 38014.47,
         "posts_last_10m": 0,
         "fills_last_30m": 0.0,
         "resting_contracts": 415.0,
@@ -1121,27 +976,9 @@
           "90"
         ]
       },
-      "game_clock": {
-        "period": 4,
-        "clock": "0:00",
-        "time_remaining_s": 0.0,
-        "laps_remaining": null,
-        "laps_total": null,
-        "round": null,
-        "holes_left": null,
-        "tournament_progress": null,
-        "progress": 1.0,
-        "home_score": 10,
-        "away_score": 17,
-        "home_code": null,
-        "away_code": null,
-        "possession_code": null,
-        "final": true,
-        "stale": false
-      }
+      "game_clock": null
     }
   ],
-  "awaiting": [],
   "results_summary": {
     "total_realized": 2756.46,
     "by_sport": {
@@ -8647,7 +8484,7 @@
         "source": "ledger"
       }
     ],
-    "as_of": "2026-12-27T04:05:04Z",
+    "as_of": "2026-12-27T04:07:05Z",
     "source": "ledger"
   },
   "allocation_target": null
