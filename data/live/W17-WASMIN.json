@@ -1,10 +1,10 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T01:53:56.803473Z",
+  "generated_at": "2026-12-27T01:55:11.170678Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$78.",
+    "headline": "In game (Ingame). Worst line -$77.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 4,258, 1,207 resting. Worst line -$78. Game 34% done."
+          "In game (Ingame). Sold 4,261, 1,242 resting. Worst line -$77. Game 35% done."
         ]
       },
       {
@@ -53,8 +53,8 @@
       },
       {
         "label": "MIN by 7-14",
-        "held": 888.0,
-        "resting": 20.0,
+        "held": 891.0,
+        "resting": 0.0,
         "target": null,
         "status": "even",
         "price": null
@@ -70,7 +70,7 @@
       {
         "label": "WAS by 1-6",
         "held": 827.0,
-        "resting": 94.0,
+        "resting": 103.0,
         "target": null,
         "status": "even",
         "price": null
@@ -78,7 +78,7 @@
       {
         "label": "WAS by 7-14",
         "held": 711.0,
-        "resting": 150.0,
+        "resting": 196.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,18 +101,9 @@
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T01:53:08Z"
+    "ts": "2026-12-27T01:55:08Z"
   },
   "posts": [
-    {
-      "id": "1798204161217-9b21a9",
-      "ts": "2026-12-25T13:09:21Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nMIN 1-6: +43 (+0.2% of bankroll)\nMIN 7-14: -124 (-0.6% of bankroll)\nMIN 15+: +43 (+0.2% of bankroll)\nWAS 1-6: +43 (+0.2% of bankroll)\nWAS 7-14: +43 (+0.2% of bankroll)\nWAS 15+: +43 (+0.2% of bankroll)\nCollected $43 premium ($0 fees) | Paper margin over fair $3 (not realized until settlement)\nheld / resting\nMIN 1-6: 0 / 586\nMIN 7-14: 167 / 443\nMIN 15+: 0 / 900\nWAS 1-6: 0 / 576\nWAS 7-14: 0 / 900\nWAS 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.084 | Worst now -134 | Cash free $2500\nAnchor age 0s | Last fill 26157s ago",
-      "severity": "info"
-    },
     {
       "id": "1798204333076-543658",
       "ts": "2026-12-25T13:12:13Z",
@@ -3740,18 +3731,29 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798336508671-bdaa8c",
+      "ts": "2026-12-27T01:54:25Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 9: MIN by 7-14 x9 at 30c. Worst line -$77.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 9.0,
+        "fills": [
+          {
+            "side": "MIN by 7-14",
+            "price": 0.3,
+            "qty": 9.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1798201348820-599e7d",
-      "ts": "2026-12-25T12:22:28Z",
-      "book": "W17-WASMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-WASMIN): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798203174225-821d61",
       "ts": "2026-12-25T12:52:54Z",
@@ -4641,6 +4643,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1798336506411-1a1655",
+      "ts": "2026-12-27T01:55:06Z",
+      "book": "W17-WASMIN",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Empty side watch: 1 unexplained\n- W17-WASMIN - Minnesota by 15 or more has had no resting orders for at least 10 min (reason unknown: no reason logged).",
       "severity": "warn"
     }
   ]
