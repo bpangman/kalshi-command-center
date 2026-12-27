@@ -1,6 +1,6 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T00:49:57.461827Z",
+  "generated_at": "2026-12-27T00:51:11.843264Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -38,7 +38,7 @@
         "exposure_text": "+$15",
         "move": "Step price down 1c (9c to 8c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-27T00:49:56Z",
+        "at": "2026-12-27T00:50:56Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-27T00:03:22Z",
@@ -64,7 +64,7 @@
         "exposure_text": "+$65",
         "move": "Step price down 1c (30c to 29c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-27T00:50:13Z",
+        "at": "2026-12-27T00:50:56Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-27T00:40:13Z",
@@ -112,7 +112,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$122; spent $2 of $100.",
+          "Paid balancing is running: plan -$150, worst line -$122; spent $4 of $100.",
           "Kickoff 7:00pm CT: the in-game engine takes over."
         ]
       },
@@ -181,29 +181,9 @@
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T00:49:56Z"
+    "ts": "2026-12-27T00:50:56Z"
   },
   "posts": [
-    {
-      "id": "1798179879988-961554",
-      "ts": "2026-12-25T06:24:39Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798180785824-ed94df",
-      "ts": "2026-12-25T06:39:45Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798181691926-1a8626",
       "ts": "2026-12-25T06:54:51Z",
@@ -3587,18 +3567,28 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798332636744-a97267",
+      "ts": "2026-12-27T00:50:36Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balancing: sold 88 MIN by 15+ at the bid 28c. Worst line -$122. Cost $1.70.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1798332659055-a959cc",
+      "ts": "2026-12-27T00:50:59Z",
+      "book": "W17-WASMIN",
+      "kind": "text",
+      "source": "bot",
+      "text": "Inactivity on W17-WASMIN: 0 orders posted in 10 min while the market traded 17556 contracts. Cause: no specific cause could be identified.",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1798184921443-2b9af6",
-      "ts": "2026-12-25T07:48:41Z",
-      "book": "W17-WASMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-WASMIN): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798186747773-84d374",
       "ts": "2026-12-25T08:19:07Z",
@@ -4488,6 +4478,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+50 on WAS 1-6 @ 0.15 (maker)\nworst outcome now +25\nheld 736/622/580/767/630/23\nIf the game ends... you make\nMIN 1-6: -91 (-0.5% of bankroll)\nMIN 7-14: +23 (+0.1% of bankroll)\nMIN 15+: +65 (+0.3% of bankroll)\nWAS 1-6: -122 (-0.6% of bankroll)\nWAS 7-14: +15 (+0.1% of bankroll)\nWAS 15+: +621 (+3.3% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798332658128-22ce82",
+      "ts": "2026-12-27T00:50:58Z",
+      "book": "W17-WASMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Lopsided: WAS 1-6 worst outcome -38\nIf the game ends... you make\nMIN 1-6: -68 (-0.4% of bankroll)\nMIN 7-14: +46 (+0.2% of bankroll)\nMIN 15+: -0 (-0.0% of bankroll)\nWAS 1-6: -99 (-0.5% of bankroll)\nWAS 7-14: +38 (+0.2% of bankroll)\nWAS 15+: +645 (+3.4% of bankroll)",
       "severity": "warn"
     }
   ]
