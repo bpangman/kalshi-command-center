@@ -1,6 +1,6 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T00:55:08.103077Z",
+  "generated_at": "2026-12-27T00:56:21.939125Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -44,16 +44,16 @@
       },
       {
         "side": "WAS by 7-14",
-        "resting": "170 @ 9c",
+        "resting": "170 @ 7-9c",
         "exposure": 77.1,
         "exposure_text": "+$77",
-        "move": "Step price down 1c (9c to 8c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-27T00:54:57Z",
+        "move": "Hold price at 7c",
+        "when": "crowd pays 8c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-27T00:03:22Z",
-        "lag_note": "Steps to 8c at the next check."
+        "lag_note": "Price 7c matches the crowd."
       },
       {
         "side": "MIN by 7-14",
@@ -179,38 +179,9 @@
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T00:54:57Z"
+    "ts": "2026-12-27T00:55:57Z"
   },
   "posts": [
-    {
-      "id": "1798184409331-ac3e6f",
-      "ts": "2026-12-25T07:40:09Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798185315249-655f13",
-      "ts": "2026-12-25T07:55:15Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798186000502-943041",
-      "ts": "2026-12-25T08:06:40Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nMIN 1-6: +43 (+0.2% of bankroll)\nMIN 7-14: -124 (-0.6% of bankroll)\nMIN 15+: +43 (+0.2% of bankroll)\nWAS 1-6: +43 (+0.2% of bankroll)\nWAS 7-14: +43 (+0.2% of bankroll)\nWAS 15+: +43 (+0.2% of bankroll)\nCollected $43 premium ($0 fees) | Paper margin over fair $3 (not realized until settlement)\nheld / resting\nMIN 1-6: 0 / 586\nMIN 7-14: 167 / 443\nMIN 15+: 0 / 900\nWAS 1-6: 0 / 576\nWAS 7-14: 0 / 900\nWAS 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.084 | Worst now -134 | Cash free $2500\nAnchor age 0s | Last fill 7997s ago",
-      "severity": "info"
-    },
     {
       "id": "1798186220772-e43e28",
       "ts": "2026-12-25T08:10:20Z",
@@ -3595,6 +3566,46 @@
       "text": "Final tightening before kickoff 7:00pm CT. Worst line -$91. Next: Kickoff, 7:00pm CT.",
       "severity": "info",
       "title": "Plan updated: Final tightening"
+    },
+    {
+      "id": "1798332977941-86af72",
+      "ts": "2026-12-27T00:54:07Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 130: MIN by 15+ x130 at 30c. Worst line -$80.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 130.0,
+        "fills": [
+          {
+            "side": "MIN by 15+",
+            "price": 0.3,
+            "qty": 130.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "1798332977942-8afbdb",
+      "ts": "2026-12-27T00:56:15Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: MIN by 7-14 at 25c (18 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
+    },
+    {
+      "id": "1798332977942-9196df",
+      "ts": "2026-12-27T00:56:15Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Row sold out: MIN by 7-14 at 25c (28 contracts).",
+      "severity": "info",
+      "title": "Row sold out"
     }
   ],
   "audits": [
