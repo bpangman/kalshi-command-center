@@ -1,10 +1,10 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T00:40:04.455175Z",
+  "generated_at": "2026-12-27T00:41:20.405271Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:00pm CT. Worst line -$129, goal -$150.",
+    "phase": "Final tightening",
+    "headline": "Final tightening before kickoff 7:00pm CT. Worst line -$99.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,70 +12,74 @@
       {
         "side": "MIN by 1-6",
         "resting": "64 @ 23-24c",
-        "exposure": -128.83,
-        "exposure_text": "-$129",
+        "exposure": -98.8,
+        "exposure_text": "-$99",
         "move": "Holding",
-        "when": "no move planned until paid balancing starts at 6:40pm CT",
+        "when": "no move planned until kickoff at 7:00pm CT",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-27T00:39:31Z"
       },
       {
         "side": "WAS by 1-6",
-        "resting": "122 @ 15-16c",
-        "exposure": -22.83,
-        "exposure_text": "-$23",
+        "resting": "83 @ 15-16c",
+        "exposure": -79.8,
+        "exposure_text": "-$80",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:40pm CT, up to $100 in all",
-        "at": "2026-12-27T00:40:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-27T00:38:06Z"
+        "last_fill": "2026-12-27T00:40:13Z"
       },
       {
         "side": "WAS by 7-14",
         "resting": "170 @ 9c",
-        "exposure": -22.83,
-        "exposure_text": "-$23",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:40pm CT, up to $100 in all",
-        "at": "2026-12-27T00:40:00Z",
+        "exposure": 7.2,
+        "exposure_text": "+$7",
+        "move": "Step price down 1c (9c to 8c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-27T00:40:54Z",
         "stuck": false,
-        "last_fill": "2026-12-27T00:03:22Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-27T00:03:22Z",
+        "lag_note": "Steps to 8c at the next check."
       },
       {
         "side": "MIN by 7-14",
-        "resting": "114 @ 27-29c",
-        "exposure": -14.83,
-        "exposure_text": "-$15",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:40pm CT, up to $100 in all",
-        "at": "2026-12-27T00:40:00Z",
+        "resting": "160 @ 25-29c",
+        "exposure": 15.2,
+        "exposure_text": "+$15",
+        "move": "Hold price at 25c",
+        "when": "crowd pays 26.1c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-27T00:30:28Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-27T00:30:28Z",
+        "lag_note": "Price 25c matches the crowd."
       },
       {
         "side": "MIN by 15+",
-        "resting": "293 @ 30-31c",
-        "exposure": 100.04,
-        "exposure_text": "+$100",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:40pm CT, up to $100 in all",
-        "at": "2026-12-27T00:40:00Z",
+        "resting": "219 @ 30-31c",
+        "exposure": 57.07,
+        "exposure_text": "+$57",
+        "move": "Step price down 1c (30c to 29c)",
+        "when": "if no fill by 6:50pm CT (FILLFAIR: 10 min with no fill)",
+        "at": "2026-12-27T00:50:13Z",
         "stuck": false,
-        "also": "Also: price step 6:46pm CT",
-        "last_fill": "2026-12-27T00:36:57Z",
-        "lag_note": "Steps to 29c if no fill by 6:46pm CT."
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-27T00:40:13Z",
+        "lag_note": "Steps to 29c if no fill by 6:50pm CT."
       },
       {
         "side": "WAS by 15+",
         "resting": "713 @ 4-6c",
-        "exposure": 583.74,
-        "exposure_text": "+$584",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:40pm CT, up to $100 in all",
-        "at": "2026-12-27T00:40:00Z",
+        "exposure": 613.77,
+        "exposure_text": "+$614",
+        "move": "Hold price at 4c",
+        "when": "crowd pays 4c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-26T19:49:19Z",
         "lag_note": "Price 4c matches the crowd."
       }
@@ -84,15 +88,15 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:00pm CT. Sold 3,149, 1,275 resting. Worst line -$129 (goal -$150)."
+          "Final tightening, kickoff 7:00pm CT. Sold 3,309, 1,409 resting. Worst line -$99 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): MIN by 15+, WAS by 15+.",
+          "Lagging (150+ behind the leader): MIN by 7-14, MIN by 15+, WAS by 7-14, WAS by 15+.",
           "WAS by 15+: 713 behind. Price 4c matches the crowd.",
-          "MIN by 15+: 229 behind. Steps to 29c if no fill by 6:46pm CT.",
+          "MIN by 15+: 156 behind. Steps to 29c if no fill by 6:50pm CT.",
           "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
@@ -100,7 +104,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$129 is better than -$200.",
+          "Gate open: worst line -$99 is better than -$150.",
           "Batches used: 3 (max 3 per side)."
         ]
       },
@@ -108,7 +112,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing starts 6:40pm CT: worst line to -$150 by 6:55pm CT, up to $100.",
+          "Paid balancing is running: plan -$150, worst line -$99; spent $2 of $100.",
           "Kickoff 7:00pm CT: the in-game engine takes over."
         ]
       },
@@ -120,11 +124,6 @@
       }
     ],
     "next_steps": [
-      {
-        "at": "2026-12-27T00:40:00Z",
-        "label": "Paid balancing starts",
-        "detail": "Worst line to -$150 by 6:55pm CT."
-      },
       {
         "at": "2026-12-27T01:00:00Z",
         "label": "Kickoff",
@@ -143,23 +142,23 @@
       {
         "label": "MIN by 7-14",
         "held": 622.0,
-        "resting": 0.0,
+        "resting": 160.0,
         "target": null,
-        "status": "even",
-        "price": null
+        "status": "lagging",
+        "price": 0.25
       },
       {
         "label": "MIN by 15+",
-        "held": 507.1,
-        "resting": 292.9,
+        "held": 580.1,
+        "resting": 219.0,
         "target": null,
         "status": "lagging",
         "price": 0.3
       },
       {
         "label": "WAS by 1-6",
-        "held": 630.0,
-        "resting": 122.0,
+        "held": 717.0,
+        "resting": 83.0,
         "target": null,
         "status": "even",
         "price": 0.15
@@ -169,101 +168,22 @@
         "held": 630.0,
         "resting": 170.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.09
       },
       {
         "label": "WAS by 15+",
         "held": 23.4,
-        "resting": 626.6,
+        "resting": 712.6,
         "target": null,
         "status": "lagging",
-        "price": 0.05
+        "price": 0.04
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T00:39:54Z"
+    "ts": "2026-12-27T00:40:54Z"
   },
   "posts": [
-    {
-      "id": "1798168886708-1316e0",
-      "ts": "2026-12-25T03:21:26Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,072 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798169791832-ecca4d",
-      "ts": "2026-12-25T03:36:31Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,072 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798170696646-aa2891",
-      "ts": "2026-12-25T03:51:36Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,072 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798171458282-a99ca1",
-      "ts": "2026-12-25T04:04:18Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nMIN 1-6: +39 (+0.2% of bankroll)\nMIN 7-14: -111 (-0.6% of bankroll)\nMIN 15+: +39 (+0.2% of bankroll)\nWAS 1-6: +39 (+0.2% of bankroll)\nWAS 7-14: +39 (+0.2% of bankroll)\nWAS 15+: +39 (+0.2% of bankroll)\nCollected $39 premium ($0 fees) | Paper margin over fair $2 (not realized until settlement)\nheld / resting\nMIN 1-6: 0 / 586\nMIN 7-14: 150 / 460\nMIN 15+: 0 / 900\nWAS 1-6: 0 / 576\nWAS 7-14: 0 / 900\nWAS 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.084 | Worst now -134 | Cash free $2500\nAnchor age 0s | Last fill 38532s ago",
-      "severity": "info"
-    },
-    {
-      "id": "1798171600854-aa6d4b",
-      "ts": "2026-12-25T04:06:40Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,072 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798172506539-c25494",
-      "ts": "2026-12-25T04:21:46Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,072 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798173413081-fdc6cf",
-      "ts": "2026-12-25T04:36:53Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,072 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798174319808-9974b8",
-      "ts": "2026-12-25T04:51:59Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,072 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798175061510-ca30a5",
       "ts": "2026-12-25T05:04:21Z",
@@ -3563,18 +3483,87 @@
       "text": "Building toward kickoff 7:00pm CT. Worst line -$129, goal -$150. Next: Paid balancing starts, 6:40pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1798332012116-a8c1f4",
+      "ts": "2026-12-27T00:40:12Z",
+      "book": "W17-WASMIN",
+      "kind": "text",
+      "source": "bot",
+      "text": "Entering the game -129 on any MIN win; WAS buckets -23; no buyback by rule",
+      "severity": "info"
+    },
+    {
+      "id": "1798332012942-32661c",
+      "ts": "2026-12-27T00:40:12Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "trickle",
+      "text": "W17-WASMIN: selling 73 MIN 15+ at 28c + 87 WAS 1-6 at 13c into the crowd's bid (about $2) to cut the worst case from -$129 to -$99, a paid sale under fair value. Reply in Claude if you want it stopped.",
+      "severity": "critical"
+    },
+    {
+      "id": "1798332014759-79ec27",
+      "ts": "2026-12-27T00:40:12Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Paid balancing started. Worst line -$129; goal -$150 by 6:55pm CT.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1798332014759-74add6",
+      "ts": "2026-12-27T00:40:12Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP clipped WAS7TO14 60 -> 57@0.08 (REPLENISH batch #1): held 630, cap 857 [tighten 1.22x]",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1798332014760-420f1b",
+      "ts": "2026-12-27T00:40:13Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balancing: sold 73 MIN by 15+ at the bid 28c. Worst line -$129. Cost $1.41.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1798332014760-d803b9",
+      "ts": "2026-12-27T00:40:13Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Balancing: sold 87 WAS by 1-6 at the bid 13c. Worst line -$129. Cost $0.69.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1798332054935-09d294",
+      "ts": "2026-12-27T00:40:54Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Pregame build to Final tightening.",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798332054936-391aeb",
+      "ts": "2026-12-27T00:40:54Z",
+      "book": "W17-WASMIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:00pm CT. Worst line -$99. Next: Kickoff, 7:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
-    {
-      "id": "1798179416760-7807a0",
-      "ts": "2026-12-25T06:16:56Z",
-      "book": "W17-WASMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-WASMIN): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798181260949-4b6012",
       "ts": "2026-12-25T06:47:40Z",
@@ -4464,6 +4453,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W17-WASMIN - Minnesota by 7 to 14 has had no resting orders for at least 10 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1798332033867-8aad79",
+      "ts": "2026-12-27T00:40:33Z",
+      "book": "W17-WASMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Lopsided: MIN 1-6 worst outcome -30\nIf the game ends... you make\nMIN 1-6: -99 (-0.5% of bankroll)\nMIN 7-14: +15 (+0.1% of bankroll)\nMIN 15+: +57 (+0.3% of bankroll)\nWAS 1-6: -80 (-0.4% of bankroll)\nWAS 7-14: +7 (+0.0% of bankroll)\nWAS 15+: +614 (+3.2% of bankroll)",
       "severity": "warn"
     }
   ]
