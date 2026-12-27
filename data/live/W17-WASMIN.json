@@ -1,133 +1,47 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T00:57:36.090790Z",
+  "generated_at": "2026-12-27T00:58:50.304953Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:00pm CT. Worst line -$80.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$80.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "MIN by 15+",
-        "resting": "1 @ 31c",
-        "exposure": -79.53,
-        "exposure_text": "-$80",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:00pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-27T00:54:04Z"
-      },
-      {
-        "side": "WAS by 1-6",
-        "resting": "33 @ 16c",
-        "exposure": -48.4,
-        "exposure_text": "-$48",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-27T00:47:06Z"
-      },
-      {
-        "side": "MIN by 1-6",
-        "resting": "64 @ 23-24c",
-        "exposure": -17.4,
-        "exposure_text": "-$17",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-27T00:39:31Z"
-      },
-      {
-        "side": "MIN by 7-14",
-        "resting": "114 @ 27-29c",
-        "exposure": 50.6,
-        "exposure_text": "+$51",
-        "move": "Step price down 1c (27c to 26c)",
-        "when": "if no fill by 7:06pm CT (FILLFAIR: 10 min with no fill)",
-        "at": "2026-12-27T01:06:08Z",
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-27T00:56:08Z",
-        "lag_note": "Steps to 26c if no fill by 7:06pm CT."
-      },
-      {
-        "side": "WAS by 7-14",
-        "resting": "170 @ 7-9c",
-        "exposure": 88.6,
-        "exposure_text": "+$89",
-        "move": "Hold price at 7c",
-        "when": "crowd pays 8c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-27T00:03:22Z",
-        "lag_note": "Price 7c matches the crowd."
-      },
-      {
-        "side": "WAS by 15+",
-        "resting": "713 @ 4-6c",
-        "exposure": 695.17,
-        "exposure_text": "+$695",
-        "move": "Hold price at 4c",
-        "when": "crowd pays 4c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-26T19:49:19Z",
-        "lag_note": "Price 4c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:00pm CT. Sold 3,623, 1,095 resting. Worst line -$80 (goal -$150)."
+          "In game (Ingame). Sold 3,623, 1,095 resting. Worst line -$80. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): MIN by 7-14, WAS by 7-14, WAS by 15+.",
-          "WAS by 15+: 775 behind. Price 4c matches the crowd.",
-          "WAS by 7-14: 168 behind. Price 7c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$80 is better than -$150.",
-          "Batches used: 3 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$80; spent $4 of $100.",
-          "Kickoff 7:00pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-27T01:00:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "MIN by 1-6",
@@ -135,15 +49,15 @@
         "resting": 64.0,
         "target": null,
         "status": "even",
-        "price": 0.23
+        "price": null
       },
       {
         "label": "MIN by 7-14",
         "held": 668.0,
         "resting": 114.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.27
+        "status": "even",
+        "price": null
       },
       {
         "label": "MIN by 15+",
@@ -151,7 +65,7 @@
         "resting": 1.0,
         "target": null,
         "status": "even",
-        "price": 0.31
+        "price": null
       },
       {
         "label": "WAS by 1-6",
@@ -159,69 +73,37 @@
         "resting": 33.0,
         "target": null,
         "status": "even",
-        "price": 0.16
+        "price": null
       },
       {
         "label": "WAS by 7-14",
         "held": 630.0,
         "resting": 170.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.07
+        "status": "even",
+        "price": null
       },
       {
         "label": "WAS by 15+",
         "held": 23.4,
         "resting": 712.6,
         "target": null,
-        "status": "lagging",
-        "price": 0.04
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T00:56:58Z"
+    "ts": "2026-12-27T00:57:58Z"
   },
   "posts": [
-    {
-      "id": "1798186220772-e43e28",
-      "ts": "2026-12-25T08:10:20Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798187126441-52be76",
-      "ts": "2026-12-25T08:25:26Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798188032268-066935",
-      "ts": "2026-12-25T08:40:32Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798188938004-cfd385",
-      "ts": "2026-12-25T08:55:38Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798189641691-2a6499",
       "ts": "2026-12-25T09:07:21Z",
@@ -3606,6 +3488,56 @@
       "text": "Row sold out: MIN by 7-14 at 25c (28 contracts).",
       "severity": "info",
       "title": "Row sold out"
+    },
+    {
+      "id": "1798333058125-4d0b9f",
+      "ts": "2026-12-27T00:57:31Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -79.53, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798333078158-89962f",
+      "ts": "2026-12-27T00:57:58Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798333078158-76bdc8",
+      "ts": "2026-12-27T00:57:58Z",
+      "book": "W17-WASMIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$80.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
+    },
+    {
+      "id": "1798333098229-1cdf1a",
+      "ts": "2026-12-27T00:56:15Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 46: MIN by 7-14 x46 at 25c. Worst line -$80.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 46.0,
+        "fills": [
+          {
+            "side": "MIN by 7-14",
+            "price": 0.25,
+            "qty": 46.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
