@@ -1,6 +1,6 @@
 {
   "key": "W17-WASMIN",
-  "generated_at": "2026-12-27T02:07:46.988165Z",
+  "generated_at": "2026-12-27T02:09:01.491297Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 4,263, 1,212 resting. Worst line -$77. Game 44% done."
+          "In game (Ingame). Sold 4,263, 1,279 resting. Worst line -$77. Game 44% done."
         ]
       },
       {
@@ -54,7 +54,7 @@
       {
         "label": "MIN by 7-14",
         "held": 893.0,
-        "resting": 16.0,
+        "resting": 3.0,
         "target": null,
         "status": "even",
         "price": null
@@ -70,7 +70,7 @@
       {
         "label": "WAS by 1-6",
         "held": 827.0,
-        "resting": 103.0,
+        "resting": 102.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "WAS by 15+",
         "held": 23.4,
-        "resting": 923.6,
+        "resting": 1005.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W17-WASMIN",
-    "ts": "2026-12-27T02:07:11Z"
+    "ts": "2026-12-27T02:08:11Z"
   },
   "posts": [
-    {
-      "id": "1798206144387-b14bc0",
-      "ts": "2026-12-25T13:42:24Z",
-      "book": "W17-WASMIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,055 resting. Next: Even-done check, Sat 6:30pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798207050008-c5c65a",
       "ts": "2026-12-25T13:57:30Z",
@@ -3760,18 +3750,29 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798337291319-293499",
+      "ts": "2026-12-27T02:05:56Z",
+      "book": "W17-WASMIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 1: MIN by 7-14 x1 at 31c. Worst line -$77.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 1.0,
+        "fills": [
+          {
+            "side": "MIN by 7-14",
+            "price": 0.31,
+            "qty": 1.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1798208650735-10c072",
-      "ts": "2026-12-25T14:24:10Z",
-      "book": "W17-WASMIN",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-WASMIN): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798210474913-e7a011",
       "ts": "2026-12-25T14:54:34Z",
@@ -4661,6 +4662,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+2 on MIN 7-14 @ 0.31 (maker)\nworst outcome now +25\nheld 849/893/959/827/711/23\nIf the game ends... you make\nMIN 1-6: +33 (+0.2% of bankroll)\nMIN 7-14: -11 (-0.1% of bankroll)\nMIN 15+: -77 (-0.4% of bankroll)\nWAS 1-6: +55 (+0.3% of bankroll)\nWAS 7-14: +171 (+0.9% of bankroll)\nWAS 15+: +859 (+4.5% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798337286200-6575c4",
+      "ts": "2026-12-27T02:08:06Z",
+      "book": "W17-WASMIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: anchor stale > 30 min",
       "severity": "warn"
     }
   ]
