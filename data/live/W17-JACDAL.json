@@ -1,6 +1,6 @@
 {
   "key": "W17-JACDAL",
-  "generated_at": "2026-12-28T00:53:45.041728Z",
+  "generated_at": "2026-12-28T00:55:01.450956Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -44,7 +44,7 @@
       },
       {
         "side": "JAC by 1-6",
-        "resting": "92 @ 25-26c",
+        "resting": "124 @ 24-26c",
         "exposure": 31.91,
         "exposure_text": "+$32",
         "move": "Paid balancing (trickle)",
@@ -58,11 +58,13 @@
         "resting": "225 @ 19-23c",
         "exposure": 99.91,
         "exposure_text": "+$100",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-28T01:00:00Z",
+        "move": "Step price down 1c (19c to 18c)",
+        "when": "if no fill by 6:58pm CT (FILLFAIR: 10 min with no fill)",
+        "at": "2026-12-28T00:58:17Z",
         "stuck": false,
-        "last_fill": "2026-12-28T00:48:17Z"
+        "also": "Also: paid balancing starts 7:00pm CT",
+        "last_fill": "2026-12-28T00:48:17Z",
+        "lag_note": "Steps to 18c if no fill by 6:58pm CT."
       },
       {
         "side": "DAL by 15+",
@@ -73,20 +75,25 @@
         "when": "starts 7:00pm CT, up to $100 in all",
         "at": "2026-12-28T01:00:00Z",
         "stuck": false,
-        "last_fill": "2026-12-27T23:22:37Z"
+        "also": "Also: price step",
+        "last_fill": "2026-12-27T23:22:37Z",
+        "lag_note": "Price 7c matches the crowd."
       }
     ],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 3,938, 681 resting. Worst line -$92 (goal -$150)."
+          "Pregame build, kickoff 7:20pm CT. Sold 3,938, 713 resting. Worst line -$92 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "No side is lagging."
+          "Lagging (150+ behind the leader): DAL by 15+, JAC by 15+.",
+          "DAL by 15+: 215 behind. Price 7c matches the crowd.",
+          "JAC by 15+: 192 behind. Steps to 18c if no fill by 6:58pm CT.",
+          "A price step needs 10 min with no fill and the crowd paying less."
         ]
       },
       {
@@ -94,7 +101,7 @@
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
           "Gate open: worst line -$92 is better than -$200.",
-          "Batches used: 7 (max 3 per side)."
+          "Batches used: 8 (max 3 per side)."
         ]
       },
       {
@@ -146,16 +153,16 @@
         "held": 552.0,
         "resting": 183.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.07
       },
       {
         "label": "JAC by 1-6",
         "held": 643.0,
-        "resting": 92.0,
+        "resting": 124.0,
         "target": null,
         "status": "even",
-        "price": 0.25
+        "price": 0.24
       },
       {
         "label": "JAC by 7-14",
@@ -170,24 +177,14 @@
         "held": 575.0,
         "resting": 225.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.19
       }
     ],
     "book": "W17-JACDAL",
-    "ts": "2026-12-28T00:53:26Z"
+    "ts": "2026-12-28T00:54:26Z"
   },
   "posts": [
-    {
-      "id": "1798266860602-6c241b",
-      "ts": "2026-12-26T06:34:20Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798267766531-0deacc",
       "ts": "2026-12-26T06:49:26Z",
@@ -3694,6 +3691,16 @@
       "source": "bot",
       "text": "Inactivity on W17-JACDAL: 0 orders posted in 10 min while the market traded 13272 contracts. Cause: no specific cause could be identified.",
       "severity": "info"
+    },
+    {
+      "id": "1798419266702-793262",
+      "ts": "2026-12-28T00:54:26Z",
+      "book": "W17-JACDAL",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:20pm CT. Worst line -$92, goal -$150. Next: Paid balancing starts, 7:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
     }
   ],
   "audits": [
