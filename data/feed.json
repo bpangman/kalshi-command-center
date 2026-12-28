@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:06:00.211298Z",
+  "generated_at": "2026-12-28T01:07:11.736646Z",
   "cash_free": 25317.19,
   "cash_by_shard": {
     "0": 4365.94,
@@ -20,15 +20,15 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-25T01:53:55.366750Z",
-      "start_time": "2026-12-28T01:20:01.781190Z",
+      "start_time": "2026-12-28T01:20:00.460003Z",
       "ends_by_time": "2026-12-28T04:20:00Z",
       "ends_by_time_approx": true,
       "in_play": false,
-      "heartbeat_ts": "2026-12-28T01:05:34Z",
+      "heartbeat_ts": "2026-12-28T01:06:59Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 19.6,
+      "heartbeat_age_s": 5.7,
       "heartbeat_stale_threshold_s": 300.0,
-      "anchor_age_s": 0.0,
+      "anchor_age_s": 23.3,
       "allocation_dollars": 2500.0,
       "allocation_note": "allocator: W17-JACDAL fixed at 2500.00 (ALLOC_FIXED.json), granted c_max $1125.00",
       "starting_bankroll": 24527.68,
@@ -39,7 +39,7 @@
       "premium_collected_dollars": 674.91,
       "fees_dollars": 0.0,
       "net_collected_dollars": 674.91,
-      "banked_margin_dollars": 22.26,
+      "banked_margin_dollars": 28.15,
       "coverage_ratio": 0.8799,
       "net_margin_dollars": null,
       "contracts_sold_total": 3937.67,
@@ -75,8 +75,8 @@
           "our_ask": 0.13,
           "our_ask_state": "planned",
           "our_planned_ask": 0.13,
-          "sportsbook_line": 0.13,
-          "our_ask_rate_state": "line"
+          "sportsbook_line": 0.14,
+          "our_ask_rate_state": "between"
         },
         {
           "ticker": "KXNFLWINMARGIN-26DEC27JACDAL-JAC7TO14",
@@ -132,8 +132,8 @@
           "our_ask": 0.24,
           "our_ask_state": "planned",
           "our_planned_ask": 0.24,
-          "sportsbook_line": 0.25,
-          "our_ask_rate_state": "crowd"
+          "sportsbook_line": 0.24,
+          "our_ask_rate_state": "line"
         },
         {
           "ticker": "KXNFLWINMARGIN-26DEC27JACDAL-JAC15PLUS",
@@ -298,12 +298,12 @@
       },
       "activity": {
         "is_live": true,
-        "market_volume_last_30m": 12491.609999999999,
-        "posts_last_10m": 1,
-        "fills_last_30m": 442.49,
+        "market_volume_last_30m": 11536.02,
+        "posts_last_10m": 0,
+        "fills_last_30m": 337.42,
         "resting_contracts": 731.0,
-        "inactive": false,
-        "cause": null,
+        "inactive": true,
+        "cause": "unknown",
         "remedy": null
       },
       "floor_mode": {
@@ -316,24 +316,24 @@
         "max_held": 767.0,
         "max_ticker": "DAL7TO14",
         "contracts_short": 92.1,
-        "net_margin_dollars": 16.26,
+        "net_margin_dollars": 16.08,
         "net_margin_by_bucket": {
-          "DAL1TO6": -0.43,
-          "DAL7TO14": -2.52,
-          "DAL15PLUS": -3.05,
-          "JAC1TO6": 8.95,
-          "JAC7TO14": 11.78,
-          "JAC15PLUS": 1.54
+          "DAL1TO6": -3.75,
+          "DAL7TO14": -5.38,
+          "DAL15PLUS": -2.93,
+          "JAC1TO6": 13.27,
+          "JAC7TO14": 14.25,
+          "JAC15PLUS": 0.63
         },
-        "banked_margin_dollars": 22.26,
+        "banked_margin_dollars": 28.15,
         "cap_phase": "tighten",
-        "cap_mult": 1.161,
+        "cap_mult": 1.145,
         "v2": {
           "strategy": "v2",
           "sport": "nfl_primetime",
-          "flow_fraction": 0.817,
-          "glide_floor": 0.958,
-          "sweep_mult": 0.92,
+          "flow_fraction": 0.835,
+          "glide_floor": 0.968,
+          "sweep_mult": 0.82,
           "coverage": 0.88,
           "max_outcome": "KXNFLWINMARGIN-26DEC27JACDAL-DAL7TO14",
           "max_held": 767.0,
@@ -342,9 +342,9 @@
           "trajectory": "behind"
         }
       },
-      "coverage_glide_floor": 0.958,
+      "coverage_glide_floor": 0.968,
       "coverage_on_glide": false,
-      "coverage_glide_f": 0.817,
+      "coverage_glide_f": 0.835,
       "posted_book_sum": 1.06,
       "posted_book_sum_outcomes": 6,
       "posted_book_sum_resting_outcomes": 6,
@@ -355,32 +355,32 @@
       "my_vig_on_schedule": false,
       "my_vig_scheduled_sum": 1.03,
       "my_vig_scheduled_outcomes": 6,
-      "vig_clock_f": 0.817,
+      "vig_clock_f": 0.835,
       "vig_clock_sport": "nfl_primetime",
       "livefair": {
         "info": {
           "espn": {
             "spread_home": 3.0,
-            "total": 56.5,
+            "total": 57.5,
             "injury_rows": 10,
-            "ts": 1798419678.237804
+            "ts": 1798419995.268866
           },
           "bovada": {
             "p_home": 0.3889,
             "spread_home": null,
             "total": 57.0,
-            "ts": 1798419868.860559
+            "ts": 1798419995.268866
           },
           "stale": {
             "stale": false,
             "was": false,
-            "unchanged_s": 710,
+            "unchanged_s": 23,
             "need_s": 900.0,
             "moved": {
               "bovada": 0.0,
               "kalshi": 0.0
             },
-            "anchor_p": 0.3761,
+            "anchor_p": 0.3913,
             "adjusted_p": null
           },
           "field_posted": 74.0
@@ -414,13 +414,13 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-26T01:52:41.989067Z",
-      "start_time": "2026-12-29T01:15:03.341766Z",
+      "start_time": "2026-12-29T01:15:02.448441Z",
       "ends_by_time": "2026-12-29T04:15:00Z",
       "ends_by_time_approx": true,
       "in_play": false,
-      "heartbeat_ts": "2026-12-28T01:05:20Z",
+      "heartbeat_ts": "2026-12-28T01:06:23Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 33.6,
+      "heartbeat_age_s": 41.7,
       "heartbeat_stale_threshold_s": 300.0,
       "anchor_age_s": 0.0,
       "allocation_dollars": 2500.0,
@@ -760,12 +760,12 @@
             "p_home": 0.7086,
             "spread_home": -6.5,
             "total": 50.0,
-            "ts": 1798419853.2020962
+            "ts": 1798419980.551559
           },
           "stale": {
             "stale": false,
             "was": false,
-            "unchanged_s": 33680,
+            "unchanged_s": 33744,
             "need_s": 900.0,
             "moved": {
               "bovada": 0.0042,
@@ -8343,7 +8343,7 @@
         "source": "ledger"
       }
     ],
-    "as_of": "2026-12-28T01:05:40Z",
+    "as_of": "2026-12-28T01:06:40Z",
     "source": "ledger"
   },
   "allocation_target": null
