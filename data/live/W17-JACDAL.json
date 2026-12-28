@@ -1,10 +1,10 @@
 {
   "key": "W17-JACDAL",
-  "generated_at": "2026-12-28T01:00:02.475636Z",
+  "generated_at": "2026-12-28T01:01:13.721491Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:20pm CT. Worst line -$92, goal -$150.",
+    "phase": "Final tightening",
+    "headline": "Final tightening before kickoff 7:20pm CT. Worst line -$92.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -15,7 +15,7 @@
         "exposure": -92.09,
         "exposure_text": "-$92",
         "move": "Holding",
-        "when": "no move planned until paid balancing starts at 7:00pm CT",
+        "when": "no move planned until kickoff at 7:20pm CT",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-28T00:45:49Z"
@@ -26,8 +26,8 @@
         "exposure": -60.09,
         "exposure_text": "-$60",
         "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-28T01:00:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "at": null,
         "stuck": false,
         "last_fill": "2026-12-28T00:01:56Z"
       },
@@ -36,22 +36,26 @@
         "resting": "133 @ 20-23c",
         "exposure": 9.24,
         "exposure_text": "+$9",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-28T01:00:00Z",
+        "move": "Step price down 1c (20c to 19c)",
+        "when": "next bot check (no fill for 10+ min)",
+        "at": "2026-12-28T01:00:27Z",
         "stuck": false,
-        "last_fill": "2026-12-28T00:21:47Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-28T00:21:47Z",
+        "lag_note": "Steps to 19c at the next check."
       },
       {
         "side": "JAC by 1-6",
         "resting": "124 @ 24-26c",
         "exposure": 31.91,
         "exposure_text": "+$32",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-28T01:00:00Z",
+        "move": "Hold price at 24c",
+        "when": "crowd pays 24.1c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "last_fill": "2026-12-28T00:47:53Z"
+        "also": "Also: paid balancing",
+        "last_fill": "2026-12-28T00:47:53Z",
+        "lag_note": "Price 24c matches the crowd."
       },
       {
         "side": "JAC by 15+",
@@ -60,9 +64,9 @@
         "exposure_text": "+$100",
         "move": "Step price down 1c (19c to 18c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-28T00:59:27Z",
+        "at": "2026-12-28T01:00:27Z",
         "stuck": false,
-        "also": "Also: paid balancing starts at the next check",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-28T00:48:17Z",
         "lag_note": "Steps to 18c at the next check."
       },
@@ -71,11 +75,11 @@
         "resting": "183 @ 7-9c",
         "exposure": 122.91,
         "exposure_text": "+$123",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 7:00pm CT, up to $100 in all",
-        "at": "2026-12-28T01:00:00Z",
+        "move": "Hold price at 7c",
+        "when": "crowd pays 7c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-27T23:22:37Z",
         "lag_note": "Price 7c matches the crowd."
       }
@@ -84,13 +88,13 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:20pm CT. Sold 3,938, 731 resting. Worst line -$92 (goal -$150)."
+          "Final tightening, kickoff 7:20pm CT. Sold 3,938, 731 resting. Worst line -$92 (goal -$150)."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): DAL by 15+, JAC by 15+.",
+          "Lagging (150+ behind the leader): DAL by 1-6, DAL by 15+, JAC by 1-6, JAC by 15+.",
           "DAL by 15+: 215 behind. Price 7c matches the crowd.",
           "JAC by 15+: 192 behind. Steps to 18c at the next check.",
           "A price step needs 10 min with no fill and the crowd paying less."
@@ -100,7 +104,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$92 is better than -$200.",
+          "Gate open: worst line -$92 is better than -$150.",
           "Batches used: 9 (max 3 per side)."
         ]
       },
@@ -108,7 +112,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing starts 7:00pm CT: worst line to -$150 by 7:15pm CT, up to $100.",
+          "Paid balancing is running: plan -$150, worst line -$92; spent $0 of $100.",
           "Kickoff 7:20pm CT: the in-game engine takes over."
         ]
       },
@@ -137,7 +141,7 @@
         "held": 665.7,
         "resting": 133.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.2
       },
       {
@@ -161,7 +165,7 @@
         "held": 643.0,
         "resting": 124.0,
         "target": null,
-        "status": "even",
+        "status": "lagging",
         "price": 0.24
       },
       {
@@ -182,58 +186,9 @@
       }
     ],
     "book": "W17-JACDAL",
-    "ts": "2026-12-28T00:59:27Z"
+    "ts": "2026-12-28T01:00:27Z"
   },
   "posts": [
-    {
-      "id": "1798267766531-0deacc",
-      "ts": "2026-12-26T06:49:26Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798268672755-0de4ad",
-      "ts": "2026-12-26T07:04:32Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798268866209-03664a",
-      "ts": "2026-12-26T07:07:46Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nDAL 1-6: +0 (+0.0% of bankroll)\nDAL 7-14: +0 (+0.0% of bankroll)\nDAL 15+: +0 (+0.0% of bankroll)\nJAC 1-6: +0 (+0.0% of bankroll)\nJAC 7-14: +0 (+0.0% of bankroll)\nJAC 15+: +0 (+0.0% of bankroll)\nCollected $0 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nDAL 1-6: 0 / 550\nDAL 7-14: 0 / 900\nDAL 15+: 0 / 650\nJAC 1-6: 0 / 601\nJAC 7-14: 0 / 578\nJAC 15+: 0 / 900\nPosted book 1.08 | Sold avg 1.078 | Worst now -160 | Cash free $2500\nAnchor age 0s | Last fill none yet",
-      "severity": "info"
-    },
-    {
-      "id": "1798269578493-ed2233",
-      "ts": "2026-12-26T07:19:38Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798270484152-d3eeac",
-      "ts": "2026-12-26T07:34:44Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798271390306-239313",
       "ts": "2026-12-26T07:49:50Z",
@@ -3701,6 +3656,55 @@
       "text": "Building toward kickoff 7:20pm CT. Worst line -$92, goal -$150. Next: Paid balancing starts, 7:00pm CT.",
       "severity": "info",
       "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1798419604378-7e7232",
+      "ts": "2026-12-28T01:00:04Z",
+      "book": "W17-JACDAL",
+      "kind": "text",
+      "source": "bot",
+      "text": "Entering the game -60 on any JAC win; DAL buckets -92; no buyback by rule",
+      "severity": "info"
+    },
+    {
+      "id": "1798419607699-e46ef5",
+      "ts": "2026-12-28T01:00:04Z",
+      "book": "W17-JACDAL",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Paid balancing started. Worst line -$92; goal -$150 by 7:15pm CT.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1798419607699-ac8ce2",
+      "ts": "2026-12-28T01:00:04Z",
+      "book": "W17-JACDAL",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: COVERAGE-CAP clipped DAL7TO14 100 -> 99@0.13 (REPLENISH batch #1): held 767, cap 899 [tighten 1.22x]",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1798419627759-530d59",
+      "ts": "2026-12-28T01:00:27Z",
+      "book": "W17-JACDAL",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Pregame build to Final tightening.",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798419627760-7ad43b",
+      "ts": "2026-12-28T01:00:27Z",
+      "book": "W17-JACDAL",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:20pm CT. Worst line -$92. Next: Paid balancing starts, 7:00pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
