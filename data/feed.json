@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:03:39.181285Z",
+  "generated_at": "2026-12-28T02:04:49.990725Z",
   "cash_free": 20489.32,
   "cash_by_shard": {
     "0": 4363.18,
@@ -20,15 +20,15 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-25T01:53:55.366750Z",
-      "start_time": "2026-12-28T01:19:59.868631Z",
+      "start_time": "2026-12-28T01:20:00.370257Z",
       "ends_by_time": "2026-12-28T04:20:00Z",
       "ends_by_time_approx": true,
       "in_play": true,
-      "heartbeat_ts": "2026-12-28T02:03:23Z",
+      "heartbeat_ts": "2026-12-28T02:04:27Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 7.4,
+      "heartbeat_age_s": 16.3,
       "heartbeat_stale_threshold_s": 300.0,
-      "anchor_age_s": 730.0,
+      "anchor_age_s": 793.5,
       "allocation_dollars": 2500.0,
       "allocation_note": "allocator: W17-JACDAL fixed at 2500.00 (ALLOC_FIXED.json), granted c_max $1125.00",
       "starting_bankroll": 24527.68,
@@ -51,11 +51,11 @@
       "worst_now": -108.53,
       "best_now": 291.47,
       "worst_all_resting": 11.46,
-      "market_implied_outcome_now": -36.17,
-      "market_implied_trend_15m": -54.83,
+      "market_implied_outcome_now": -15.05,
+      "market_implied_trend_15m": -33.74,
       "break_glass": {
-        "locked_floor": -5960.58,
-        "cost": 2089.05
+        "locked_floor": -8909.22,
+        "cost": 5306.81
       },
       "is_deci_cent": false,
       "outcomes": [
@@ -68,10 +68,10 @@
           "market_yes_price": 0.42,
           "implied_prob": 0.4078,
           "outcome_now": -108.53,
-          "win_pct": 45.2,
+          "win_pct": 40.1,
           "win_src": "bot",
           "settled": null,
-          "crowd_ask": 0.42,
+          "crowd_ask": 0.43,
           "our_ask": null,
           "our_ask_state": null,
           "our_planned_ask": null,
@@ -87,7 +87,7 @@
           "market_yes_price": 0.25,
           "implied_prob": 0.2427,
           "outcome_now": -46.31,
-          "win_pct": 24.2,
+          "win_pct": 25.1,
           "win_src": "bot",
           "settled": null,
           "crowd_ask": 0.25,
@@ -106,7 +106,7 @@
           "market_yes_price": 0.17,
           "implied_prob": 0.165,
           "outcome_now": 81.47,
-          "win_pct": 15.0,
+          "win_pct": 16.3,
           "win_src": "bot",
           "settled": null,
           "crowd_ask": 0.17,
@@ -125,7 +125,7 @@
           "market_yes_price": 0.11,
           "implied_prob": 0.1068,
           "outcome_now": 94.24,
-          "win_pct": 8.6,
+          "win_pct": 9.6,
           "win_src": "bot",
           "settled": null,
           "crowd_ask": 0.11,
@@ -144,7 +144,7 @@
           "market_yes_price": 0.06,
           "implied_prob": 0.0583,
           "outcome_now": 198.47,
-          "win_pct": 4.4,
+          "win_pct": 5.1,
           "win_src": "bot",
           "settled": null,
           "crowd_ask": 0.06,
@@ -163,7 +163,7 @@
           "market_yes_price": 0.02,
           "implied_prob": 0.0194,
           "outcome_now": 291.47,
-          "win_pct": 1.5,
+          "win_pct": 1.7,
           "win_src": "bot",
           "settled": null,
           "crowd_ask": 0.02,
@@ -177,15 +177,15 @@
       "leaders": [
         {
           "label": "Jacksonville Jaguars wins by 15+",
-          "win_pct": 45.2
+          "win_pct": 40.1
         },
         {
           "label": "Jacksonville Jaguars wins by 7-14",
-          "win_pct": 24.2
+          "win_pct": 25.1
         },
         {
           "label": "Jacksonville Jaguars wins by 1-6",
-          "win_pct": 15.0
+          "win_pct": 16.3
         }
       ],
       "last_fill_ts": "2026-12-28T01:51:18.435967Z",
@@ -448,13 +448,15 @@
       },
       "activity": {
         "is_live": true,
-        "market_volume_last_30m": 19489.379999999997,
-        "posts_last_10m": 1,
-        "fills_last_30m": 501.35,
+        "market_volume_last_30m": 19806.18,
+        "posts_last_10m": 0,
+        "fills_last_30m": 498.35,
         "resting_contracts": 823.44,
-        "inactive": false,
-        "cause": null,
-        "remedy": null
+        "inactive": true,
+        "cause": "price_above_crowd",
+        "remedy": {
+          "action": "join_crowd_ask"
+        }
       },
       "floor_mode": {
         "active": false,
@@ -485,9 +487,9 @@
       "posted_book_sum": 1.18,
       "posted_book_sum_outcomes": 6,
       "posted_book_sum_resting_outcomes": 4,
-      "crowd_book_sum": 1.03,
+      "crowd_book_sum": 1.04,
       "crowd_book_sum_outcomes": 6,
-      "my_book_sum": 1.18,
+      "my_book_sum": 1.19,
       "my_book_sum_outcomes": 4,
       "my_vig_on_schedule": null,
       "my_vig_scheduled_sum": null,
@@ -540,19 +542,19 @@
       },
       "game_clock": {
         "period": 1,
-        "clock": "1:36",
-        "time_remaining_s": 2796.0,
+        "clock": "0:51",
+        "time_remaining_s": 2751.0,
         "laps_remaining": null,
         "laps_total": null,
         "round": null,
         "holes_left": null,
         "tournament_progress": null,
-        "progress": 0.22333333333333338,
-        "home_score": 0,
+        "progress": 0.23583333333333334,
+        "home_score": 3,
         "away_score": 14,
         "home_code": "DAL",
         "away_code": "JAC",
-        "possession_code": "DAL",
+        "possession_code": null,
         "final": false,
         "stale": false
       }
@@ -568,13 +570,13 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-26T01:52:41.989067Z",
-      "start_time": "2026-12-29T01:15:01.997601Z",
+      "start_time": "2026-12-29T01:15:01.758738Z",
       "ends_by_time": "2026-12-29T04:15:00Z",
       "ends_by_time_approx": true,
       "in_play": false,
-      "heartbeat_ts": "2026-12-28T02:02:34Z",
+      "heartbeat_ts": "2026-12-28T02:04:41Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 56.4,
+      "heartbeat_age_s": 2.3,
       "heartbeat_stale_threshold_s": 300.0,
       "anchor_age_s": 0.0,
       "allocation_dollars": 2500.0,
@@ -914,16 +916,16 @@
             "p_home": 0.7086,
             "spread_home": -6.5,
             "total": 50.0,
-            "ts": 1798423286.4881809
+            "ts": 1798423415.084827
           },
           "stale": {
             "stale": false,
             "was": false,
-            "unchanged_s": 37116,
+            "unchanged_s": 37243,
             "need_s": 900.0,
             "moved": {
               "bovada": 0.0042,
-              "kalshi": 0.01
+              "kalshi": 0.005
             },
             "anchor_p": 0.7139,
             "adjusted_p": null
@@ -8522,7 +8524,7 @@
         "source": "ledger"
       }
     ],
-    "as_of": "2026-12-28T02:02:47Z",
+    "as_of": "2026-12-28T02:04:47Z",
     "source": "ledger"
   },
   "allocation_target": null
