@@ -1,143 +1,55 @@
 {
   "key": "W17-JACDAL",
-  "generated_at": "2026-12-28T01:16:48.611453Z",
+  "generated_at": "2026-12-28T01:18:00.684470Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:20pm CT. Worst line -$84.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$84.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "DAL by 7-14",
-        "resting": "33 @ 13c",
-        "exposure": -83.55,
-        "exposure_text": "-$84",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:20pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-28T00:45:49Z"
-      },
-      {
-        "side": "JAC by 7-14",
-        "resting": "33 @ 23c",
-        "exposure": -51.55,
-        "exposure_text": "-$52",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-28T00:01:56Z"
-      },
-      {
-        "side": "DAL by 15+",
-        "resting": "93 @ 7-9c",
-        "exposure": 9.45,
-        "exposure_text": "+$9",
-        "move": "Hold price at 7c",
-        "when": "crowd pays 7c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-28T01:12:38Z",
-        "lag_note": "Price 7c matches the crowd."
-      },
-      {
-        "side": "DAL by 1-6",
-        "resting": "133 @ 20-23c",
-        "exposure": 17.78,
-        "exposure_text": "+$18",
-        "move": "Step price down 1c (20c to 19c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2026-12-28T01:16:30Z",
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-28T00:21:47Z",
-        "lag_note": "Steps to 19c at the next check."
-      },
-      {
-        "side": "JAC by 1-6",
-        "resting": "124 @ 24-26c",
-        "exposure": 40.45,
-        "exposure_text": "+$40",
-        "move": "Hold price at 24c",
-        "when": "crowd pays 24c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-28T00:47:53Z",
-        "lag_note": "Price 24c matches the crowd."
-      },
-      {
-        "side": "JAC by 15+",
-        "resting": "209 @ 18-23c",
-        "exposure": 108.45,
-        "exposure_text": "+$108",
-        "move": "Hold price at 18c",
-        "when": "crowd pays 18c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-28T00:48:17Z",
-        "lag_note": "Price 18c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:20pm CT. Sold 4,060, 641 resting. Worst line -$84 (goal -$150)."
+          "In game (Ingame). Sold 4,060, 641 resting. Worst line -$84. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): DAL by 1-6, DAL by 15+, JAC by 1-6, JAC by 15+.",
-          "JAC by 15+: 192 behind. Price 18c matches the crowd.",
-          "JAC by 1-6: 124 behind. Price 24c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$84 is better than -$150.",
-          "Batches used: 9 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$84; spent $0 of $100.",
-          "Kickoff 7:20pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-28T01:20:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "DAL by 1-6",
         "held": 665.7,
         "resting": 133.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.2
+        "status": "even",
+        "price": null
       },
       {
         "label": "DAL by 7-14",
@@ -145,23 +57,23 @@
         "resting": 33.0,
         "target": null,
         "status": "even",
-        "price": 0.13
+        "price": null
       },
       {
         "label": "DAL by 15+",
         "held": 674.0,
         "resting": 93.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.07
+        "status": "even",
+        "price": null
       },
       {
         "label": "JAC by 1-6",
         "held": 643.0,
         "resting": 124.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.24
+        "status": "even",
+        "price": null
       },
       {
         "label": "JAC by 7-14",
@@ -169,60 +81,29 @@
         "resting": 33.0,
         "target": null,
         "status": "even",
-        "price": 0.23
+        "price": null
       },
       {
         "label": "JAC by 15+",
         "held": 575.0,
         "resting": 225.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.19
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W17-JACDAL",
-    "ts": "2026-12-28T01:16:30Z"
+    "ts": "2026-12-28T01:17:31Z"
   },
   "posts": [
-    {
-      "id": "1798279551036-3adf5e",
-      "ts": "2026-12-26T10:05:51Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798279792130-c7faef",
-      "ts": "2026-12-26T10:09:52Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nDAL 1-6: +0 (+0.0% of bankroll)\nDAL 7-14: +0 (+0.0% of bankroll)\nDAL 15+: +0 (+0.0% of bankroll)\nJAC 1-6: +0 (+0.0% of bankroll)\nJAC 7-14: +0 (+0.0% of bankroll)\nJAC 15+: +0 (+0.0% of bankroll)\nCollected $0 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nDAL 1-6: 0 / 550\nDAL 7-14: 0 / 900\nDAL 15+: 0 / 650\nJAC 1-6: 0 / 601\nJAC 7-14: 0 / 578\nJAC 15+: 0 / 900\nPosted book 1.08 | Sold avg 1.078 | Worst now -160 | Cash free $2500\nAnchor age 0s | Last fill none yet",
-      "severity": "info"
-    },
-    {
-      "id": "1798280459158-9e0a9e",
-      "ts": "2026-12-26T10:20:59Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798281367022-2d21f4",
-      "ts": "2026-12-26T10:36:07Z",
-      "book": "W17-JACDAL",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,179 resting. Next: Even-done check, Sun 6:50pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798282273938-be9bc8",
       "ts": "2026-12-26T10:51:13Z",
@@ -3716,6 +3597,45 @@
       "text": "Bot note: COVERAGE-CAP blocked DAL1TO6 77@0.20 (REPLENISH batch #4): held 666 is at the cap 760 (premium 683) [tighten 1",
       "severity": "info",
       "title": "Bot note"
+    },
+    {
+      "id": "1798420631078-f54a96",
+      "ts": "2026-12-28T01:17:03Z",
+      "book": "W17-JACDAL",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -83.55, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798420651146-a85c70",
+      "ts": "2026-12-28T01:17:31Z",
+      "book": "W17-JACDAL",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798420651146-03a845",
+      "ts": "2026-12-28T01:17:31Z",
+      "book": "W17-JACDAL",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$84.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
+    },
+    {
+      "id": "1798420666537-f41af5",
+      "ts": "2026-12-28T01:17:46Z",
+      "book": "W17-JACDAL",
+      "kind": "text",
+      "source": "bot",
+      "text": "Comeback mode: DAL now 42%",
+      "severity": "info"
     }
   ],
   "audits": [
@@ -4185,6 +4105,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Lopsided: DAL 7-14 worst outcome -0\nIf the game ends... you make\nDAL 1-6: +18 (+0.1% of bankroll)\nDAL 7-14: -84 (-0.3% of bankroll)\nDAL 15+: +9 (+0.0% of bankroll)\nJAC 1-6: +40 (+0.2% of bankroll)\nJAC 7-14: -52 (-0.2% of bankroll)\nJAC 15+: +108 (+0.4% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798420623270-f879d9",
+      "ts": "2026-12-28T01:17:03Z",
+      "book": "W17-JACDAL",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nDAL 1-6: +18 (+0.1% of bankroll)\nDAL 7-14: -84 (-0.3% of bankroll)\nDAL 15+: +9 (+0.0% of bankroll)\nJAC 1-6: +40 (+0.2% of bankroll)\nJAC 7-14: -52 (-0.2% of bankroll)\nJAC 15+: +108 (+0.4% of bankroll)",
       "severity": "warn"
     }
   ]
