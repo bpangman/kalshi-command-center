@@ -1,10 +1,10 @@
 {
   "key": "W17-NYGDET",
-  "generated_at": "2026-12-29T00:54:58.346975Z",
+  "generated_at": "2026-12-29T00:56:05.301423Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:15pm CT. Worst line -$9, goal -$150.",
+    "phase": "Final tightening",
+    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$9.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -15,7 +15,7 @@
         "exposure": -8.76,
         "exposure_text": "-$9",
         "move": "Holding",
-        "when": "no move planned until paid balancing starts at 6:55pm CT",
+        "when": "no move planned until kickoff at 7:15pm CT",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-28T23:12:21Z"
@@ -26,8 +26,8 @@
         "exposure": -7.48,
         "exposure_text": "-$7",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-29T00:55:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "at": null,
         "stuck": false,
         "last_fill": "2026-12-28T21:52:46Z"
       },
@@ -37,8 +37,8 @@
         "exposure": -7.48,
         "exposure_text": "-$7",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-29T00:55:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "at": null,
         "stuck": false,
         "last_fill": "2026-12-29T00:09:23Z"
       },
@@ -48,8 +48,8 @@
         "exposure": -7.04,
         "exposure_text": "-$7",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-29T00:55:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "at": null,
         "stuck": false,
         "last_fill": "2026-12-29T00:50:43Z"
       },
@@ -59,8 +59,8 @@
         "exposure": 17.52,
         "exposure_text": "+$18",
         "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-29T00:55:00Z",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
+        "at": null,
         "stuck": false,
         "last_fill": "2026-12-29T00:40:51Z"
       },
@@ -69,11 +69,11 @@
         "resting": "630 @ 4-7c",
         "exposure": 623.4,
         "exposure_text": "+$623",
-        "move": "Paid balancing (trickle)",
-        "when": "starts 6:55pm CT, up to $100 in all",
-        "at": "2026-12-29T00:55:00Z",
+        "move": "Hold price at 4c",
+        "when": "next cent is under the crowd price (3.1c)",
+        "at": null,
         "stuck": false,
-        "also": "Also: price step",
+        "also": "Also: paid balancing",
         "last_fill": "2026-12-28T21:19:16Z",
         "lag_note": "Price 4c is at its floor."
       }
@@ -82,7 +82,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 4,463, 688 resting. Worst line -$9 (goal -$150)."
+          "Final tightening, kickoff 7:15pm CT. Sold 4,463, 688 resting. Worst line -$9 (goal -$150)."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$9 is better than -$200.",
+          "Gate open: worst line -$9 is better than -$150.",
           "Batches used: 5 (max 3 per side)."
         ]
       },
@@ -105,7 +105,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing starts 6:55pm CT: worst line to -$150 by 7:10pm CT, up to $100.",
+          "Paid balancing is running: plan -$150, worst line -$9; spent $0 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -117,11 +117,6 @@
       }
     ],
     "next_steps": [
-      {
-        "at": "2026-12-29T00:55:00Z",
-        "label": "Paid balancing starts",
-        "detail": "Worst line to -$150 by 7:10pm CT."
-      },
       {
         "at": "2026-12-29T01:15:00Z",
         "label": "Kickoff",
@@ -179,48 +174,9 @@
       }
     ],
     "book": "W17-NYGDET",
-    "ts": "2026-12-29T00:54:36Z"
+    "ts": "2026-12-29T00:55:37Z"
   },
   "posts": [
-    {
-      "id": "1798360493996-f1693a",
-      "ts": "2026-12-27T08:34:53Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,107 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798361399340-03ebc3",
-      "ts": "2026-12-27T08:49:59Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,107 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798362305792-d0ce4a",
-      "ts": "2026-12-27T09:05:05Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,107 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798362469855-50d9c3",
-      "ts": "2026-12-27T09:07:49Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nDET 1-6: +11 (+0.0% of bankroll)\nDET 7-14: -8 (-0.0% of bankroll)\nDET 15+: +11 (+0.0% of bankroll)\nNYG 1-6: +11 (+0.0% of bankroll)\nNYG 7-14: -65 (-0.3% of bankroll)\nNYG 15+: +11 (+0.0% of bankroll)\nCollected $11 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nDET 1-6: 0 / 601\nDET 7-14: 19 / 575\nDET 15+: 0 / 900\nNYG 1-6: 0 / 557\nNYG 7-14: 76 / 824\nNYG 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.082 | Worst now -146 | Cash free $2500\nAnchor age 0s | Last fill 17456s ago",
-      "severity": "info"
-    },
     {
       "id": "1798363211993-5d584b",
       "ts": "2026-12-27T09:20:11Z",
@@ -3813,6 +3769,45 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798505707979-3eb320",
+      "ts": "2026-12-29T00:55:07Z",
+      "book": "W17-NYGDET",
+      "kind": "text",
+      "source": "bot",
+      "text": "Entering the game -7 on any DET win; NYG buckets -9; no buyback by rule",
+      "severity": "info"
+    },
+    {
+      "id": "1798505717116-afec58",
+      "ts": "2026-12-29T00:55:07Z",
+      "book": "W17-NYGDET",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Paid balancing started. Worst line -$9; goal -$150 by 7:10pm CT.",
+      "severity": "info",
+      "title": "Trickle"
+    },
+    {
+      "id": "1798505737152-c4e465",
+      "ts": "2026-12-29T00:55:37Z",
+      "book": "W17-NYGDET",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Pregame build to Final tightening.",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798505737152-8c4275",
+      "ts": "2026-12-29T00:55:37Z",
+      "book": "W17-NYGDET",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Final tightening before kickoff 7:15pm CT. Worst line -$9. Next: Kickoff, 7:15pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Final tightening"
     }
   ],
   "audits": [
