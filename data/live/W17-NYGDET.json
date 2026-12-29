@@ -1,10 +1,10 @@
 {
   "key": "W17-NYGDET",
-  "generated_at": "2026-12-29T02:20:53.280037Z",
+  "generated_at": "2026-12-29T02:22:04.546810Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$47.",
+    "headline": "In game (Ingame). Worst line -$38.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 4,818, 505 resting. Worst line -$47. Game 38% done."
+          "In game (Ingame). Sold 4,861, 423 resting. Worst line -$38. Game 42% done."
         ]
       },
       {
@@ -45,8 +45,8 @@
     "sides": [
       {
         "label": "DET by 1-6",
-        "held": 876.0,
-        "resting": 62.0,
+        "held": 919.0,
+        "resting": 24.0,
         "target": null,
         "status": "even",
         "price": null
@@ -54,7 +54,7 @@
       {
         "label": "DET by 7-14",
         "held": 891.0,
-        "resting": 19.0,
+        "resting": 8.0,
         "target": null,
         "status": "even",
         "price": null
@@ -62,7 +62,7 @@
       {
         "label": "DET by 15+",
         "held": 951.6,
-        "resting": 0.0,
+        "resting": 14.0,
         "target": null,
         "status": "even",
         "price": null
@@ -78,7 +78,7 @@
       {
         "label": "NYG by 7-14",
         "held": 854.3,
-        "resting": 91.0,
+        "resting": 44.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,19 +101,9 @@
       }
     ],
     "book": "W17-NYGDET",
-    "ts": "2026-12-29T02:20:53Z"
+    "ts": "2026-12-29T02:21:53Z"
   },
   "posts": [
-    {
-      "id": "1798377700593-4e5469",
-      "ts": "2026-12-27T13:21:40Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,107 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798378243931-e141cd",
       "ts": "2026-12-27T13:30:43Z",
@@ -3875,18 +3865,29 @@
       "source": "bot",
       "text": "If the game ends... you make\nDET 1-6: +28 (+0.1% of bankroll)\nDET 7-14: +15 (+0.1% of bankroll)\nDET 15+: -48 (-0.2% of bankroll)\nNYG 1-6: +48 (+0.2% of bankroll)\nNYG 7-14: +49 (+0.2% of bankroll)\nNYG 15+: +515 (+2.0% of bankroll)\nCollected $904 premium ($0 fees) | Paper margin over fair $42 (not realized until settlement)\nEvent: DET 7-14: DET 7-0, Q2 7:31; DET 15+: DET 7-0, Q2 7:31\nheld / resting\nDET 1-6: 876 / 62\nDET 7-14: 889 / 5\nDET 15+: 952 / 0\nNYG 1-6: 856 / 80\nNYG 7-14: 854 / 100\nNYG 15+: 389 / 253\nPosted book 1.31 | Sold avg 1.036 | Worst now +14 | Cash free $2500\nAnchor age 1170s | Last fill 135s ago",
       "severity": "info"
+    },
+    {
+      "id": "1798510873253-aef8d6",
+      "ts": "2026-12-29T02:18:58Z",
+      "book": "W17-NYGDET",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 2: DET by 7-14 x2 at 30c. Worst line -$38.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 2.0,
+        "fills": [
+          {
+            "side": "DET by 7-14",
+            "price": 0.3,
+            "qty": 2.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
-    {
-      "id": "1798429967441-6d93a4",
-      "ts": "2026-12-28T03:52:47Z",
-      "book": "W17-NYGDET",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-NYGDET): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798430150350-b8717a",
       "ts": "2026-12-28T03:55:50Z",
@@ -4776,6 +4777,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+17 on DET 7-14 @ 0.30 (maker)\nworst outcome now +10\nheld 876/874/952/856/854/389\nIf the game ends... you make\nDET 1-6: +23 (+0.1% of bankroll)\nDET 7-14: +25 (+0.1% of bankroll)\nDET 15+: -52 (-0.2% of bankroll)\nNYG 1-6: +43 (+0.2% of bankroll)\nNYG 7-14: +45 (+0.2% of bankroll)\nNYG 15+: +511 (+2.0% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798510872342-87ec31",
+      "ts": "2026-12-29T02:21:12Z",
+      "book": "W17-NYGDET",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Back: W17-NYGDET - Detroit by 15 or more is posting again.",
       "severity": "warn"
     }
   ]
