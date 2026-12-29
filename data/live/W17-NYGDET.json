@@ -1,128 +1,47 @@
 {
   "key": "W17-NYGDET",
-  "generated_at": "2026-12-29T01:12:02.412864Z",
+  "generated_at": "2026-12-29T01:13:09.434860Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$9.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$9.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "NYG by 7-14",
-        "resting": "3 @ 9-12c",
-        "exposure": -8.76,
-        "exposure_text": "-$9",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-28T23:12:21Z"
-      },
-      {
-        "side": "DET by 7-14",
-        "resting": "none",
-        "exposure": -7.48,
-        "exposure_text": "-$7",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-28T21:52:46Z"
-      },
-      {
-        "side": "NYG by 1-6",
-        "resting": "4 @ 15-18c",
-        "exposure": -7.48,
-        "exposure_text": "-$7",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-29T00:09:23Z"
-      },
-      {
-        "side": "DET by 15+",
-        "resting": "1 @ 30c",
-        "exposure": -7.04,
-        "exposure_text": "-$7",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-29T00:50:43Z"
-      },
-      {
-        "side": "DET by 1-6",
-        "resting": "50 @ 25-26c",
-        "exposure": 17.52,
-        "exposure_text": "+$18",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2026-12-29T00:40:51Z"
-      },
-      {
-        "side": "NYG by 15+",
-        "resting": "630 @ 4-7c",
-        "exposure": 623.4,
-        "exposure_text": "+$623",
-        "move": "Hold price at 4c",
-        "when": "crowd pays 3.5c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-28T21:19:16Z",
-        "lag_note": "Price 4c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,463, 688 resting. Worst line -$9 (goal -$150)."
+          "In game (Ingame). Sold 4,463, 688 resting. Worst line -$9. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): NYG by 15+.",
-          "NYG by 15+: 632 behind. Price 4c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$9 is better than -$150.",
-          "Batches used: 5 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$9; spent $0 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2026-12-29T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "DET by 1-6",
@@ -130,7 +49,7 @@
         "resting": 50.0,
         "target": null,
         "status": "even",
-        "price": 0.25
+        "price": null
       },
       {
         "label": "DET by 7-14",
@@ -146,7 +65,7 @@
         "resting": 1.0,
         "target": null,
         "status": "even",
-        "price": 0.3
+        "price": null
       },
       {
         "label": "NYG by 1-6",
@@ -154,7 +73,7 @@
         "resting": 4.0,
         "target": null,
         "status": "even",
-        "price": 0.15
+        "price": null
       },
       {
         "label": "NYG by 7-14",
@@ -162,60 +81,29 @@
         "resting": 3.0,
         "target": null,
         "status": "even",
-        "price": 0.09
+        "price": null
       },
       {
         "label": "NYG by 15+",
         "held": 222.1,
         "resting": 630.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.04
+        "status": "even",
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W17-NYGDET",
-    "ts": "2026-12-29T01:11:40Z"
+    "ts": "2026-12-29T01:12:40Z"
   },
   "posts": [
-    {
-      "id": "1798364117474-7743b6",
-      "ts": "2026-12-27T09:35:17Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,107 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798365023010-4c1193",
-      "ts": "2026-12-27T09:50:23Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,107 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798365928859-d28d7c",
-      "ts": "2026-12-27T10:05:28Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 4,107 resting. Next: Even-done check, Mon 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798366085677-d12cc1",
-      "ts": "2026-12-27T10:08:05Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nDET 1-6: +11 (+0.0% of bankroll)\nDET 7-14: -8 (-0.0% of bankroll)\nDET 15+: +11 (+0.0% of bankroll)\nNYG 1-6: +11 (+0.0% of bankroll)\nNYG 7-14: -65 (-0.3% of bankroll)\nNYG 15+: +11 (+0.0% of bankroll)\nCollected $11 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nDET 1-6: 0 / 601\nDET 7-14: 19 / 575\nDET 15+: 0 / 900\nNYG 1-6: 0 / 557\nNYG 7-14: 76 / 824\nNYG 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.082 | Worst now -146 | Cash free $2500\nAnchor age 0s | Last fill 21071s ago",
-      "severity": "info"
-    },
     {
       "id": "1798366834532-ecf1a2",
       "ts": "2026-12-27T10:20:34Z",
@@ -3808,18 +3696,48 @@
       "text": "Quiet for 15 min. 688 resting. Next: Kickoff, 7:15pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1798506740127-11570e",
+      "ts": "2026-12-29T01:12:14Z",
+      "book": "W17-NYGDET",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -8.76, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798506758807-9f296d",
+      "ts": "2026-12-29T01:12:38Z",
+      "book": "W17-NYGDET",
+      "kind": "text",
+      "source": "bot",
+      "text": "Inactivity on W17-NYGDET: 10 orders posted in 10 min while the market traded 7200 contracts. Cause: our prices were 1-3c above the crowd on most buckets. Remedy: joined the crowd on those buckets for 15 min.",
+      "severity": "info"
+    },
+    {
+      "id": "1798506760312-9e2154",
+      "ts": "2026-12-29T01:12:40Z",
+      "book": "W17-NYGDET",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798506760313-1d2120",
+      "ts": "2026-12-29T01:12:40Z",
+      "book": "W17-NYGDET",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$9.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
     }
   ],
   "audits": [
-    {
-      "id": "1798425211038-55fc21",
-      "ts": "2026-12-28T02:33:31Z",
-      "book": "W17-NYGDET",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-NYGDET): worst -501.93 vs floor -325.00. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798426490726-060a41",
       "ts": "2026-12-28T02:54:50Z",
@@ -4709,6 +4627,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W17-NYGDET): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=3871. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1798506734362-9ac65e",
+      "ts": "2026-12-29T01:12:14Z",
+      "book": "W17-NYGDET",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nDET 1-6: +18 (+0.1% of bankroll)\nDET 7-14: -7 (-0.0% of bankroll)\nDET 15+: -7 (-0.0% of bankroll)\nNYG 1-6: -7 (-0.0% of bankroll)\nNYG 7-14: -9 (-0.0% of bankroll)\nNYG 15+: +623 (+2.5% of bankroll)",
       "severity": "warn"
     }
   ]
