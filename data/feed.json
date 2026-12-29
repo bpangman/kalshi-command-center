@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:56:03.339867Z",
+  "generated_at": "2026-12-29T04:57:13.237424Z",
   "cash_free": 24746.58,
   "cash_by_shard": {
     "0": 1560.74,
@@ -20,13 +20,13 @@
       "liveness_reason": "trading",
       "awaiting_info": null,
       "first_posted_time": "2026-12-29T01:56:31.592680Z",
-      "start_time": "2027-01-01T01:15:02.442082Z",
+      "start_time": "2027-01-01T01:15:01.622630Z",
       "ends_by_time": "2027-01-01T04:15:00Z",
       "ends_by_time_approx": true,
       "in_play": false,
-      "heartbeat_ts": "2026-12-29T04:55:27Z",
+      "heartbeat_ts": "2026-12-29T04:56:29Z",
       "heartbeat_ok": true,
-      "heartbeat_age_s": 32.8,
+      "heartbeat_age_s": 38.7,
       "heartbeat_stale_threshold_s": 300.0,
       "anchor_age_s": 0.0,
       "allocation_dollars": 2500.0,
@@ -36,13 +36,13 @@
       "fees": 0.0,
       "gross_sales_dollars": 5.66,
       "buyback_spend_dollars": 0.0,
-      "premium_collected_dollars": 0.0,
+      "premium_collected_dollars": 5.66,
       "fees_dollars": 0.0,
-      "net_collected_dollars": 0.0,
-      "banked_margin_dollars": 0.0,
-      "coverage_ratio": null,
+      "net_collected_dollars": 5.66,
+      "banked_margin_dollars": 0.4,
+      "coverage_ratio": 0.13,
       "net_margin_dollars": null,
-      "contracts_sold_total": 0.0,
+      "contracts_sold_total": 43.5,
       "contracts_bought_back_total": 0.0,
       "coverage_ratio_if_all_resting_fill": null,
       "coverage_shortfall_dollars": null,
@@ -51,11 +51,11 @@
       "worst_now": -37.84,
       "best_now": 5.66,
       "worst_all_resting": -156.43,
-      "market_implied_outcome_now": 0.61,
-      "market_implied_trend_15m": 0.61,
+      "market_implied_outcome_now": 0.66,
+      "market_implied_trend_15m": 0.66,
       "break_glass": {
-        "locked_floor": -58078.86,
-        "cost": 131.52
+        "locked_floor": -58079.1,
+        "cost": 131.76
       },
       "is_deci_cent": false,
       "outcomes": [
@@ -125,7 +125,7 @@
           "market_yes_price": 0.32,
           "implied_prob": 0.3232,
           "outcome_now": 5.66,
-          "win_pct": 30.0,
+          "win_pct": 31.0,
           "win_src": "mid",
           "settled": null,
           "crowd_ask": 0.33,
@@ -177,7 +177,7 @@
       "leaders": [
         {
           "label": "Cincinnati Bengals wins by 15+",
-          "win_pct": 30.0
+          "win_pct": 31.0
         },
         {
           "label": "Cincinnati Bengals wins by 7-14",
@@ -208,10 +208,10 @@
       },
       "activity": {
         "is_live": false,
-        "market_volume_last_30m": 86.6,
+        "market_volume_last_30m": 130.1,
         "posts_last_10m": 0,
-        "fills_last_30m": 0.0,
-        "resting_contracts": 4157.0,
+        "fills_last_30m": 43.5,
+        "resting_contracts": 4113.5,
         "inactive": false,
         "cause": null,
         "remedy": null
@@ -221,14 +221,16 @@
         "floor_now": null
       },
       "coverage": {
-        "ratio": null,
-        "premium_net": 0.0,
-        "max_held": 0.0,
-        "max_ticker": "CIN1TO6",
-        "contracts_short": 0.0,
-        "net_margin_dollars": 0.0,
-        "net_margin_by_bucket": {},
-        "banked_margin_dollars": 0.0,
+        "ratio": 0.13,
+        "premium_net": 5.66,
+        "max_held": 43.5,
+        "max_ticker": "BAL1TO6",
+        "contracts_short": 37.8,
+        "net_margin_dollars": 0.4,
+        "net_margin_by_bucket": {
+          "BAL1TO6": 0.4
+        },
+        "banked_margin_dollars": 0.4,
         "cap_phase": "free",
         "cap_mult": null,
         "v2": {
@@ -237,17 +239,17 @@
           "flow_fraction": 0.012,
           "glide_floor": 0.554,
           "sweep_mult": 2.97,
-          "coverage": null,
-          "max_outcome": "KXNFLWINMARGIN-26DEC31BALCIN-CIN1TO6",
-          "max_held": 0.0,
-          "worst_line": 0.0,
+          "coverage": 0.13,
+          "max_outcome": "KXNFLWINMARGIN-26DEC31BALCIN-BAL1TO6",
+          "max_held": 43.5,
+          "worst_line": -37.84,
           "purse": 300.0,
-          "trajectory": "on_path"
+          "trajectory": "behind"
         }
       },
-      "coverage_glide_floor": null,
-      "coverage_on_glide": null,
-      "coverage_glide_f": null,
+      "coverage_glide_floor": 0.554,
+      "coverage_on_glide": false,
+      "coverage_glide_f": 0.012,
       "posted_book_sum": 1.04,
       "posted_book_sum_outcomes": 6,
       "posted_book_sum_resting_outcomes": 6,
@@ -271,7 +273,7 @@
           "stale": {
             "stale": false,
             "was": false,
-            "unchanged_s": 10936,
+            "unchanged_s": 10999,
             "need_s": 900.0,
             "moved": {
               "bovada": 0.0,
@@ -8006,7 +8008,7 @@
         "source": "ledger"
       }
     ],
-    "as_of": "2026-12-29T04:55:10Z",
+    "as_of": "2026-12-29T04:57:10Z",
     "source": "ledger"
   },
   "allocation_target": null
