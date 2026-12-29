@@ -1,6 +1,6 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2026-12-29T06:53:25.013323Z",
+  "generated_at": "2026-12-29T07:00:23.661634Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -63,7 +63,7 @@
       },
       {
         "side": "CIN by 7-14",
-        "resting": "618 @ 27-28c",
+        "resting": "646 @ 26-28c",
         "exposure": 20.16,
         "exposure_text": "+$20",
         "move": "Paid balancing (trickle)",
@@ -177,7 +177,7 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2026-12-29T06:52:44Z"
+    "ts": "2026-12-29T06:59:47Z"
   },
   "posts": [
     {
@@ -543,6 +543,39 @@
       "text": "Quiet for 15 min. 4,070 resting. Next: Even-done check, Thu 6:45pm CT.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1798527365729-189a6b",
+      "ts": "2026-12-29T06:54:01Z",
+      "book": "W18-BALCIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 28 (SPORTSBOOK rate row (listed 0.): CIN by 7-14 x28 at 26c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 28.0,
+        "rows": 1
+      }
+    },
+    {
+      "id": "1798527607462-339663",
+      "ts": "2026-12-29T07:00:07Z",
+      "book": "W18-BALCIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot heartbeat is 6m old (normal is under 6m). It may be down. Resting orders stay.",
+      "severity": "warn",
+      "title": "Heartbeat stale"
+    },
+    {
+      "id": "1798527622951-304beb",
+      "ts": "2026-12-29T07:00:22Z",
+      "book": "W18-BALCIN",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nCIN 1-6: +20 (+0.1% of bankroll)\nCIN 7-14: +20 (+0.1% of bankroll)\nCIN 15+: -24 (-0.1% of bankroll)\nBAL 1-6: -23 (-0.1% of bankroll)\nBAL 7-14: +20 (+0.1% of bankroll)\nBAL 15+: +20 (+0.1% of bankroll)\nCollected $20 premium ($0 fees) | Paper margin over fair $0 (not realized until settlement)\nheld / resting\nCIN 1-6: 0 / 571\nCIN 7-14: 0 / 646\nCIN 15+: 44 / 856\nBAL 1-6: 44 / 474\nBAL 7-14: 0 / 900\nBAL 15+: 0 / 650\nPosted book 1.06 | Sold avg 1.051 | Worst now -149 | Cash free $2500\nAnchor age 0s | Last fill 3919s ago",
+      "severity": "info"
     }
   ],
   "audits": [
@@ -607,6 +640,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: RISK-BREACH (repairs blocked) - repair ledger spent 0.37 over banked margin 0.28",
+      "severity": "warn"
+    },
+    {
+      "id": "1798527468848-8f2562",
+      "ts": "2026-12-29T06:57:48Z",
+      "book": "W18-BALCIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: websocket feed -> REST fallback",
       "severity": "warn"
     }
   ]
