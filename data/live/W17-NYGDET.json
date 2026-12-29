@@ -1,6 +1,6 @@
 {
   "key": "W17-NYGDET",
-  "generated_at": "2026-12-29T03:32:24.462839Z",
+  "generated_at": "2026-12-29T03:33:38.257836Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,124, 697 resting. Worst line -$14. Game 74% done."
+          "In game (Ingame). Sold 5,124, 697 resting. Worst line -$14. Game 75% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -101,18 +101,9 @@
       }
     ],
     "book": "W17-NYGDET",
-    "ts": "2026-12-29T03:32:06Z"
+    "ts": "2026-12-29T03:33:06Z"
   },
   "posts": [
-    {
-      "id": "1798387863770-2baee4",
-      "ts": "2026-12-27T16:11:03Z",
-      "book": "W17-NYGDET",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nDET 1-6: +15 (+0.1% of bankroll)\nDET 7-14: -4 (-0.0% of bankroll)\nDET 15+: +15 (+0.1% of bankroll)\nNYG 1-6: -8 (-0.0% of bankroll)\nNYG 7-14: -61 (-0.2% of bankroll)\nNYG 15+: +15 (+0.1% of bankroll)\nCollected $15 premium ($0 fees) | Paper margin over fair $1 (not realized until settlement)\nheld / resting\nDET 1-6: 0 / 601\nDET 7-14: 19 / 575\nDET 15+: 0 / 900\nNYG 1-6: 23 / 534\nNYG 7-14: 76 / 824\nNYG 15+: 0 / 650\nPosted book 1.09 | Sold avg 1.073 | Worst now -146 | Cash free $2500\nAnchor age 0s | Last fill 9667s ago",
-      "severity": "info"
-    },
     {
       "id": "1798388202847-b70985",
       "ts": "2026-12-27T16:16:42Z",
@@ -3964,18 +3955,18 @@
       "text": "Quiet for 15 min. 697 resting.",
       "severity": "info",
       "title": "Quiet"
+    },
+    {
+      "id": "1798515180870-247beb",
+      "ts": "2026-12-29T03:33:00Z",
+      "book": "W17-NYGDET",
+      "kind": "text",
+      "source": "bot",
+      "text": "Floor mode: guaranteed minimum is -14; from here only trades that raise it",
+      "severity": "info"
     }
   ],
   "audits": [
-    {
-      "id": "1798439141225-c5a2e3",
-      "ts": "2026-12-28T06:25:41Z",
-      "book": "W17-NYGDET",
-      "kind": "audit",
-      "source": "auditor",
-      "text": "Kalshi AUDITOR (W17-NYGDET): 1 order(s) with an unsafe price. Check the command center.",
-      "severity": "critical"
-    },
     {
       "id": "1798439241611-55849c",
       "ts": "2026-12-28T06:27:21Z",
@@ -4865,6 +4856,15 @@
       "kind": "audit",
       "source": "sentinel",
       "text": "Empty side watch: 1 unexplained\n- W17-NYGDET - Detroit by 15 or more has had no resting orders for at least 70 min (reason unknown: no reason logged).",
+      "severity": "warn"
+    },
+    {
+      "id": "1798515181058-2ea601",
+      "ts": "2026-12-29T03:33:01Z",
+      "book": "W17-NYGDET",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: Floor clamp on (hard clamp (end of Q3))\nIf the game ends... you make\nDET 1-6: -13 (-0.1% of bankroll)\nDET 7-14: -13 (-0.1% of bankroll)\nDET 15+: -14 (-0.1% of bankroll)\nNYG 1-6: -14 (-0.1% of bankroll)\nNYG 7-14: +102 (+0.4% of bankroll)\nNYG 15+: +568 (+2.2% of bankroll)",
       "severity": "warn"
     }
   ]
