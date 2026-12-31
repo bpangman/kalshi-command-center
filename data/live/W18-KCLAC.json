@@ -1,6 +1,6 @@
 {
   "key": "W18-KCLAC",
-  "generated_at": "2026-12-31T01:59:31.724514Z",
+  "generated_at": "2026-12-31T02:00:46.344686Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -11,7 +11,7 @@
     "moves": [
       {
         "side": "KC by 1-6",
-        "resting": "none",
+        "resting": "594 @ 24-25c",
         "exposure": 0.0,
         "exposure_text": "$0",
         "move": "Holding",
@@ -51,7 +51,7 @@
       },
       {
         "side": "LAC by 15+",
-        "resting": "none",
+        "resting": "650 @ 5-6c",
         "exposure": 0.0,
         "exposure_text": "$0",
         "move": "Holding",
@@ -175,7 +175,7 @@
       }
     ],
     "book": "W18-KCLAC",
-    "ts": "2026-12-31T01:59:24Z"
+    "ts": "2026-12-31T02:00:24Z"
   },
   "posts": [
     {
@@ -238,6 +238,20 @@
         "contracts": 270.0,
         "rows": 1
       }
+    },
+    {
+      "id": "1798682384375-dc430c",
+      "ts": "2026-12-31T01:57:28Z",
+      "book": "W18-KCLAC",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Posted 900 (launch ladder): KC by 15+ x630 at 32c.",
+      "severity": "info",
+      "title": "Orders posted",
+      "data": {
+        "contracts": 900.0,
+        "rows": 2
+      }
     }
   ],
   "audits": [
@@ -248,6 +262,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: websocket feed recovered, back off REST",
+      "severity": "warn"
+    },
+    {
+      "id": "1798682396160-ab4c61",
+      "ts": "2026-12-31T01:59:56Z",
+      "book": "W18-KCLAC",
+      "kind": "audit",
+      "source": "sentinel",
+      "text": "Empty side watch: 1 unexplained\n- W18-KCLAC - Los Angeles C by 1 to 6 has had no resting orders for at least 10 min (reason unknown: no reason logged).",
       "severity": "warn"
     }
   ]
