@@ -1,10 +1,10 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2026-12-31T22:32:11.291145Z",
+  "generated_at": "2026-12-31T22:33:26.512472Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
-    "headline": "Building toward kickoff 7:15pm CT. Worst line -$605, goal -$150.",
+    "headline": "Building toward kickoff 7:15pm CT. Worst line -$599, goal -$150.",
     "confidence": "high",
     "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
     "checks_every_s": 20,
@@ -12,10 +12,10 @@
       {
         "side": "BAL by 7-14",
         "resting": "none",
-        "exposure": -605.13,
-        "exposure_text": "-$605",
+        "exposure": -599.06,
+        "exposure_text": "-$599",
         "move": "Stops adding (backstop)",
-        "when": "holding until worst loss is back above -$300 (now -$605)",
+        "when": "holding until worst loss is back above -$300 (now -$599)",
         "at": null,
         "stuck": false,
         "last_fill": "2026-12-31T21:20:35Z"
@@ -23,8 +23,8 @@
       {
         "side": "CIN by 7-14",
         "resting": "439 @ 27-28c",
-        "exposure": -166.13,
-        "exposure_text": "-$166",
+        "exposure": -160.06,
+        "exposure_text": "-$160",
         "move": "Paid balancing (trickle)",
         "when": "starts 6:55pm CT, up to $100 in all",
         "at": "2027-01-01T00:55:00Z",
@@ -33,22 +33,22 @@
       },
       {
         "side": "CIN by 1-6",
-        "resting": "654 @ 19-22c",
-        "exposure": 49.03,
-        "exposure_text": "+$49",
+        "resting": "622 @ 19-22c",
+        "exposure": 23.14,
+        "exposure_text": "+$23",
         "move": "Hold price at 19c",
         "when": "crowd pays 19c; steps down 1c only if it trades lower",
         "at": null,
         "stuck": false,
         "also": "Also: paid balancing starts 6:55pm CT",
-        "last_fill": "2026-12-31T22:19:39Z",
+        "last_fill": "2026-12-31T22:31:44Z",
         "lag_note": "Price 19c matches the crowd."
       },
       {
         "side": "BAL by 1-6",
         "resting": "659 @ 10-14c",
-        "exposure": 54.27,
-        "exposure_text": "+$54",
+        "exposure": 60.34,
+        "exposure_text": "+$60",
         "move": "Hold price at 10c",
         "when": "crowd pays 10.5c; steps down 1c only if it trades lower",
         "at": null,
@@ -60,8 +60,8 @@
       {
         "side": "CIN by 15+",
         "resting": "793 @ 39-41c",
-        "exposure": 188.49,
-        "exposure_text": "+$188",
+        "exposure": 194.56,
+        "exposure_text": "+$195",
         "move": "Hold price at 39c",
         "when": "crowd pays 39.1c; steps down 1c only if it trades lower",
         "at": null,
@@ -73,8 +73,8 @@
       {
         "side": "BAL by 15+",
         "resting": "877 @ 2-5c",
-        "exposure": 271.45,
-        "exposure_text": "+$271",
+        "exposure": 277.52,
+        "exposure_text": "+$278",
         "move": "Hold price at 2c",
         "when": "crowd pays 2c; steps down 1c only if it trades lower",
         "at": null,
@@ -88,7 +88,7 @@
       {
         "title": "Right now",
         "lines": [
-          "Pregame build, kickoff 7:15pm CT. Sold 1,977, 3,422 resting. Worst line -$605 (goal -$150)."
+          "Pregame build, kickoff 7:15pm CT. Sold 2,009, 3,390 resting. Worst line -$599 (goal -$150)."
         ]
       },
       {
@@ -104,14 +104,14 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate closed: batches wait for the worst line to reach -$200 (now -$605).",
+          "Gate closed: batches wait for the worst line to reach -$200 (now -$599).",
           "Batches used: 1 (max 3 per side)."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop ON: BAL by 7-14 stopped adding until worst line is above -$300 (now -$605).",
+          "Backstop ON: BAL by 7-14 stopped adding until worst line is above -$300 (now -$599).",
           "Paid balancing starts 6:55pm CT: worst line to -$150 by 7:10pm CT, up to $100.",
           "At 6:45pm CT, if worst line is -$150 or better, paid balancing stops.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
@@ -168,8 +168,8 @@
       },
       {
         "label": "CIN by 1-6",
-        "held": 245.8,
-        "resting": 654.1,
+        "held": 277.8,
+        "resting": 622.2,
         "target": null,
         "status": "lagging",
         "price": 0.19
@@ -192,7 +192,7 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2026-12-31T22:31:47Z"
+    "ts": "2026-12-31T22:32:47Z"
   },
   "posts": [
     {
@@ -3978,6 +3978,24 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W18-BALCIN): held worst -605.13 (backstop -300) or lagging gap 877 (batch-ahead cap None) for 60+ min. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1798756349001-25b36c",
+      "ts": "2026-12-31T22:32:29Z",
+      "book": "W18-BALCIN",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W18-BALCIN): inactive, cause=unknown, remedy=none, posts_last_10m=0, market_volume_last_30m=753. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1798756391853-1812d9",
+      "ts": "2026-12-31T22:33:11Z",
+      "book": "W18-BALCIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+32 on CIN 1-6 @ 0.19 (maker)\nworst outcome now +74\nheld 278/461/106/241/900/23\nIf the game ends... you make\nCIN 1-6: +23 (+0.1% of bankroll)\nCIN 7-14: -160 (-0.8% of bankroll)\nCIN 15+: +195 (+1.0% of bankroll)\nBAL 1-6: +60 (+0.3% of bankroll)\nBAL 7-14: -599 (-3.2% of bankroll)\nBAL 15+: +278 (+1.5% of bankroll)",
       "severity": "warn"
     }
   ]
