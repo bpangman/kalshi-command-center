@@ -1,6 +1,6 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2026-12-31T22:52:34.552220Z",
+  "generated_at": "2026-12-31T22:53:49.687547Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -37,12 +37,12 @@
         "exposure": -108.61,
         "exposure_text": "-$109",
         "move": "Step price down 1c (20c to 19c)",
-        "when": "if no fill by 4:54pm CT (FILLFAIR: 10 min with no fill)",
+        "when": "next bot check (no fill for 10+ min)",
         "at": "2026-12-31T22:54:00Z",
         "stuck": false,
         "also": "Also: paid balancing starts 6:55pm CT",
         "last_fill": "2026-12-31T22:44:00Z",
-        "lag_note": "Steps to 19c if no fill by 4:54pm CT."
+        "lag_note": "Steps to 19c at the next check."
       },
       {
         "side": "BAL by 1-6",
@@ -192,7 +192,7 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2026-12-31T22:51:53Z"
+    "ts": "2026-12-31T22:52:53Z"
   },
   "posts": [
     {
@@ -4037,6 +4037,15 @@
       "source": "bot",
       "text": "+20 on CIN 1-6 @ 0.20 (maker)\nworst outcome now +74\nheld 441/461/106/241/900/23\nIf the game ends... you make\nCIN 1-6: -109 (-0.6% of bankroll)\nCIN 7-14: -129 (-0.7% of bankroll)\nCIN 15+: +226 (+1.2% of bankroll)\nBAL 1-6: +92 (+0.5% of bankroll)\nBAL 7-14: -568 (-3.0% of bankroll)\nBAL 15+: +309 (+1.6% of bankroll)",
       "severity": "warn"
+    },
+    {
+      "id": "1798757625435-87cf1f",
+      "ts": "2026-12-31T22:53:45Z",
+      "book": "W18-BALCIN",
+      "kind": "audit",
+      "source": "auditor",
+      "text": "Kalshi AUDITOR (W18-BALCIN): 1 order(s) with an unsafe price. Check the command center.",
+      "severity": "critical"
     }
   ]
 }
