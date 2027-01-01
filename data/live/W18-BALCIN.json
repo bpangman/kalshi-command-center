@@ -1,6 +1,6 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2027-01-01T00:45:31.655367Z",
+  "generated_at": "2027-01-01T00:46:47.068122Z",
   "plan": {
     "engine": "nfl",
     "phase": "Pregame build",
@@ -73,7 +73,7 @@
         "exposure_text": "+$446",
         "move": "Step price down 1c (10c to 9c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2027-01-01T00:45:24Z",
+        "at": "2027-01-01T00:46:24Z",
         "stuck": false,
         "also": "Also: paid balancing starts 6:55pm CT",
         "last_fill": "2026-12-31T23:33:30Z",
@@ -120,11 +120,6 @@
       }
     ],
     "next_steps": [
-      {
-        "at": "2027-01-01T00:45:00Z",
-        "label": "Even-done check",
-        "detail": "Paid balancing stops if worst line is -$150 or better."
-      },
       {
         "at": "2027-01-01T00:55:00Z",
         "label": "Paid balancing starts",
@@ -187,46 +182,9 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2027-01-01T00:45:24Z"
+    "ts": "2027-01-01T00:46:24Z"
   },
   "posts": [
-    {
-      "id": "1798606533412-b6e458",
-      "ts": "2026-12-30T04:53:18Z",
-      "book": "W18-BALCIN",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Posted 714 (FAIR-ROSE rung 0 0.40 -> 0.41 ): CIN by 15+ x586 at 41c, +3 more.",
-      "severity": "info",
-      "title": "Orders posted",
-      "data": {
-        "contracts": 714.0,
-        "rows": 5
-      }
-    },
-    {
-      "id": "1798607155256-55f113",
-      "ts": "2026-12-30T05:03:48Z",
-      "book": "W18-BALCIN",
-      "kind": "update",
-      "source": "narrator",
-      "text": "Posted 12 (FIELD far-bucket row (all-fill): CIN by 15+ x12 at 41c.",
-      "severity": "info",
-      "title": "Orders posted",
-      "data": {
-        "contracts": 12.0,
-        "rows": 1
-      }
-    },
-    {
-      "id": "1798607415089-bb1760",
-      "ts": "2026-12-30T05:10:15Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nCIN 1-6: +19 (+0.1% of bankroll)\nCIN 7-14: +3 (+0.0% of bankroll)\nCIN 15+: -13 (-0.1% of bankroll)\nBAL 1-6: -13 (-0.1% of bankroll)\nBAL 7-14: +31 (+0.2% of bankroll)\nBAL 15+: +7 (+0.0% of bankroll)\nCollected $31 premium ($0 fees) | Paper margin over fair $2 (not realized until settlement)\nheld / resting\nCIN 1-6: 12 / 595\nCIN 7-14: 28 / 618\nCIN 15+: 44 / 726\nBAL 1-6: 44 / 474\nBAL 7-14: 0 / 900\nBAL 15+: 23 / 627\nPosted book 1.13 | Sold avg 1.033 | Worst now -129 | Cash free $2500\nAnchor age 0s | Last fill 49516s ago",
-      "severity": "info"
-    },
     {
       "id": "1798607937686-3ebae8",
       "ts": "2026-12-30T05:18:57Z",
@@ -3697,6 +3655,34 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798764356178-f2d0c6",
+      "ts": "2027-01-01T00:45:56Z",
+      "book": "W18-BALCIN",
+      "kind": "text",
+      "source": "bot",
+      "text": "Inactivity on W18-BALCIN: 0 orders posted in 10 min while the market traded 12892 contracts. Cause: no specific cause could be identified.",
+      "severity": "info"
+    },
+    {
+      "id": "1798764384806-5b976b",
+      "ts": "2027-01-01T00:46:24Z",
+      "book": "W18-BALCIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "Building toward kickoff 7:15pm CT. Worst line -$203, goal -$150. Next: Paid balancing starts, 6:55pm CT.",
+      "severity": "info",
+      "title": "Plan updated: Pregame build"
+    },
+    {
+      "id": "1798764397142-d359e2",
+      "ts": "2027-01-01T00:46:37Z",
+      "book": "W18-BALCIN",
+      "kind": "status",
+      "source": "bot",
+      "text": "If the game ends... you make\nCIN 1-6: -50 (-0.3% of bankroll)\nCIN 7-14: -18 (-0.1% of bankroll)\nCIN 15+: +56 (+0.3% of bankroll)\nBAL 1-6: +446 (+2.4% of bankroll)\nBAL 7-14: -203 (-1.1% of bankroll)\nBAL 15+: -8 (-0.0% of bankroll)\nCollected $697 premium ($0 fees) | Paper margin over fair $49 (not realized until settlement)\nEvent: CIN 7-14: CIN 0-0, Q0 0:00; BAL 7-14: BAL 0-0, Q0 0:00\nheld / resting\nCIN 1-6: 747 / 152\nCIN 7-14: 715 / 185\nCIN 15+: 641 / 258\nBAL 1-6: 251 / 648\nBAL 7-14: 900 / 0\nBAL 15+: 705 / 195\nPosted book 1.08 | Sold avg 1.064 | Worst now +61 | Cash free $2500\nAnchor age 21s | Last fill 378s ago",
+      "severity": "info"
     }
   ],
   "audits": [
