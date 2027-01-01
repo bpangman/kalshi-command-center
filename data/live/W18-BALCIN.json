@@ -1,6 +1,6 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2027-01-01T01:10:56.834260Z",
+  "generated_at": "2027-01-01T01:12:13.732354Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -38,7 +38,7 @@
         "exposure_text": "-$1",
         "move": "Step price down 1c (20c to 19c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2027-01-01T01:10:30Z",
+        "at": "2027-01-01T01:11:30Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2027-01-01T00:55:13Z",
@@ -46,16 +46,16 @@
       },
       {
         "side": "CIN by 7-14",
-        "resting": "185 @ 28c",
+        "resting": "185 @ 26-28c",
         "exposure": 90.81,
         "exposure_text": "+$91",
-        "move": "Step price down 1c (28c to 27c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2027-01-01T01:10:30Z",
+        "move": "Hold price at 26c",
+        "when": "crowd pays 26.8c; steps down 1c only if it trades lower",
+        "at": null,
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-31T23:29:29Z",
-        "lag_note": "Steps to 27c at the next check."
+        "lag_note": "Price 26c matches the crowd."
       },
       {
         "side": "BAL by 15+",
@@ -169,7 +169,7 @@
         "resting": 185.0,
         "target": null,
         "status": "lagging",
-        "price": 0.28
+        "price": 0.26
       },
       {
         "label": "CIN by 15+",
@@ -181,19 +181,9 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2027-01-01T01:10:30Z"
+    "ts": "2027-01-01T01:11:30Z"
   },
   "posts": [
-    {
-      "id": "1798616984708-9eaec5",
-      "ts": "2026-12-30T07:49:44Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,940 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798617889777-fd64ae",
       "ts": "2026-12-30T08:04:49Z",
@@ -3712,6 +3702,16 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798765930696-75b6b9",
+      "ts": "2027-01-01T01:12:03Z",
+      "book": "W18-BALCIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -93.37, L_max 300.00)",
+      "severity": "info",
+      "title": "Phase change"
     }
   ],
   "audits": [
@@ -4370,6 +4370,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "+52 on BAL 1-6 @ 0.09 (maker)\nworst outcome now +40\nheld 807/715/891/303/900/705\nIf the game ends... you make\nCIN 1-6: -1 (-0.0% of bankroll)\nCIN 7-14: +91 (+0.5% of bankroll)\nCIN 15+: -86 (-0.5% of bankroll)\nBAL 1-6: +502 (+2.6% of bankroll)\nBAL 7-14: -94 (-0.5% of bankroll)\nBAL 15+: +101 (+0.5% of bankroll)",
+      "severity": "warn"
+    },
+    {
+      "id": "1798765923355-b8b91f",
+      "ts": "2027-01-01T01:12:03Z",
+      "book": "W18-BALCIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "House v2 final table\nIf the game ends... you make\nCIN 1-6: -0 (-0.0% of bankroll)\nCIN 7-14: +92 (+0.5% of bankroll)\nCIN 15+: -85 (-0.4% of bankroll)\nBAL 1-6: +494 (+2.6% of bankroll)\nBAL 7-14: -93 (-0.5% of bankroll)\nBAL 15+: +102 (+0.5% of bankroll)",
       "severity": "warn"
     }
   ]
