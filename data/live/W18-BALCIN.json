@@ -1,148 +1,60 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2027-01-01T01:12:13.732354Z",
+  "generated_at": "2027-01-01T01:13:31.119595Z",
   "plan": {
     "engine": "nfl",
-    "phase": "Final tightening",
-    "headline": "Final tightening before kickoff 7:15pm CT. Worst line -$94.",
-    "confidence": "high",
-    "confidence_note": "Every step is a timer or rule in the bot's settings. Nothing needs you.",
+    "phase": "In game (Ingame)",
+    "headline": "In game (Ingame). Worst line -$93.",
+    "confidence": "medium",
+    "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
-    "moves": [
-      {
-        "side": "BAL by 7-14",
-        "resting": "none",
-        "exposure": -94.19,
-        "exposure_text": "-$94",
-        "move": "Holding",
-        "when": "no move planned until kickoff at 7:15pm CT",
-        "at": null,
-        "stuck": true,
-        "last_fill": "2026-12-31T21:20:35Z"
-      },
-      {
-        "side": "CIN by 15+",
-        "resting": "10 @ 40-41c",
-        "exposure": -85.57,
-        "exposure_text": "-$86",
-        "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$150); up to $100 in all",
-        "at": null,
-        "stuck": false,
-        "last_fill": "2027-01-01T00:55:13Z"
-      },
-      {
-        "side": "CIN by 1-6",
-        "resting": "93 @ 20-22c",
-        "exposure": -1.19,
-        "exposure_text": "-$1",
-        "move": "Step price down 1c (20c to 19c)",
-        "when": "next bot check (no fill for 10+ min)",
-        "at": "2027-01-01T01:11:30Z",
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2027-01-01T00:55:13Z",
-        "lag_note": "Steps to 19c at the next check."
-      },
-      {
-        "side": "CIN by 7-14",
-        "resting": "185 @ 26-28c",
-        "exposure": 90.81,
-        "exposure_text": "+$91",
-        "move": "Hold price at 26c",
-        "when": "crowd pays 26.8c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2026-12-31T23:29:29Z",
-        "lag_note": "Price 26c matches the crowd."
-      },
-      {
-        "side": "BAL by 15+",
-        "resting": "195 @ 3-5c",
-        "exposure": 100.81,
-        "exposure_text": "+$101",
-        "move": "Hold price at 3c",
-        "when": "crowd pays 2.7c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2027-01-01T00:25:42Z",
-        "lag_note": "Price 3c matches the crowd."
-      },
-      {
-        "side": "BAL by 1-6",
-        "resting": "596 @ 9-14c",
-        "exposure": 502.4,
-        "exposure_text": "+$502",
-        "move": "Hold price at 9c",
-        "when": "crowd pays 9c; steps down 1c only if it trades lower",
-        "at": null,
-        "stuck": false,
-        "also": "Also: paid balancing",
-        "last_fill": "2027-01-01T01:07:39Z",
-        "lag_note": "Price 9c matches the crowd."
-      }
-    ],
+    "moves": [],
     "sections": [
       {
         "title": "Right now",
         "lines": [
-          "Final tightening, kickoff 7:15pm CT. Sold 4,322, 1,079 resting. Worst line -$94 (goal -$150)."
+          "In game (Ingame). Sold 4,331, 1,317 resting. Worst line -$93. Game 0% done."
         ]
       },
       {
         "title": "Lagging sides",
         "lines": [
-          "Lagging (150+ behind the leader): BAL by 1-6, BAL by 15+, CIN by 1-6, CIN by 7-14.",
-          "BAL by 1-6: 597 behind. Price 9c matches the crowd.",
-          "BAL by 15+: 195 behind. Price 3c matches the crowd.",
-          "A price step needs 10 min with no fill and the crowd paying less."
+          "No lag rule in game; prices follow the live score."
         ]
       },
       {
         "title": "Next wave of contracts",
         "lines": [
-          "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$94 is better than -$150.",
-          "Batches used: 1 (max 3 per side)."
+          "New contracts post only inside the loss cap."
         ]
       },
       {
         "title": "Tightening",
         "lines": [
-          "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$150, worst line -$94; spent $9 of $100.",
-          "Kickoff 7:15pm CT: the in-game engine takes over."
+          "The taper and floor rules tighten the book as the game ends."
         ]
       },
       {
         "title": "Will it adapt on its own?",
         "lines": [
-          "Mostly yes: price steps, new batches and paid balancing run by rule. It will not reprice for line moves or news."
+          "Yes, it follows the score and clock on its own."
         ]
       }
     ],
-    "next_steps": [
-      {
-        "at": "2027-01-01T01:15:00Z",
-        "label": "Kickoff",
-        "detail": "In-game engine takes over."
-      }
-    ],
+    "next_steps": [],
     "sides": [
       {
         "label": "BAL by 1-6",
-        "held": 303.4,
-        "resting": 595.8,
+        "held": 312.5,
+        "resting": 679.7,
         "target": null,
-        "status": "lagging",
-        "price": 0.09
+        "status": "even",
+        "price": null
       },
       {
         "label": "BAL by 7-14",
         "held": 900.0,
-        "resting": 0.0,
+        "resting": 54.0,
         "target": null,
         "status": "even",
         "price": null
@@ -150,59 +62,48 @@
       {
         "label": "BAL by 15+",
         "held": 705.0,
-        "resting": 195.0,
+        "resting": 217.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.03
+        "status": "even",
+        "price": null
       },
       {
         "label": "CIN by 1-6",
         "held": 807.0,
-        "resting": 93.0,
+        "resting": 141.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.2
+        "status": "even",
+        "price": null
       },
       {
         "label": "CIN by 7-14",
         "held": 715.0,
         "resting": 185.0,
         "target": null,
-        "status": "lagging",
-        "price": 0.26
+        "status": "even",
+        "price": null
       },
       {
         "label": "CIN by 15+",
         "held": 891.4,
-        "resting": 10.0,
+        "resting": 40.0,
         "target": null,
         "status": "even",
-        "price": 0.4
+        "price": null
+      },
+      {
+        "label": "Tie",
+        "held": 0.0,
+        "resting": 0.0,
+        "target": null,
+        "status": "even",
+        "price": null
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2027-01-01T01:11:30Z"
+    "ts": "2027-01-01T01:13:30Z"
   },
   "posts": [
-    {
-      "id": "1798617889777-fd64ae",
-      "ts": "2026-12-30T08:04:49Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,940 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798618282281-e0468e",
-      "ts": "2026-12-30T08:11:22Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "bot",
-      "text": "If the game ends... you make\nCIN 1-6: +19 (+0.1% of bankroll)\nCIN 7-14: +3 (+0.0% of bankroll)\nCIN 15+: -13 (-0.1% of bankroll)\nBAL 1-6: -13 (-0.1% of bankroll)\nBAL 7-14: +31 (+0.2% of bankroll)\nBAL 15+: +7 (+0.0% of bankroll)\nCollected $31 premium ($0 fees) | Paper margin over fair $3 (not realized until settlement)\nheld / resting\nCIN 1-6: 12 / 595\nCIN 7-14: 28 / 618\nCIN 15+: 44 / 726\nBAL 1-6: 44 / 474\nBAL 7-14: 0 / 900\nBAL 15+: 23 / 627\nPosted book 1.13 | Sold avg 1.033 | Worst now -129 | Cash free $2500\nAnchor age 0s | Last fill 60383s ago",
-      "severity": "info"
-    },
     {
       "id": "1798618795214-bab906",
       "ts": "2026-12-30T08:19:55Z",
@@ -3712,6 +3613,26 @@
       "text": "Handoff: keeping every resting order for the in-game elevator (worst held line -93.37, L_max 300.00)",
       "severity": "info",
       "title": "Phase change"
+    },
+    {
+      "id": "1798765950765-a17a8b",
+      "ts": "2027-01-01T01:12:30Z",
+      "book": "W18-BALCIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Phase change: Final tightening to In game (Ingame).",
+      "severity": "info",
+      "title": "Phase change"
+    },
+    {
+      "id": "1798765950765-815804",
+      "ts": "2027-01-01T01:12:30Z",
+      "book": "W18-BALCIN",
+      "kind": "plan",
+      "source": "narrator",
+      "text": "In game (Ingame). Worst line -$93.",
+      "severity": "info",
+      "title": "Plan updated: In game (Ingame)"
     }
   ],
   "audits": [
