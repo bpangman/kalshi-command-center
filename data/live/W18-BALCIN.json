@@ -1,10 +1,10 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2027-01-01T02:04:37.982617Z",
+  "generated_at": "2027-01-01T02:05:58.633307Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
-    "headline": "In game (Ingame). Worst line -$26.",
+    "headline": "In game (Ingame). Worst line -$18.",
     "confidence": "medium",
     "confidence_note": "In-game steps follow the live score.",
     "checks_every_s": 20,
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 5,660, 932 resting. Worst line -$26. Game 28% done."
+          "In game (Ingame). Sold 5,795, 870 resting. Worst line -$18. Game 30% done."
         ]
       },
       {
@@ -45,8 +45,8 @@
     "sides": [
       {
         "label": "BAL by 1-6",
-        "held": 907.7,
-        "resting": 264.0,
+        "held": 1022.7,
+        "resting": 183.0,
         "target": null,
         "status": "even",
         "price": null
@@ -61,16 +61,16 @@
       },
       {
         "label": "BAL by 15+",
-        "held": 713.0,
-        "resting": 206.0,
+        "held": 719.2,
+        "resting": 199.8,
         "target": null,
         "status": "even",
         "price": null
       },
       {
         "label": "CIN by 1-6",
-        "held": 1087.0,
-        "resting": 74.0,
+        "held": 1101.0,
+        "resting": 69.0,
         "target": null,
         "status": "even",
         "price": null
@@ -86,7 +86,7 @@
       {
         "label": "CIN by 15+",
         "held": 1057.4,
-        "resting": 149.0,
+        "resting": 179.0,
         "target": null,
         "status": "even",
         "price": null
@@ -101,29 +101,9 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2027-01-01T02:03:40Z"
+    "ts": "2027-01-01T02:05:41Z"
   },
   "posts": [
-    {
-      "id": "1798631491100-807451",
-      "ts": "2026-12-30T11:51:31Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,940 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798632396743-8f1d03",
-      "ts": "2026-12-30T12:06:36Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,940 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798632790230-26a7ff",
       "ts": "2026-12-30T12:13:10Z",
@@ -3849,6 +3829,56 @@
           }
         ]
       }
+    },
+    {
+      "id": "1798769141196-671181",
+      "ts": "2027-01-01T02:05:27Z",
+      "book": "W18-BALCIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Bot note: floor-only trim KXNFLWINMARGIN-26DEC31BALCIN-CIN15PLUS: held floor -80, resting 179 -> cap 164, trimmed 15 hig",
+      "severity": "info",
+      "title": "Bot note"
+    },
+    {
+      "id": "1798769141197-13742a",
+      "ts": "2027-01-01T02:05:04Z",
+      "book": "W18-BALCIN",
+      "kind": "update",
+      "source": "narrator",
+      "text": "Sold 136: BAL by 1-6 x115 at 16c, CIN by 1-6 x13 at 21c, BAL by 15+ x6 at 3c, +2 more. Worst line -$18.",
+      "severity": "info",
+      "title": "Fills",
+      "data": {
+        "total": 136.0,
+        "fills": [
+          {
+            "side": "BAL by 1-6",
+            "price": 0.16,
+            "qty": 115.0
+          },
+          {
+            "side": "CIN by 1-6",
+            "price": 0.21,
+            "qty": 13.0
+          },
+          {
+            "side": "BAL by 15+",
+            "price": 0.03,
+            "qty": 6.0
+          },
+          {
+            "side": "BAL by 1-6",
+            "price": 0.14,
+            "qty": 1.0
+          },
+          {
+            "side": "CIN by 1-6",
+            "price": 0.22,
+            "qty": 1.0
+          }
+        ]
+      }
     }
   ],
   "audits": [
@@ -4570,6 +4600,15 @@
       "kind": "audit",
       "source": "bot",
       "text": "Anomaly: anchor stale > 30 min",
+      "severity": "warn"
+    },
+    {
+      "id": "1798769126884-61a9c1",
+      "ts": "2027-01-01T02:05:26Z",
+      "book": "W18-BALCIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "+32 on CIN 1-6 @ 0.20 (maker)\n+27 on CIN 7-14 @ 0.28 (maker)\n+1 on BAL 1-6 @ 0.14 (maker)\n+6 on BAL 15+ @ 0.03 (maker)\n+13 on CIN 1-6 @ 0.21 (maker)\n+1 on CIN 1-6 @ 0.22 (maker)\n+115 on BAL 1-6 @ 0.16 (maker)\nworst outcome now +13\nheld 1101/995/1057/1023/900/719\nIf the game ends... you make\nCIN 1-6: -18 (-0.1% of bankroll)\nCIN 7-14: +88 (+0.5% of bankroll)\nCIN 15+: +25 (+0.1% of bankroll)\nBAL 1-6: +60 (+0.3% of bankroll)\nBAL 7-14: +183 (+1.0% of bankroll)\nBAL 15+: +363 (+1.9% of bankroll)",
       "severity": "warn"
     }
   ]
