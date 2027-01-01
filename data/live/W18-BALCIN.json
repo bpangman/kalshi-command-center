@@ -1,6 +1,6 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2027-01-01T01:03:13.438036Z",
+  "generated_at": "2027-01-01T01:04:29.706156Z",
   "plan": {
     "engine": "nfl",
     "phase": "Final tightening",
@@ -26,7 +26,7 @@
         "exposure": -90.27,
         "exposure_text": "-$90",
         "move": "Paid balancing (trickle)",
-        "when": "every 5 min if worst loss is $25+ behind plan (-$174); up to $100 in all",
+        "when": "every 5 min if worst loss is $25+ behind plan (-$168); up to $100 in all",
         "at": null,
         "stuck": false,
         "last_fill": "2027-01-01T00:55:13Z"
@@ -37,12 +37,12 @@
         "exposure": -5.89,
         "exposure_text": "-$6",
         "move": "Step price down 1c (20c to 19c)",
-        "when": "if no fill by 7:05pm CT (FILLFAIR: 10 min with no fill)",
+        "when": "next bot check (no fill for 10+ min)",
         "at": "2027-01-01T01:05:13Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2027-01-01T00:55:13Z",
-        "lag_note": "Steps to 19c if no fill by 7:05pm CT."
+        "lag_note": "Steps to 19c at the next check."
       },
       {
         "side": "CIN by 7-14",
@@ -51,7 +51,7 @@
         "exposure_text": "+$86",
         "move": "Step price down 1c (28c to 27c)",
         "when": "next bot check (no fill for 10+ min)",
-        "at": "2027-01-01T01:02:28Z",
+        "at": "2027-01-01T01:04:29Z",
         "stuck": false,
         "also": "Also: paid balancing",
         "last_fill": "2026-12-31T23:29:29Z",
@@ -104,7 +104,7 @@
         "title": "Next wave of contracts",
         "lines": [
           "A side gets a new batch when its resting drops under 25% of launch.",
-          "Gate open: worst line -$99 is better than -$174.",
+          "Gate open: worst line -$99 is better than -$168.",
           "Batches used: 1 (max 3 per side)."
         ]
       },
@@ -112,7 +112,7 @@
         "title": "Tightening",
         "lines": [
           "Backstop off. It trips if the worst line falls under -$300.",
-          "Paid balancing is running: plan -$174, worst line -$99; spent $9 of $100.",
+          "Paid balancing is running: plan -$168, worst line -$99; spent $9 of $100.",
           "Kickoff 7:15pm CT: the in-game engine takes over."
         ]
       },
@@ -134,10 +134,10 @@
       {
         "label": "BAL by 1-6",
         "held": 251.2,
-        "resting": 648.4,
+        "resting": 648.0,
         "target": null,
         "status": "lagging",
-        "price": 0.1
+        "price": 0.09
       },
       {
         "label": "BAL by 7-14",
@@ -181,7 +181,7 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2027-01-01T01:02:28Z"
+    "ts": "2027-01-01T01:04:29Z"
   },
   "posts": [
     {
