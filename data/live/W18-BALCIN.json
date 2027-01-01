@@ -1,6 +1,6 @@
 {
   "key": "W18-BALCIN",
-  "generated_at": "2027-01-01T03:32:04.779354Z",
+  "generated_at": "2027-01-01T03:33:23.214853Z",
   "plan": {
     "engine": "nfl",
     "phase": "In game (Ingame)",
@@ -13,7 +13,7 @@
       {
         "title": "Right now",
         "lines": [
-          "In game (Ingame). Sold 7,101, 0 resting. Worst line +$12. Game 74% done."
+          "In game (Ingame). Sold 7,101, 0 resting. Worst line +$12. Game 75% done. Floor mode ON: only raising the worst line."
         ]
       },
       {
@@ -101,29 +101,9 @@
       }
     ],
     "book": "W18-BALCIN",
-    "ts": "2027-01-01T03:31:57Z"
+    "ts": "2027-01-01T03:32:57Z"
   },
   "posts": [
-    {
-      "id": "1798645601787-03d718",
-      "ts": "2026-12-30T15:46:41Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,904 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
-    {
-      "id": "1798646507386-816091",
-      "ts": "2026-12-30T16:01:47Z",
-      "book": "W18-BALCIN",
-      "kind": "status",
-      "source": "narrator",
-      "text": "Quiet for 15 min. 3,904 resting. Next: Even-done check, Thu 6:45pm CT.",
-      "severity": "info",
-      "title": "Quiet"
-    },
     {
       "id": "1798647275566-8ada16",
       "ts": "2026-12-30T16:14:35Z",
@@ -4079,6 +4059,25 @@
       "source": "bot",
       "text": "Inactivity on W18-BALCIN: 0 orders posted in 10 min while the market traded 12126 contracts. Cause: our prices had no room to sell on most buckets. Remedy: raised the room slack on tied buckets for 15 min.",
       "severity": "info"
+    },
+    {
+      "id": "1798774352625-b102f7",
+      "ts": "2027-01-01T03:32:32Z",
+      "book": "W18-BALCIN",
+      "kind": "text",
+      "source": "bot",
+      "text": "Floor mode: guaranteed minimum is +12; from here only trades that raise it",
+      "severity": "info"
+    },
+    {
+      "id": "1798774398007-4db46e",
+      "ts": "2027-01-01T03:33:18Z",
+      "book": "W18-BALCIN",
+      "kind": "status",
+      "source": "narrator",
+      "text": "Quiet for 15 min. 0 resting.",
+      "severity": "info",
+      "title": "Quiet"
     }
   ],
   "audits": [
@@ -4926,6 +4925,15 @@
       "kind": "audit",
       "source": "auditor",
       "text": "Kalshi AUDITOR (W18-BALCIN): inactive, cause=room_zero, remedy=raise_slack, posts_last_10m=0, market_volume_last_30m=17196. Check the command center.",
+      "severity": "warn"
+    },
+    {
+      "id": "1798774352736-6fc35b",
+      "ts": "2027-01-01T03:32:32Z",
+      "book": "W18-BALCIN",
+      "kind": "audit",
+      "source": "bot",
+      "text": "Anomaly: Floor clamp on (hard clamp (end of Q3))\nIf the game ends... you make\nCIN 1-6: +79 (+0.4% of bankroll)\nCIN 7-14: +12 (+0.1% of bankroll)\nCIN 15+: +61 (+0.3% of bankroll)\nBAL 1-6: +63 (+0.3% of bankroll)\nBAL 7-14: +12 (+0.1% of bankroll)\nBAL 15+: +528 (+2.8% of bankroll)",
       "severity": "warn"
     }
   ]
